@@ -2,7 +2,7 @@
  "code": "9068",
  "name": "丸全昭和運輸",
  "asof": "2026-11-28",
- "data_fetched_at": "2026-11-28T01:22:43",
+ "data_fetched_at": "2026-11-28T23:51:10",
  "jp_sector": "陸運業",
  "industry": "Integrated Freight & Logistics",
  "is_simple": false,
@@ -18,7 +18,7 @@
  "price_date": "2026-11-27",
  "mcap": 138614030336,
  "sel_score": 100.5,
- "tim_score": 94.4,
+ "tim_score": 95.2,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "選定・買い時とも上位水準。",
@@ -28,7 +28,7 @@
   "高"
  ],
  "cov_tim": [
-  6,
+  7,
   7,
   "高"
  ],
@@ -39,7 +39,7 @@
   "配当の持続力": 88.8,
   "配当利回りセオリー": 103.2,
   "利回り水準とChowder": 99.1,
-  "株価バリュエーション": 91.9,
+  "株価バリュエーション": 96.0,
   "金利スプレッド": 72.3
  },
  "div_yield": 3.05980528511822,
@@ -55,9 +55,9 @@
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 34.87895353377587,
- "per_vs_sector": 0.8004969863013699,
- "pbr_vs_sector": null,
- "per_band_pos": 0.3774533555597459,
+ "per_vs_sector": 0.7994055479452056,
+ "pbr_vs_sector": 0.8413310909090908,
+ "per_band_pos": 0.38035839166631735,
  "yield_band_pos": 0.7268373884623165,
  "next_earn": null,
  "earn_disc_date": "2016-02-07",
@@ -69,19 +69,7 @@
  "roa": 6.2,
  "leverage": 1.44,
  "insight_flags": [],
- "review": [
-  {
-   "k": "pbr",
-   "where": "PBR（Yahoo表示 0.00倍）",
-   "why": "【確認済み】Yahoo 0.00倍に対し、決算短信（2027年3月期中間期。2026-10-01に1:2分割済み）の1株純資産3,884.56円から求めたPBRは0.95倍（2026-11-12）。株価÷（純資産÷発行済株式数）で求めたPBRは0.93倍で、Yahoo表示と13388.09倍ずれています。どちらが正しいか機械では決められないため、PBR（業種比）を採点から外しています",
-   "how": "IR BANK・決算短信で確認済み。Yahooの値が直るまで「―」のままにします（直ったかは夜間更新で自動判定）",
-   "keys": [
-    "pbr_vs_sector"
-   ],
-   "names": [],
-   "confirmed": "error"
-  }
- ],
+ "review": [],
  "kind": "gen",
- "_generated_at": "2026-11-28T01:22:45"
+ "_generated_at": "2026-11-28T23:51:13"
 }
