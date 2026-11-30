@@ -3103,12 +3103,54 @@ def _trend_zones(rule):
     return []
 
 
+def _svg_trend_bars(pairs, kind, full_labels=False):
+    """金額の推移（[(year|None, val)] 古い順・2件以上）を縦棒で。棒は必ず0から伸ばす（マイナスは下向き・灰色）。
+    値ラベルは5本以下なら全部、6本以上は両端だけ。各棒に title（ホバーで年と値）。サイズは折れ線（svg_trend）と同じ。"""
+    fmt_v = fmt_yen if kind == "yen" else _fmt_usd_big
+    vals = [v for _, v in pairs]
+    lo, hi = min(0.0, min(vals)), max(0.0, max(vals))
+    if hi == lo:
+        hi = lo + 1.0
+    pad = (hi - lo) * 0.2
+    hi_ax = hi + pad if hi > 0 else 0.0
+    lo_ax = lo - pad if lo < 0 else 0.0
+    W, H = 456, 112
+    LX, RX, TP, BT = 48, 392, 16, 20
+    n = len(pairs)
+    slot = (RX - LX) / n
+    bw = min(slot * 0.62, 34.0)
+
+    def py(v):
+        return TP + (1 - (v - lo_ax) / (hi_ax - lo_ax)) * (H - TP - BT)
+
+    parts = [_yscale(lo, hi, py, LX, RX, kind, target=3)]
+    y0 = py(0.0)
+    for i, (y, v) in enumerate(pairs):
+        cx = LX + (i + 0.5) * slot
+        yv = py(v)
+        top, h = min(yv, y0), abs(y0 - yv)
+        col = "var(--accent)" if v >= 0 else "var(--muted)"   # 投資CF・財務CFのマイナスは普通のことなので、赤（悪い）にしない
+        tip = (f"{y}：" if y is not None else "") + fmt_v(v)
+        parts.append(f'<rect x="{cx-bw/2:.1f}" y="{top:.1f}" width="{bw:.1f}" height="{max(h, 0.8):.1f}" '
+                     f'fill="{col}" opacity="0.85"><title>{tip}</title></rect>')
+        if y is not None:
+            parts.append(f'<text x="{cx:.0f}" y="{H-6}" class="cx">{str(y) if full_labels else str(y)[-2:]}</text>')
+        if n <= 5 or i in (0, n - 1):   # 5本以下は全部の棒に値、6本以上は両端だけ（重なり防止）
+            ly = (top - 4) if v >= 0 else (top + h + 10)
+            parts.append(f'<text x="{cx:.0f}" y="{ly:.0f}" class="cm" style="text-anchor:middle">{fmt_v(v)}</text>')
+    parts.append(f'<line x1="{LX}" y1="{y0:.0f}" x2="{RX}" y2="{y0:.0f}" stroke="var(--muted)" stroke-width="1"/>')
+    return (f'<svg viewBox="0 0 {W} {H}" class="chart trend" role="img" aria-label="推移（縦棒）">'
+            + "".join(parts) + "</svg>")
+
+
 def svg_trend(pairs, kind="yen", current=None, rule=None, full_labels=False):
     """[(year|None, val)] 古い順 → 小さな折れ線（y軸目盛りつき）。負値は0基準線。
     current を渡すと右端に「現在」マーカー。rule を渡すと ◎/△/▲ ゾーンを塗り分け。"""
     pairs = [p for p in pairs if is_num(p[1])][-9:]
     if len(pairs) < 2:
         return ""
+    if kind in ("yen", "usd") and current is None and not rule:
+        return _svg_trend_bars(pairs, kind, full_labels)   # 金額（売上・利益・CF）は縦棒
     zones = _trend_zones(rule)
     edges = [e for z in zones for e in (z[0], z[1]) if is_num(e)]
     ys = [v for _, v in pairs] + ([current] if is_num(current) else []) + edges
