@@ -939,6 +939,12 @@ def build_metrics_us(yd, sec_avg, is_simple, gics_sector, rate_sensitive, ust_10
             cut_disp = f"最終減配 {last_cut_fy}年頃（{yrs_txt}前）。回復途上"
         else:
             cut_disp = f"最終減配 {last_cut_fy}年頃（{yrs_txt}前）。直近の減配歴が新しく要注意"
+    if len(dps_series) >= 2:   # 1株配当の推移（表示専用。上の「1株配当」グラフと同じデータ）
+        _dp = [(fy, v) for fy, v in dps_series if is_num(v)]
+        M["参考"].append({"name": "1株配当（推移）", "v": None,
+                          "disp": " ← ".join(f"{fy}年 ${fmt_num(v, 2)}" for fy, v in _dp[::-1][:5]),
+                          "ref": f"1年間の1株あたり配当（{dps_src}）。グラフは直近9年まで。参考値（採点には使いません）",
+                          "key": None, "series": _dp, "series_kind": "eps_usd"})
     M["参考"].append({"name": "減配履歴", "v": None, "disp": cut_disp,
                       "ref": "「連続非減配年数」の裏側にある事実。過去に減配があっても、その後の非減配年数が"
                              "長ければ現在の評価は良好になり得る", "key": None})

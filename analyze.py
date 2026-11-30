@@ -2034,6 +2034,12 @@ def build_metrics(yd, irbank, sec_avg, is_simple, jp_sector, rate_sensitive, jgb
                           "ref": "支払い回数が通常より多い年の扱い。払い方の変更（年1回→年2回など）は残し、金額が急増した年は特別配当の疑いとして除く。"
                                  "迷う年だけを表示しています（採点には直接影響しません。連続増配などの数字に反映されます）",
                           "key": None})
+    if len(dps_series) >= 2:   # 1株配当の推移（表示専用。上の「1株配当」グラフと同じデータ）
+        _dp = [(fy, v) for fy, v in dps_series if is_num(v)]
+        M["参考"].append({"name": "1株配当（推移）", "v": None,
+                          "disp": " ← ".join(f"{fy}年度 {fmt_num(v, 1)}円" for fy, v in _dp[::-1][:5]),
+                          "ref": f"1年間の1株あたり配当（{dps_src}）。グラフは直近9年度まで。参考値（採点には使いません）",
+                          "key": None, "series": _dp, "series_kind": "eps"})
     M["参考"].append({"name": "減配履歴", "v": None, "disp": cut_disp,
                       "ref": "「連続非減配年数」の裏側にある事実。過去に減配があってもスコアを恒久的には"
                              "下げない：その後の非減配年数が長い（目安10年以上）か、累進配当・DOE宣言が"
@@ -3106,7 +3112,10 @@ def _trend_zones(rule):
 def _svg_trend_bars(pairs, kind, full_labels=False):
     """金額の推移（[(year|None, val)] 古い順・2件以上）を縦棒で。棒は必ず0から伸ばす（マイナスは下向き・灰色）。
     値ラベルは5本以下なら全部、6本以上は両端だけ。各棒に title（ホバーで年と値）。サイズは折れ線（svg_trend）と同じ。"""
-    fmt_v = fmt_yen if kind == "yen" else _fmt_usd_big
+    fmt_v = (fmt_yen if kind == "yen" else
+             _fmt_usd_big if kind == "usd" else
+             (lambda x: "$" + fmt_num(x, 2)) if kind == "eps_usd" else
+             (lambda x: fmt_num(x, 1) + "円"))          # eps（1株利益・1株配当）
     vals = [v for _, v in pairs]
     lo, hi = min(0.0, min(vals)), max(0.0, max(vals))
     if hi == lo:
@@ -3149,8 +3158,8 @@ def svg_trend(pairs, kind="yen", current=None, rule=None, full_labels=False):
     pairs = [p for p in pairs if is_num(p[1])][-9:]
     if len(pairs) < 2:
         return ""
-    if kind in ("yen", "usd") and current is None and not rule:
-        return _svg_trend_bars(pairs, kind, full_labels)   # 金額（売上・利益・CF）は縦棒
+    if kind in ("yen", "usd", "eps", "eps_usd") and current is None and not rule:
+        return _svg_trend_bars(pairs, kind, full_labels)   # 金額（売上・利益・CF）と1株利益・1株配当は縦棒
     zones = _trend_zones(rule)
     edges = [e for z in zones for e in (z[0], z[1]) if is_num(e)]
     ys = [v for _, v in pairs] + ([current] if is_num(current) else []) + edges
