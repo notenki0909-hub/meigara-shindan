@@ -944,7 +944,7 @@ def build_metrics_us(yd, sec_avg, is_simple, gics_sector, rate_sensitive, ust_10
         M["参考"].append({"name": "1株配当（推移）", "v": None,
                           "disp": " ← ".join(f"{fy}年 ${fmt_num(v, 2)}" for fy, v in _dp[::-1][:5]),
                           "ref": f"1年間の1株あたり配当（{dps_src}）。グラフは直近9年まで。参考値（採点には使いません）",
-                          "key": None, "series": _dp, "series_kind": "eps_usd"})
+                          "key": None, "series": _dp, "series_kind": "eps_usd", "series_all_values": True})
     M["参考"].append({"name": "減配履歴", "v": None, "disp": cut_disp,
                       "ref": "「連続非減配年数」の裏側にある事実。過去に減配があっても、その後の非減配年数が"
                              "長ければ現在の評価は良好になり得る", "key": None})
@@ -1633,7 +1633,7 @@ def render_html_us(meta, detail, groups, sel_score, tim_score, vd, M, ctx, warni
         trend = ""
         if sp and len([1 for _, v in sp if is_num(v)]) >= 2:
             trend = ('<p class="rule"><b>推移：</b>古い→新しい</p>'
-                     f'<div class="trendwrap">{analyze.svg_trend(sp, it.get("series_kind", "usd"))}</div>')
+                     f'<div class="trendwrap">{analyze.svg_trend(sp, it.get("series_kind", "usd"), all_values=bool(it.get("series_all_values")))}</div>')
         if h or trend or rtxt:
             body = (f'<p class="what">{h}</p>' if h else "") + trend
             if rtxt and not h:

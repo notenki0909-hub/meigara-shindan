@@ -2039,7 +2039,7 @@ def build_metrics(yd, irbank, sec_avg, is_simple, jp_sector, rate_sensitive, jgb
         M["参考"].append({"name": "1株配当（推移）", "v": None,
                           "disp": " ← ".join(f"{fy}年度 {fmt_num(v, 1)}円" for fy, v in _dp[::-1][:5]),
                           "ref": f"1年間の1株あたり配当（{dps_src}）。グラフは直近9年度まで。参考値（採点には使いません）",
-                          "key": None, "series": _dp, "series_kind": "eps"})
+                          "key": None, "series": _dp, "series_kind": "eps", "series_all_values": True})
     M["参考"].append({"name": "減配履歴", "v": None, "disp": cut_disp,
                       "ref": "「連続非減配年数」の裏側にある事実。過去に減配があってもスコアを恒久的には"
                              "下げない：その後の非減配年数が長い（目安10年以上）か、累進配当・DOE宣言が"
@@ -3109,9 +3109,10 @@ def _trend_zones(rule):
     return []
 
 
-def _svg_trend_bars(pairs, kind, full_labels=False):
+def _svg_trend_bars(pairs, kind, full_labels=False, all_values=False):
     """金額の推移（[(year|None, val)] 古い順・2件以上）を縦棒で。棒は必ず0から伸ばす（マイナスは下向き・灰色）。
-    値ラベルは5本以下なら全部、6本以上は両端だけ。各棒に title（ホバーで年と値）。サイズは折れ線（svg_trend）と同じ。"""
+    値ラベルは5本以下なら全部、6本以上は両端だけ（all_values=True なら本数によらず全部。6本以上は少し小さい字にし、
+    それでも隣と重なりそうなら1本おきに上下へずらす）。各棒に title（ホバーで年と値）。サイズは折れ線（svg_trend）と同じ。"""
     fmt_v = (fmt_yen if kind == "yen" else
              _fmt_usd_big if kind == "usd" else
              (lambda x: "$" + fmt_num(x, 2)) if kind == "eps_usd" else
@@ -3120,13 +3121,18 @@ def _svg_trend_bars(pairs, kind, full_labels=False):
     lo, hi = min(0.0, min(vals)), max(0.0, max(vals))
     if hi == lo:
         hi = lo + 1.0
-    pad = (hi - lo) * 0.2
-    hi_ax = hi + pad if hi > 0 else 0.0
-    lo_ax = lo - pad if lo < 0 else 0.0
     W, H = 456, 112
     LX, RX, TP, BT = 48, 392, 16, 20
     n = len(pairs)
     slot = (RX - LX) / n
+    labs = [fmt_v(v) for _, v in pairs]
+    small = all_values and n > 5
+    fs = 8 if small else 9
+    est_w = max(sum(fs if ord(ch) > 0x2000 else fs * 0.58 for ch in t) for t in labs)   # ラベル幅の見積もり
+    stagger = small and est_w > slot - 2          # 隣のラベルと重なりそうなら1本おきに上下へずらす
+    pad = (hi - lo) * (0.38 if stagger else 0.2)
+    hi_ax = hi + pad if hi > 0 else 0.0
+    lo_ax = lo - pad if lo < 0 else 0.0
     bw = min(slot * 0.62, 34.0)
 
     def py(v):
@@ -3144,22 +3150,24 @@ def _svg_trend_bars(pairs, kind, full_labels=False):
                      f'fill="{col}" opacity="0.85"><title>{tip}</title></rect>')
         if y is not None:
             parts.append(f'<text x="{cx:.0f}" y="{H-6}" class="cx">{str(y) if full_labels else str(y)[-2:]}</text>')
-        if n <= 5 or i in (0, n - 1):   # 5本以下は全部の棒に値、6本以上は両端だけ（重なり防止）
-            ly = (top - 4) if v >= 0 else (top + h + 10)
-            parts.append(f'<text x="{cx:.0f}" y="{ly:.0f}" class="cm" style="text-anchor:middle">{fmt_v(v)}</text>')
+        if all_values or n <= 5 or i in (0, n - 1):   # 5本以下は全部の棒に値、6本以上は両端だけ（重なり防止）
+            off = 9 if (stagger and i % 2 == 1) else 0
+            ly = (top - 4 - off) if v >= 0 else (top + h + 10 + off)
+            st = "text-anchor:middle" + (f";font-size:{fs}px" if small else "")
+            parts.append(f'<text x="{cx:.0f}" y="{ly:.0f}" class="cm" style="{st}">{labs[i]}</text>')
     parts.append(f'<line x1="{LX}" y1="{y0:.0f}" x2="{RX}" y2="{y0:.0f}" stroke="var(--muted)" stroke-width="1"/>')
     return (f'<svg viewBox="0 0 {W} {H}" class="chart trend" role="img" aria-label="推移（縦棒）">'
             + "".join(parts) + "</svg>")
 
 
-def svg_trend(pairs, kind="yen", current=None, rule=None, full_labels=False):
+def svg_trend(pairs, kind="yen", current=None, rule=None, full_labels=False, all_values=False):
     """[(year|None, val)] 古い順 → 小さな折れ線（y軸目盛りつき）。負値は0基準線。
     current を渡すと右端に「現在」マーカー。rule を渡すと ◎/△/▲ ゾーンを塗り分け。"""
     pairs = [p for p in pairs if is_num(p[1])][-9:]
     if len(pairs) < 2:
         return ""
     if kind in ("yen", "usd", "eps", "eps_usd") and current is None and not rule:
-        return _svg_trend_bars(pairs, kind, full_labels)   # 金額（売上・利益・CF）と1株利益・1株配当は縦棒
+        return _svg_trend_bars(pairs, kind, full_labels, all_values)   # 金額（売上・利益・CF）と1株利益・1株配当は縦棒
     zones = _trend_zones(rule)
     edges = [e for z in zones for e in (z[0], z[1]) if is_num(e)]
     ys = [v for _, v in pairs] + ([current] if is_num(current) else []) + edges
@@ -3977,7 +3985,7 @@ def render_html(meta, dom_scores, detail, groups, sel_score, tim_score, vd, M, c
         trend = ""
         if sp and len([1 for _, v in sp if is_num(v)]) >= 2:
             trend = (f'<p class="rule"><b>推移：</b>古い→新しい</p>'
-                     f'<div class="trendwrap">{svg_trend(sp, it.get("series_kind", "yen"), full_labels=bool(it.get("series_full_labels")))}</div>')
+                     f'<div class="trendwrap">{svg_trend(sp, it.get("series_kind", "yen"), full_labels=bool(it.get("series_full_labels")), all_values=bool(it.get("series_all_values")))}</div>')
         _rc, _rb = (" rvhl", RV_BADGE) if it["name"] in hl_names else ("", "")
         if h or trend:
             ref_blocks.append(
