@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 91.6,
+ "bt_score": 99.7,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 96.09532711131129,
   "fcf_yield": 85.76066675060575,
   "per_cheap": 106.8,
-  "pbr_cheap": 77.8
+  "pbr_cheap": 110.0
  },
  "ev_ebit": 11.220065115877771,
  "fcf_yield": 4.932050006295431,
  "per_band_pos": 0.7461769582720353,
- "pbr_band_pos": 0.06340821745255931,
+ "pbr_band_pos": 1.0,
  "ev_ebit_vs_sector": 0.8841658877760261,
  "per_vs_sector": 0.4737058874458874,
- "pbr_vs_sector": 0.6293712222222223,
+ "pbr_vs_sector": 0.12587425555555556,
  "price_chg": {
   "d": 2.5923016496465,
   "w": 0.0,
@@ -63,8 +63,17 @@
    "shares_chg_pct": -2.0514065975157036
   }
  },
+ "data_notice": [
+  {
+   "tier": "check",
+   "k": "pbr",
+   "where": "PBR（Yahoo表示 0.23倍）",
+   "why": "株価÷（純資産÷発行済株式数）で求めたPBRは1.16倍で、Yahoo表示と5.12倍ずれています。ただし、照合ではYahoo側のPBRが正しい場合が多くありました（株式数のデータのずれなど）",
+   "how": "IR BANK（irbank.net/6135/results）の1株純資産（BPS）で、株価÷BPSを計算して確認する"
+  }
+ ],
  "data_asof": {
-  "fetched": "2026-11-28T23:27:22Z"
+  "fetched": "2026-11-29T23:45:04Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -95,5 +104,5 @@
   "fcf_positive": 1,
   "fcf_payout": 15.655144694533762
  },
- "_generated_at": "2026-11-29T00:10:39"
+ "_generated_at": "2026-11-30T00:21:30"
 }
