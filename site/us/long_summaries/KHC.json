@@ -5,9 +5,9 @@
  "gics_sector": "Consumer Staples",
  "is_simple": false,
  "is_reit": false,
- "price": 26.489999771118164,
- "price_date": "2026-11-27",
- "mcap": 31359629312,
+ "price": 25.350000381469727,
+ "price_date": "2026-11-30",
+ "mcap": 30010064896,
  "q_score": 88.3,
  "groups": {
   "業績": 93.32898951466346,
@@ -22,37 +22,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 93.1,
+ "bt_score": 93.2,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 109.29755161068597,
+  "ev_ebit_vs_sector": 109.70239592015609,
   "fcf_yield": 110.0,
   "per_cheap": null,
-  "pbr_cheap": 94.2
+  "pbr_cheap": 105.4
  },
- "ev_ebit": 10.774990147077853,
- "fcf_yield": 11.674245137199662,
+ "ev_ebit": 10.483947572999785,
+ "fcf_yield": 12.199240530426076,
  "per_band_pos": null,
- "pbr_band_pos": 0.3846189598956854,
- "ev_ebit_vs_sector": 0.524585693625991,
+ "pbr_band_pos": 0.6307646765325661,
+ "ev_ebit_vs_sector": 0.5104161427945367,
  "per_vs_sector": null,
- "pbr_vs_sector": 0.1320970303030303,
+ "pbr_vs_sector": 0.12641222121212123,
  "price_chg": {
-  "d": -0.07544495507729732,
-  "w": 6.300159269733463,
-  "m": 11.022628220829066,
-  "3m": 3.073926010609007,
-  "6m": 10.329027565993588,
-  "9m": 7.639167469080954,
-  "y": 4.127355404945332
+  "d": -4.303508491877639,
+  "w": -0.15753843694465974,
+  "m": 6.066948895744884,
+  "3m": -1.246590159225347,
+  "6m": 7.278888200550093,
+  "9m": 3.4271731731689625,
+  "y": -0.9765624854480848
  },
- "div_yield": 6.04001515222536,
- "implied_fcf_growth": -0.0406,
+ "div_yield": 6.311636985889608,
+ "implied_fcf_growth": -0.0469,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.87倍（1倍割れ）かつROE -14.0%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.83倍（1倍割れ）かつROE -14.0%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -68,7 +68,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-11-30T03:22:12Z"
+  "fetched": "2026-12-01T10:37:59Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -99,5 +99,5 @@
   "fcf_positive": 1,
   "fcf_payout": 51.84375853591915
  },
- "_generated_at": "2026-11-30T03:55:08"
+ "_generated_at": "2026-12-01T11:09:18"
 }
