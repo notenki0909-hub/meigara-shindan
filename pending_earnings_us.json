@@ -9,26 +9,6 @@
   "next_retry_at": "2026-11-18T02:59:32",
   "resolved_at": "2026-11-18T07:34:39"
  },
- "ENR": {
-  "ticker": "ENR",
-  "name": "Energizer",
-  "target_date": "2026-11-17",
-  "detected_at": "2026-11-17T07:58:53",
-  "status": "resolved",
-  "attempts": 1,
-  "next_retry_at": "2026-11-17T13:58:53",
-  "resolved_at": "2026-11-17T20:59:32"
- },
- "HD": {
-  "ticker": "HD",
-  "name": "Home Depot (The)",
-  "target_date": "2026-11-17",
-  "detected_at": "2026-11-17T07:58:53",
-  "status": "resolved",
-  "attempts": 1,
-  "next_retry_at": "2026-11-17T13:58:53",
-  "resolved_at": "2026-11-17T20:59:32"
- },
  "LZB": {
   "ticker": "LZB",
   "name": "La-Z-Boy, Inc.",
@@ -38,16 +18,6 @@
   "attempts": 2,
   "next_retry_at": "2026-11-18T02:59:32",
   "resolved_at": "2026-11-18T07:34:39"
- },
- "SR": {
-  "ticker": "SR",
-  "name": "Spire",
-  "target_date": "2026-11-17",
-  "detected_at": "2026-11-17T07:58:53",
-  "status": "resolved",
-  "attempts": 1,
-  "next_retry_at": "2026-11-17T13:58:53",
-  "resolved_at": "2026-11-17T20:59:32"
  },
  "JJSF": {
   "ticker": "JJSF",
@@ -208,5 +178,14 @@
   "attempts": 0,
   "next_retry_at": "2026-11-24T20:14:57",
   "resolved_at": "2026-11-24T20:14:57"
+ },
+ "M": {
+  "ticker": "M",
+  "name": "Macy's",
+  "target_date": "2026-12-02",
+  "detected_at": "2026-12-02T07:03:42",
+  "status": "pending",
+  "attempts": 1,
+  "next_retry_at": "2026-12-02T13:03:42"
  }
 }
