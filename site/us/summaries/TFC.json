@@ -1,73 +1,73 @@
 {
  "code": "TFC",
  "name": "Truist Financial Corporation",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T10:52:01",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T17:44:16",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
- "price": 47.849998474121094,
- "price_date": "2026-11-30",
- "mcap": 57347670016,
+ "price": 47.58000183105469,
+ "price_date": "2026-12-02",
+ "mcap": 57024081920,
  "sel_score": 55.6,
- "tim_score": 80.9,
+ "tim_score": 86.9,
  "sel_label": "選定スコア下位（質に不安）",
- "tim_label": "買い時スコア下位（やや割高水準）",
- "comment": "選定・買い時とも下位水準。",
+ "tim_label": "買い時スコア中位（妥当水準）",
+ "comment": "選定スコアが基準未達の水準。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
   "配当の持続力": 78.2,
-  "配当利回りセオリー": 79.9,
-  "利回り水準とChowder": 77.5,
-  "株価バリュエーション": 86.9,
+  "配当利回りセオリー": 80.7,
+  "利回り水準とChowder": 77.7,
+  "株価バリュエーション": 109.6,
   "金利スプレッド": null,
   "金融品質": 45.9
  },
- "div_yield": 4.346917588983696,
- "total_yield": 10.450042613982095,
+ "div_yield": 4.371584531218782,
+ "total_yield": 10.509342268222259,
  "streak_up": 0,
  "streak_flat": 17,
  "payout_ni": 53.61000299999999,
  "roe": 8.161,
- "chowder": 6.607927670584918,
+ "chowder": 6.632594612820005,
  "dgr5": 2.2610100816012224,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 52.20421676250218,
  "interest_coverage": null,
- "per_vs_sector": 0.7037902890173411,
- "pbr_vs_sector": 0.40918416,
- "per_band_pos": 0.007568702964453736,
- "yield_band_pos": 0.3985959791965175,
+ "per_vs_sector": 0.7180911560693641,
+ "pbr_vs_sector": 0.40687532,
+ "per_band_pos": null,
+ "yield_band_pos": 0.4073879341574712,
  "next_earn": "2027-01-20",
  "earn_disc_date": "2026-10-16",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
   "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。",
-  "⚠ バリュートラップ注意：買い時が高い（81）のに質が低め（選定56）。安さの理由を確認"
+  "⚠ バリュートラップ注意：買い時が高い（87）のに質が低め（選定56）。安さの理由を確認"
  ],
  "roa": 0.97,
  "leverage": 8.4,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（81）のに質が低め（選定56）。安さの理由を確認"
+   "t": "バリュートラップ注意：買い時が高い（87）のに質が低め（選定56）。安さの理由を確認"
   }
  ],
  "kind": "fin",
- "_generated_at": "2026-12-01T10:52:03"
+ "_generated_at": "2026-12-02T17:44:19"
 }

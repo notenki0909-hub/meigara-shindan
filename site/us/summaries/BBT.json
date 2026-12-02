@@ -1,29 +1,29 @@
 {
  "code": "BBT",
  "name": "Beacon Financial Corporation",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T10:24:12",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T17:15:33",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
- "price": 30.450000762939453,
- "price_date": "2026-11-30",
- "mcap": 2536587264,
- "sel_score": 66.2,
- "tim_score": 109.6,
- "sel_label": "選定スコア下位（質に不安）",
+ "price": 30.030000686645508,
+ "price_date": "2026-12-02",
+ "mcap": 2501600000,
+ "sel_score": 73.2,
+ "tim_score": 109.8,
+ "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
+ "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
   5,
   6,
   "中"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -31,26 +31,26 @@
   "キャッシュフロー": null,
   "配当の持続力": 73.9,
   "配当利回りセオリー": 110.0,
-  "利回り水準とChowder": 109.1,
-  "株価バリュエーション": 109.4,
+  "利回り水準とChowder": 109.3,
+  "株価バリュエーション": 110.0,
   "金利スプレッド": null,
-  "金融品質": 62.9
+  "金融品質": 72.9
  },
- "div_yield": 4.236453095824066,
+ "div_yield": 4.295704197481652,
  "total_yield": null,
  "streak_up": 0,
  "streak_flat": 6,
  "payout_ni": 48.5,
  "roe": 9.127,
- "chowder": 26.13660737121929,
+ "chowder": 26.195858472876875,
  "dgr5": 21.900154275395224,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 29.751220799788836,
  "interest_coverage": null,
- "per_vs_sector": 0.5534954913294797,
- "pbr_vs_sector": 0.40549988,
- "per_band_pos": 0.9272513521598236,
+ "per_vs_sector": 0.5510597109826589,
+ "pbr_vs_sector": 0.39990678,
+ "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-01-27",
  "earn_disc_date": "2026-10-21",
@@ -58,16 +58,16 @@
  "quarter_decel_detail": null,
  "warnings": [
   "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。",
-  "⚠ バリュートラップ注意：買い時が高い（110）のに質が低め（選定66）。安さの理由を確認"
+  "⚠ バリュートラップ注意：PBR 1.00倍（1倍割れ）かつROE 3.6%（5%未満）"
  ],
  "roa": 0.39,
  "leverage": 9.3,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（110）のに質が低め（選定66）。安さの理由を確認"
+   "t": "バリュートラップ注意：PBR 1.00倍（1倍割れ）かつROE 3.6%（5%未満）"
   }
  ],
  "kind": "fin",
- "_generated_at": "2026-12-01T10:24:14"
+ "_generated_at": "2026-12-02T17:15:35"
 }

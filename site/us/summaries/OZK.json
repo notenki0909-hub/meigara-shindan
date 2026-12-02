@@ -1,17 +1,17 @@
 {
  "code": "OZK",
  "name": "Bank OZK",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T10:45:07",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T17:37:10",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
- "price": 48.36000061035156,
- "price_date": "2026-11-30",
- "mcap": 5212149760,
- "sel_score": 98.4,
- "tim_score": 107.3,
+ "price": 47.5,
+ "price_date": "2026-12-02",
+ "mcap": 5119460352,
+ "sel_score": 91.0,
+ "tim_score": 109.3,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "選定・買い時とも上位水準。",
@@ -21,9 +21,9 @@
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -31,26 +31,26 @@
   "キャッシュフロー": null,
   "配当の持続力": 103.4,
   "配当利回りセオリー": 110.0,
-  "利回り水準とChowder": 107.2,
-  "株価バリュエーション": 102.5,
+  "利回り水準とChowder": 107.5,
+  "株価バリュエーション": 110.0,
   "金利スプレッド": null,
-  "金融品質": 96.2
+  "金融品質": 85.7
  },
- "div_yield": 4.052936259848718,
- "total_yield": 6.825746072589018,
+ "div_yield": 4.126315789473685,
+ "total_yield": 6.9493281787295125,
  "streak_up": 17,
  "streak_flat": 29,
  "payout_ni": 31.16,
  "roe": 11.028,
- "chowder": 14.946090886614552,
+ "chowder": 15.019470416239518,
  "dgr5": 10.893154626765833,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 29.10435420763698,
  "interest_coverage": null,
- "per_vs_sector": 0.4682371676300578,
- "pbr_vs_sector": 0.36093592,
- "per_band_pos": 0.4740928108890215,
+ "per_vs_sector": 0.4599103468208092,
+ "pbr_vs_sector": 0.35451729200000004,
+ "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-01-19",
  "earn_disc_date": "2026-10-19",
@@ -59,9 +59,9 @@
  "warnings": [
   "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
  ],
- "roa": null,
- "leverage": null,
+ "roa": 1.75,
+ "leverage": 6.65,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-01T10:45:09"
+ "_generated_at": "2026-12-02T17:37:13"
 }

@@ -1,27 +1,27 @@
 {
  "code": "CDP",
  "name": "COPT Defense Properties",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T10:26:05",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T17:17:31",
  "gics_sector": "Real Estate",
  "industry": "REIT - Office",
  "is_simple": true,
  "is_reit": true,
- "price": 31.389999389648438,
- "price_date": "2026-11-30",
- "mcap": 3636618496,
+ "price": 30.729999542236328,
+ "price_date": "2026-12-02",
+ "mcap": 3560155648,
  "sel_score": 59.9,
- "tim_score": 76.0,
+ "tim_score": 85.3,
  "sel_label": "選定スコア下位（質に不安）",
- "tim_label": "買い時スコア下位（やや割高水準）",
- "comment": "選定・買い時とも下位水準。",
+ "tim_label": "買い時スコア中位（妥当水準）",
+ "comment": "選定スコアが基準未達の水準。",
  "cov_sel": [
   5,
   6,
   "中"
  ],
  "cov_tim": [
-  7,
+  6,
   7,
   "高"
  ],
@@ -30,44 +30,44 @@
   "財務": null,
   "キャッシュフロー": null,
   "配当の持続力": 81.1,
-  "配当利回りセオリー": 47.9,
-  "利回り水準とChowder": 91.4,
-  "株価バリュエーション": 92.3,
-  "金利スプレッド": 96.7,
+  "配当利回りセオリー": 62.3,
+  "利回り水準とChowder": 92.3,
+  "株価バリュエーション": 108.1,
+  "金利スプレッド": 99.1,
   "REIT品質": 50.8
  },
- "div_yield": 4.07773184099554,
+ "div_yield": 4.165310833281093,
  "total_yield": null,
  "streak_up": 4,
  "streak_flat": 14,
  "payout_ni": 85.47,
  "roe": 11.116,
- "chowder": 6.170135537030235,
+ "chowder": 6.257714529315788,
  "dgr5": 2.092403696034695,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 47.28766971536976,
  "interest_coverage": 2.8826738306683404,
- "per_vs_sector": 0.49670866510538636,
- "pbr_vs_sector": 0.7654791,
- "per_band_pos": 0.21004067034639567,
- "yield_band_pos": 0.07930108204664502,
+ "per_vs_sector": 0.49292611241217793,
+ "pbr_vs_sector": 0.7493842333333333,
+ "per_band_pos": null,
+ "yield_band_pos": 0.22344481551404724,
  "next_earn": "2027-02-04",
  "earn_disc_date": "2026-10-29",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
   "REITは業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「REIT品質」スコア（FFO成長率・増収率・FFOの安定度・利払い余裕度）を銘柄選定に使用しています。NAV倍率・LTV・分配金の内訳等は本ツールでは評価できないため、あくまで参考程度にご利用ください。",
-  "⚠ バリュートラップ注意：買い時が高い（76）のに質が低め（選定60）。安さの理由を確認"
+  "⚠ バリュートラップ注意：買い時が高い（85）のに質が低め（選定60）。安さの理由を確認"
  ],
  "roa": 3.24,
  "leverage": 3.1,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（76）のに質が低め（選定60）。安さの理由を確認"
+   "t": "バリュートラップ注意：買い時が高い（85）のに質が低め（選定60）。安さの理由を確認"
   }
  ],
  "kind": "fin",
- "_generated_at": "2026-12-01T10:26:08"
+ "_generated_at": "2026-12-02T17:17:34"
 }
