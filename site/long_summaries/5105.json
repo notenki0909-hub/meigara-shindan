@@ -7,10 +7,10 @@
  "is_reit": false,
  "price": 4015.0,
  "price_date": "2026-12-01",
- "mcap": 494605795328,
- "q_score": 106.4,
+ "mcap": 484504240128,
+ "q_score": 106.7,
  "groups": {
-  "業績": 106.00823892751514,
+  "業績": 106.76343859249955,
   "財務": 108.43276558136454,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 87.2,
+ "bt_score": 96.4,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 109.61398233920903,
+  "ev_ebit_vs_sector": 110.0,
   "fcf_yield": 110.0,
-  "per_cheap": 74.9,
-  "pbr_cheap": 54.3
+  "per_cheap": 110.0,
+  "pbr_cheap": 55.6
  },
- "ev_ebit": 4.755108323862352,
- "fcf_yield": 13.32010272065455,
- "per_band_pos": 0.0,
+ "ev_ebit": 4.651342990529019,
+ "fcf_yield": 13.59781701447954,
+ "per_band_pos": null,
  "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 0.5135106181276838,
- "per_vs_sector": 0.7073892567567567,
- "pbr_vs_sector": 1.3144192222222222,
+ "ev_ebit_vs_sector": 0.49907113632285616,
+ "per_vs_sector": 0.6929419594594594,
+ "pbr_vs_sector": 1.2875742222222224,
  "price_chg": {
   "d": 2.1628498727735312,
   "w": 4.666319082377468,
@@ -47,7 +47,7 @@
   "y": -7.912844036697253
  },
  "div_yield": 3.23785803237858,
- "implied_fcf_growth": -0.0597,
+ "implied_fcf_growth": -0.0627,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,12 +64,12 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-01T08:17:27Z"
+  "fetched": "2026-12-02T15:06:52Z"
  },
  "etf_top": null,
  "metric_scores": {
   "rev_cagr": 103.51433006715851,
-  "eps_cagr": 103.74263993256187,
+  "eps_cagr": null,
   "op_margin": 110.0,
   "earnings_stability": 106.77598571034015,
   "equity_ratio": 110.0,
@@ -83,7 +83,7 @@
  },
  "metric_raw": {
   "rev_cagr": 6.1628970604426625,
-  "eps_cagr": 9.865431912330425,
+  "eps_cagr": null,
   "op_margin": 16.36346216233025,
   "earnings_stability": 1.0358476713378235,
   "equity_ratio": 69.3873730829687,
@@ -95,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 30.34060896754804
  },
- "_generated_at": "2026-12-01T08:56:27"
+ "_generated_at": "2026-12-02T15:56:57"
 }

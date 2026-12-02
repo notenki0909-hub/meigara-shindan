@@ -7,10 +7,10 @@
  "is_reit": false,
  "price": 6379.0,
  "price_date": "2026-12-01",
- "mcap": 970623221760,
- "q_score": 82.1,
+ "mcap": 969558130688,
+ "q_score": 78.8,
  "groups": {
-  "業績": 84.5771845188114,
+  "業績": 76.44729431279454,
   "財務": 91.80013163355622,
   "キャッシュフロー": 60.0,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 41.3,
+ "bt_score": 38.9,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
   "fcf_yield": 20.0,
-  "per_cheap": 30.0,
-  "pbr_cheap": 95.3
+  "per_cheap": 20.0,
+  "pbr_cheap": 95.4
  },
- "ev_ebit": 37.19184734383838,
- "fcf_yield": -0.6719394151907747,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.4053845531731607,
- "ev_ebit_vs_sector": 2.245884501439516,
- "per_vs_sector": 2.2639618784530384,
- "pbr_vs_sector": 0.33417532,
+ "ev_ebit": 37.14881336113131,
+ "fcf_yield": -0.6726775624450674,
+ "per_band_pos": null,
+ "pbr_band_pos": 0.4074398607622016,
+ "ev_ebit_vs_sector": 2.2555442235052405,
+ "per_vs_sector": 2.2267184530386737,
+ "pbr_vs_sector": 0.3338086,
  "price_chg": {
   "d": 1.5602611049196025,
   "w": 2.638777152051497,
@@ -65,31 +65,13 @@
    "shares_chg_pct": -5.060087568823024
   }
  },
- "data_notice": [
-  {
-   "tier": "confirmed",
-   "k": "eps",
-   "where": "EPS（1株利益）の推移",
-   "why": "自動チェックには引っかかりませんでしたが、手作業の確認でYahooの値の誤りが分かりました",
-   "how": "",
-   "confirm": {
-    "status": "error",
-    "note": "Yahooの2026/03期のEPS 273.04円は前の年（2025/03期、IR BANKでは273.03円）と同じ値。決算短信（2026年3月期）は、2026/03期 331.42円、2025/03期 273.04円。",
-    "date": "2026-11-12",
-    "replaced": "1株利益を、確認した値に置き換えて採点（最新期 331.42円）"
-   }
-  }
- ],
- "data_fix": {
-  "eps": "1株利益を、確認した値に置き換えて採点（最新期 331.42円）"
- },
  "data_asof": {
-  "fetched": "2026-12-01T09:06:36Z"
+  "fetched": "2026-12-02T16:08:39Z"
  },
  "etf_top": null,
  "metric_scores": {
   "rev_cagr": 102.10287638488879,
-  "eps_cagr": 108.96685513686201,
+  "eps_cagr": null,
   "op_margin": 53.28906000437129,
   "earnings_stability": 73.94994654912355,
   "equity_ratio": 110.0,
@@ -103,7 +85,7 @@
  },
  "metric_raw": {
   "rev_cagr": 4.892588746399906,
-  "eps_cagr": 16.656911677920604,
+  "eps_cagr": null,
   "op_margin": 5.8255855007649755,
   "earnings_stability": 0.7302121926574604,
   "equity_ratio": 69.26066502069746,
@@ -115,5 +97,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-01T09:06:37"
+ "_generated_at": "2026-12-02T16:08:41"
 }

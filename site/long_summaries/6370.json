@@ -7,10 +7,10 @@
  "is_reit": false,
  "price": 5377.0,
  "price_date": "2026-12-01",
- "mcap": 566301360128,
- "q_score": 101.5,
+ "mcap": 578518384640,
+ "q_score": 105.8,
  "groups": {
-  "業績": 95.98845147002743,
+  "業績": 106.68448606353768,
   "財務": 106.40994258661084,
   "キャッシュフロー": 102.92661634057413,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 74.3,
+ "bt_score": 70.8,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 101.43710838527032,
-  "fcf_yield": 81.13117344242627,
-  "per_cheap": 30.0,
-  "pbr_cheap": 84.8
+  "ev_ebit_vs_sector": 102.08929336766727,
+  "fcf_yield": 79.840218713549,
+  "per_cheap": 20.0,
+  "pbr_cheap": 81.2
  },
- "ev_ebit": 10.34813361231107,
- "fcf_yield": 4.58483800818197,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.34667661752327006,
- "ev_ebit_vs_sector": 0.7997012065155387,
+ "ev_ebit": 10.557727609669064,
+ "fcf_yield": 4.488016403516175,
+ "per_band_pos": null,
+ "pbr_band_pos": 0.28477298857200706,
+ "ev_ebit_vs_sector": 0.7768747321316456,
  "per_vs_sector": 4.002933151686376,
- "pbr_vs_sector": 1.0511859444444445,
+ "pbr_vs_sector": 1.0613691666666667,
  "price_chg": {
   "d": 1.1474793077501877,
   "w": -1.285111070313938,
@@ -47,7 +47,7 @@
   "y": -16.71313506815365
  },
  "div_yield": 2.4920959642923566,
- "implied_fcf_growth": 0.0889,
+ "implied_fcf_growth": 0.0918,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -67,8 +67,8 @@
   {
    "tier": "confirmed",
    "k": "per",
-   "where": "PER（Yahoo表示 22.4倍）",
-   "why": "直近4四半期の純利益（61.9億円）から求めたPERは91.6倍で、Yahoo表示と0.2倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
+   "where": "PER（Yahoo表示 22.9倍）",
+   "why": "直近4四半期の純利益（61.9億円）から求めたPERは91.6倍で、Yahoo表示と0.3倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
    "how": "IR BANK（irbank.net/6370/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認する",
    "confirm": {
     "status": "error",
@@ -82,12 +82,12 @@
   "per": "PERを、株価÷直近12か月の1株利益58.15円＝92.5倍に置き換えて採点"
  },
  "data_asof": {
-  "fetched": "2026-12-01T08:58:50Z"
+  "fetched": "2026-12-02T15:59:40Z"
  },
  "etf_top": null,
  "metric_scores": {
   "rev_cagr": 102.60719714435295,
-  "eps_cagr": 63.90034768949669,
+  "eps_cagr": null,
   "op_margin": 107.44626104626005,
   "earnings_stability": 110.0,
   "equity_ratio": 110.0,
@@ -101,7 +101,7 @@
  },
  "metric_raw": {
   "rev_cagr": 5.346477429917651,
-  "eps_cagr": -6.732387000913576,
+  "eps_cagr": null,
   "op_margin": 14.467756627756032,
   "earnings_stability": 1.1676716280374206,
   "equity_ratio": 60.44254121915872,
@@ -113,5 +113,5 @@
   "fcf_positive": 1,
   "fcf_payout": 43.66045293483285
  },
- "_generated_at": "2026-12-01T08:58:51"
+ "_generated_at": "2026-12-02T15:59:42"
 }

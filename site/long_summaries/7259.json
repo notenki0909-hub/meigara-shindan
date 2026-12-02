@@ -7,10 +7,10 @@
  "is_reit": false,
  "price": 2206.0,
  "price_date": "2026-12-01",
- "mcap": 1517139263488,
- "q_score": 101.3,
+ "mcap": 1507854909440,
+ "q_score": 99.5,
  "groups": {
-  "業績": 96.37986202853317,
+  "業績": 91.83981603804422,
   "財務": 105.37922569742894,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 100.6,
+ "bt_score": 101.0,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 102.56385645064475,
-  "fcf_yield": 105.47228255839393,
+  "ev_ebit_vs_sector": 102.82809588660581,
+  "fcf_yield": 105.62912370285832,
   "per_cheap": 109.6,
-  "pbr_cheap": 84.6
+  "pbr_cheap": 85.9
  },
- "ev_ebit": 7.040054124346036,
- "fcf_yield": 7.641684767518179,
+ "ev_ebit": 6.999475121789184,
+ "fcf_yield": 7.688737110857498,
  "per_band_pos": null,
- "pbr_band_pos": 0.2413114256955773,
- "ev_ebit_vs_sector": 0.7602650242274337,
+ "pbr_band_pos": 0.2674442901216775,
+ "ev_ebit_vs_sector": 0.7510166439687966,
  "per_vs_sector": 0.710864431772482,
- "pbr_vs_sector": 0.8000892222222222,
+ "pbr_vs_sector": 0.7951929999999999,
  "price_chg": {
   "d": 1.425287356321836,
   "w": 4.42603550295857,
@@ -47,7 +47,7 @@
   "y": -22.214386459802537
  },
  "div_yield": 3.399818676337262,
- "implied_fcf_growth": 0.019,
+ "implied_fcf_growth": 0.0182,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,22 +66,9 @@
  "data_notice": [
   {
    "tier": "confirmed",
-   "k": "eps",
-   "where": "EPS（1株利益）の推移",
-   "why": "最新期の1株利益が、前の年と同じ値です（更新遅れの疑い）。EPSの成長率が、実際より低く（または高く）計算されている可能性があります",
-   "how": "IR BANK（irbank.net/7259/results）の最新期のEPSと、決算短信の1株当たり当期純利益を、Yahooの値と比べる",
-   "confirm": {
-    "status": "error",
-    "note": "Yahooの2026/03期のEPS 137.81円は前の年（2025/03期）と同じ値。決算短信（2026年3月期）は、2026/03期 232.64円、2025/03期 137.81円。",
-    "date": "2026-11-12",
-    "replaced": "1株利益を、確認した値に置き換えて採点（最新期 232.64円）"
-   }
-  },
-  {
-   "tier": "confirmed",
    "k": "per",
-   "where": "PER（Yahoo表示 29.6倍）",
-   "why": "直近4四半期の純利益（1,515.5億円）から求めたPERは10.0倍で、Yahoo表示と3.0倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
+   "where": "PER（Yahoo表示 29.0倍）",
+   "why": "直近4四半期の純利益（1,515.5億円）から求めたPERは10.0倍で、Yahoo表示と2.9倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
    "how": "IR BANK（irbank.net/7259/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認する",
    "confirm": {
     "status": "error",
@@ -92,16 +79,15 @@
   }
  ],
  "data_fix": {
-  "eps": "1株利益を、確認した値に置き換えて採点（最新期 232.64円）",
   "per": "PERを、株価÷直近12か月の1株利益209.68円＝10.5倍に置き換えて採点"
  },
  "data_asof": {
-  "fetched": "2026-12-01T08:28:10Z"
+  "fetched": "2026-12-02T15:20:51Z"
  },
  "etf_top": null,
  "metric_scores": {
   "rev_cagr": 102.38182264592687,
-  "eps_cagr": 110.0,
+  "eps_cagr": null,
   "op_margin": 63.137625468205776,
   "earnings_stability": 110.0,
   "equity_ratio": 105.84573543184656,
@@ -115,7 +101,7 @@
  },
  "metric_raw": {
   "rev_cagr": 5.143640381334191,
-  "eps_cagr": 70.92170887543388,
+  "eps_cagr": null,
   "op_margin": 4.470643820230866,
   "earnings_stability": 1.1274009322860719,
   "equity_ratio": 48.76860314776984,
@@ -127,5 +113,5 @@
   "fcf_positive": 1,
   "fcf_payout": 38.69668348643637
  },
- "_generated_at": "2026-12-01T09:02:29"
+ "_generated_at": "2026-12-02T16:03:54"
 }

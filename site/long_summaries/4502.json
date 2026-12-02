@@ -7,7 +7,7 @@
  "is_reit": false,
  "price": 7167.0,
  "price_date": "2026-12-01",
- "mcap": 11448916901888,
+ "mcap": 11377031774208,
  "q_score": 86.7,
  "groups": {
   "業績": 69.59290628526563,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 47.2,
+ "bt_score": 47.4,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 92.99345494089388,
+  "fcf_yield": 93.4546599311204,
   "per_cheap": 20.0,
-  "pbr_cheap": 55.7
+  "pbr_cheap": 56.1
  },
- "ev_ebit": 33.88021750817202,
- "fcf_yield": 5.474509120567041,
+ "ev_ebit": 33.72544310208827,
+ "fcf_yield": 5.50909949483403,
  "per_band_pos": null,
  "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 2.758975367114985,
- "per_vs_sector": 17.17123743315508,
- "pbr_vs_sector": 1.2864785,
+ "ev_ebit_vs_sector": 2.7849251116505593,
+ "per_vs_sector": 17.109416042780747,
+ "pbr_vs_sector": 1.278401,
  "price_chg": {
   "d": -0.25052192066805645,
   "w": 1.51558073654392,
@@ -47,7 +47,7 @@
   "y": 61.309925725860914
  },
  "div_yield": 2.8463792381749684,
- "implied_fcf_growth": 0.0648,
+ "implied_fcf_growth": 0.0639,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -63,26 +63,8 @@
    "shares_chg_pct": 1.628018587023794
   }
  },
- "data_notice": [
-  {
-   "tier": "confirmed",
-   "k": "eps",
-   "where": "EPS（1株利益）の推移",
-   "why": "最新期の1株利益が、純利益÷平均株式数と大きく食い違っています（株式分割の反映ずれ・訂正前の値などの疑い）。ただし、Yahoo側の純利益・株式数の方がずれていて、1株利益は正しい場合も多くあります",
-   "how": "IR BANK（irbank.net/4502/results）の最新期のEPSと、決算短信の1株当たり当期純利益を、Yahooの値と比べる",
-   "confirm": {
-    "status": "error",
-    "note": "Yahooの2026/03期のEPS 121.75円は、2026/6/5の決算修正（米国の訴訟による引当金の計上）の前の値と見られる。修正後はIR BANKのとおり赤字で、EPS -96.75円（親会社の所有者に帰属する当期損失1,524億円）",
-    "date": "2026-11-08",
-    "replaced": "1株利益を、確認した値に置き換えて採点（最新期 -96.75円）"
-   }
-  }
- ],
- "data_fix": {
-  "eps": "1株利益を、確認した値に置き換えて採点（最新期 -96.75円）"
- },
  "data_asof": {
-  "fetched": "2026-12-01T08:13:27Z"
+  "fetched": "2026-12-02T15:01:32Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -113,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 49.76307173900557
  },
- "_generated_at": "2026-12-01T08:54:35"
+ "_generated_at": "2026-12-02T15:54:49"
 }

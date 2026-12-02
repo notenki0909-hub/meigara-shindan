@@ -7,10 +7,10 @@
  "is_reit": false,
  "price": 3550.0,
  "price_date": "2026-12-01",
- "mcap": 356943888384,
- "q_score": 100.9,
+ "mcap": 356441161728,
+ "q_score": 98.5,
  "groups": {
-  "業績": 92.3048542781045,
+  "業績": 86.406472370806,
   "財務": 110.0,
   "キャッシュフロー": 100.49133319490176,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 78.1,
+ "bt_score": 86.3,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 103.15174094129752,
-  "fcf_yield": 61.97485138209825,
-  "per_cheap": 72.2,
+  "ev_ebit_vs_sector": 103.06956419735882,
+  "fcf_yield": 62.03405295289642,
+  "per_cheap": 104.9,
   "pbr_cheap": 75.0
  },
- "ev_ebit": 12.249250950423955,
- "fcf_yield": 3.1481138536573687,
- "per_band_pos": 0.0,
+ "ev_ebit": 12.230049718432511,
+ "fcf_yield": 3.1525539714672313,
+ "per_band_pos": null,
  "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 0.7396890670545867,
- "per_vs_sector": 0.8382092817679557,
- "pbr_vs_sector": 0.36045623,
+ "ev_ebit_vs_sector": 0.7425652530924415,
+ "per_vs_sector": 0.8264329834254143,
+ "pbr_vs_sector": 0.35994855,
  "price_chg": {
   "d": 1.2838801711840153,
   "w": 0.4243281471004279,
@@ -47,7 +47,7 @@
   "y": 8.72894333843799
  },
  "div_yield": 2.8169014084507045,
- "implied_fcf_growth": 0.14,
+ "implied_fcf_growth": 0.1398,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -63,31 +63,13 @@
    "shares_chg_pct": -1.046884442388507
   }
  },
- "data_notice": [
-  {
-   "tier": "confirmed",
-   "k": "eps",
-   "where": "EPS（1株利益）の推移",
-   "why": "最新期の1株利益が、前の年と同じ値です（更新遅れの疑い）。EPSの成長率が、実際より低く（または高く）計算されている可能性があります",
-   "how": "IR BANK（irbank.net/9409/results）の最新期のEPSと、決算短信の1株当たり当期純利益を、Yahooの値と比べる",
-   "confirm": {
-    "status": "error",
-    "note": "Yahooの2026/03期のEPS 254.04円は、前の年（2025/03期）と同じ値で誤り。決算短信（2026年3月期）は、2026/03期 294.33円、2025/03期 254.04円",
-    "date": "2026-11-12",
-    "replaced": "1株利益を、確認した値に置き換えて採点（最新期 294.33円）"
-   }
-  }
- ],
- "data_fix": {
-  "eps": "1株利益を、確認した値に置き換えて採点（最新期 294.33円）"
- },
  "data_asof": {
-  "fetched": "2026-12-01T08:43:31Z"
+  "fetched": "2026-12-02T15:40:50Z"
  },
  "etf_top": null,
  "metric_scores": {
   "rev_cagr": 100.76057463631497,
-  "eps_cagr": 110.0,
+  "eps_cagr": null,
   "op_margin": 63.561123106333966,
   "earnings_stability": 94.89771936976908,
   "equity_ratio": 110.0,
@@ -101,7 +83,7 @@
  },
  "metric_raw": {
   "rev_cagr": 3.684517172683477,
-  "eps_cagr": 21.668020260797526,
+  "eps_cagr": null,
   "op_margin": 7.712224621266793,
   "earnings_stability": 0.8506618863761721,
   "equity_ratio": 80.06621821379466,
@@ -113,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 65.57800124588414
  },
- "_generated_at": "2026-12-01T09:06:43"
+ "_generated_at": "2026-12-02T16:08:47"
 }

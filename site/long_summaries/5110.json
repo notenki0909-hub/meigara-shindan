@@ -7,10 +7,10 @@
  "is_reit": false,
  "price": 1956.0,
  "price_date": "2026-12-01",
- "mcap": 514127560704,
- "q_score": 75.0,
+ "mcap": 509922017280,
+ "q_score": 67.6,
  "groups": {
-  "業績": 54.95797467625477,
+  "業績": 36.61063290167303,
   "財務": 104.0697234666803,
   "キャッシュフロー": 60.0,
   "金融品質": null,
@@ -28,15 +28,15 @@
   "ev_ebit_vs_sector": 20.0,
   "fcf_yield": 20.0,
   "per_cheap": 110.0,
-  "pbr_cheap": 72.8
+  "pbr_cheap": 72.9
  },
- "ev_ebit": 20.090342423360845,
- "fcf_yield": -5.5725470077443955,
+ "ev_ebit": 19.97578429571518,
+ "fcf_yield": -5.618506169398875,
  "per_band_pos": null,
  "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 2.1695834150497673,
+ "ev_ebit_vs_sector": 2.1433244952484096,
  "per_vs_sector": 0.581648455955295,
- "pbr_vs_sector": 0.7758026,
+ "pbr_vs_sector": 0.7694565555555556,
  "price_chg": {
   "d": 0.5914116739521802,
   "w": 3.164556962025311,
@@ -67,7 +67,7 @@
   {
    "tier": "confirmed",
    "k": "per",
-   "where": "PER（Yahoo表示 16.2倍）",
+   "where": "PER（Yahoo表示 16.1倍）",
    "why": "直近4四半期の純利益（743.3億円）から求めたPERは6.9倍で、Yahoo表示と2.3倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
    "how": "IR BANK（irbank.net/5110/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認する",
    "confirm": {
@@ -82,12 +82,12 @@
   "per": "PERを、株価÷直近12か月の1株利益227.22円＝8.6倍に置き換えて採点"
  },
  "data_asof": {
-  "fetched": "2026-12-01T08:56:27Z"
+  "fetched": "2026-12-02T15:56:57Z"
  },
  "etf_top": null,
  "metric_scores": {
   "rev_cagr": 20.31663563919905,
-  "eps_cagr": 110.0,
+  "eps_cagr": null,
   "op_margin": 69.51526306582004,
   "earnings_stability": 20.0,
   "equity_ratio": 106.03257320660597,
@@ -101,7 +101,7 @@
  },
  "metric_raw": {
   "rev_cagr": -14.928756981180214,
-  "eps_cagr": 74.9252901940791,
+  "eps_cagr": null,
   "op_margin": 5.427289459873006,
   "earnings_stability": 0.41325786943712206,
   "equity_ratio": 49.048859809908954,
@@ -113,5 +113,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-01T08:56:29"
+ "_generated_at": "2026-12-02T15:56:59"
 }

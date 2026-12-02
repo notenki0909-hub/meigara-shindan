@@ -5,12 +5,12 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 2148.5,
- "price_date": "2026-12-01",
- "mcap": 837644713984,
- "q_score": 86.7,
+ "price": 2178.5,
+ "price_date": "2026-12-02",
+ "mcap": 849340989440,
+ "q_score": 82.0,
  "groups": {
-  "業績": 75.20194504488532,
+  "業績": 63.60259339318043,
   "財務": 89.27181025340161,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 50.9,
+ "bt_score": 48.0,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 69.73628154970856,
-  "per_cheap": 30.0,
-  "pbr_cheap": 83.9
+  "fcf_yield": 69.05136317605735,
+  "per_cheap": 20.0,
+  "pbr_cheap": 82.8
  },
- "ev_ebit": 41.48748676122273,
- "fcf_yield": 3.7302211162281425,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.7901084650567203,
- "ev_ebit_vs_sector": 2.522035669375242,
- "per_vs_sector": 6.948577,
- "pbr_vs_sector": 1.3687395,
+ "ev_ebit": 41.96611652166796,
+ "fcf_yield": 3.678852238204301,
+ "per_band_pos": null,
+ "pbr_band_pos": 0.7734015927422941,
+ "ev_ebit_vs_sector": 2.5825302474872593,
+ "per_vs_sector": 7.0960905,
+ "pbr_vs_sector": 1.3878515,
  "price_chg": {
-  "d": -0.7162661737523113,
-  "w": -1.150218541522885,
-  "m": 10.576428203808552,
-  "3m": 11.465629053177695,
-  "6m": 28.077496274217584,
-  "9m": 21.28139994355067,
-  "y": 33.28163771712158
+  "d": 1.3963230160577211,
+  "w": -5.076252723311548,
+  "m": 10.668021336042678,
+  "3m": 13.670753978606843,
+  "6m": 36.15625,
+  "9m": 25.598155087921583,
+  "y": 34.24327917497683
  },
- "div_yield": 1.7686758203397719,
- "implied_fcf_growth": 0.1169,
+ "div_yield": 1.7443194858847832,
+ "implied_fcf_growth": 0.1188,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -67,8 +67,8 @@
   {
    "tier": "check",
    "k": "per",
-   "where": "PER（Yahoo表示 139.0倍）",
-   "why": "直近4四半期の純利益（3,103.9億円）から求めたPERは2.7倍で、Yahoo表示と51.5倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
+   "where": "PER（Yahoo表示 141.9倍）",
+   "why": "直近4四半期の純利益（3,103.9億円）から求めたPERは2.7倍で、Yahoo表示と51.9倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
    "how": "IR BANK（irbank.net/2501/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認する",
    "confirm": {
     "status": "unclear",
@@ -78,12 +78,12 @@
   }
  ],
  "data_asof": {
-  "fetched": "2026-12-01T08:03:53Z"
+  "fetched": "2026-12-02T14:49:01Z"
  },
  "etf_top": null,
  "metric_scores": {
   "rev_cagr": 95.30413624234055,
-  "eps_cagr": 110.0,
+  "eps_cagr": null,
   "op_margin": 65.47495269906345,
   "earnings_stability": 30.028691238137274,
   "equity_ratio": 82.61602084576278,
@@ -97,7 +97,7 @@
  },
  "metric_raw": {
   "rev_cagr": 1.9434306545266233,
-  "eps_cagr": 52.904862648603746,
+  "eps_cagr": null,
   "op_margin": 4.821242904859518,
   "earnings_stability": 0.47766497461928936,
   "equity_ratio": 33.48100781716104,
@@ -109,5 +109,5 @@
   "fcf_positive": 1,
   "fcf_payout": 12.977661140626001
  },
- "_generated_at": "2026-12-01T08:51:36"
+ "_generated_at": "2026-12-02T15:51:24"
 }
