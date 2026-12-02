@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-01T12:35:01",
+ "generated_at": "2026-12-02T01:01:53",
  "market": "us",
  "screen": {
   "_meta": {
@@ -21,7 +21,7 @@
   ]
  },
  "source": "universe_candidates_us.json の index に S&P500 を含む銘柄",
- "count": 506,
+ "count": 507,
  "tickers": [
   {
    "ticker": "A",
@@ -1764,6 +1764,11 @@
    "gics_sector": "Energy"
   },
   {
+   "ticker": "OKTA",
+   "name": "Okta, Inc.",
+   "gics_sector": "Information Technology"
+  },
+  {
    "ticker": "OMC",
    "name": "Omnicom Group",
    "gics_sector": "Communication Services"
@@ -2554,5 +2559,5 @@
    "gics_sector": "Health Care"
   }
  ],
- "_monthly_check_note": "2026-11-01 の月次チェックで 3 銘柄を追加。次の四半期フル再構築(universe-long-quarterly.yml)で正式なリストに置き換わる。"
+ "_monthly_check_note": "2026-12-02 の月次チェックで 1 銘柄を追加。次の四半期フル再構築(universe-long-quarterly.yml)で正式なリストに置き換わる。"
 }
