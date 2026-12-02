@@ -1,8 +1,8 @@
 {
  "code": "6339",
  "name": "新東工業",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:22:53",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:13:56",
  "jp_sector": "機械",
  "industry": "Specialty Industrial Machinery",
  "is_simple": false,
@@ -16,7 +16,7 @@
  },
  "price": 1045.0,
  "price_date": "2026-12-01",
- "mcap": 54454759424,
+ "mcap": 54194208768,
  "sel_score": 73.6,
  "tim_score": 106.4,
  "sel_label": "選定スコア中位（一部に弱点）",
@@ -46,8 +46,8 @@
  "streak_up": 0,
  "streak_flat": 16,
  "payout_ni": null,
- "payout_state": "赤字",
- "payout_fy": "2026年3月期",
+ "payout_state": null,
+ "payout_fy": null,
  "roe": -11.166,
  "div_policy": null,
  "dgr5": 12.888132073019754,
@@ -56,7 +56,7 @@
  "fcf_positive": 1,
  "fcf_payout": 3920.3389830508477,
  "per_vs_sector": null,
- "pbr_vs_sector": 0.25829297222222225,
+ "pbr_vs_sector": 0.2570571111111111,
  "per_band_pos": null,
  "yield_band_pos": 0.7246390665698211,
  "next_earn": null,
@@ -67,7 +67,6 @@
  "interest_coverage": -10.35419968304279,
  "warnings": [
   "⚠ FCF配当性向が100%超（3920%：フリーCFで配当を賄えていない）",
-  "⚠ 直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）",
   "⚠ バリュートラップ注意：PBR 0.46倍（1倍割れ）かつROE -14.6%（5%未満）"
  ],
  "roa": -7.15,
@@ -78,15 +77,11 @@
    "t": "FCF配当性向が100%超（3920%：フリーCFで配当を賄えていない）"
   },
   {
-   "k": "payout_loss",
-   "t": "直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）"
-  },
-  {
    "k": "trap",
    "t": "バリュートラップ注意：PBR 0.46倍（1倍割れ）かつROE -14.6%（5%未満）"
   }
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-01T08:22:54"
+ "_generated_at": "2026-12-02T15:13:59"
 }

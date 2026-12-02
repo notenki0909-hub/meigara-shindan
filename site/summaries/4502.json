@@ -1,8 +1,8 @@
 {
  "code": "4502",
  "name": "武田薬品工業",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:13:27",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:01:32",
  "jp_sector": "医薬品",
  "industry": "Drug Manufacturers - Specialty & Generic",
  "is_simple": false,
@@ -16,9 +16,9 @@
  },
  "price": 7167.0,
  "price_date": "2026-12-01",
- "mcap": 11448916901888,
+ "mcap": 11377031774208,
  "sel_score": 83.7,
- "tim_score": 49.8,
+ "tim_score": 49.9,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア下位（やや割高水準）",
  "comment": "選定は中位、買い時は下位（やや割高水準）。",
@@ -39,15 +39,15 @@
   "配当の持続力": 76.9,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 56.2,
-  "株価バリュエーション": 45.7,
+  "株価バリュエーション": 46.1,
   "金利スプレッド": 66.6
  },
  "div_yield": 2.8463792381749684,
  "streak_up": 3,
  "streak_flat": 26,
  "payout_ni": null,
- "payout_state": "赤字",
- "payout_fy": "2026年3月期",
+ "payout_state": null,
+ "payout_fy": null,
  "roe": 0.5640000000000001,
  "div_policy": 106.0,
  "dgr5": 2.1295687600135116,
@@ -55,40 +55,21 @@
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 49.76307173900557,
- "per_vs_sector": 17.17123743315508,
- "pbr_vs_sector": 1.2864785,
+ "per_vs_sector": 17.109416042780747,
+ "pbr_vs_sector": 1.278401,
  "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-01-28",
  "earn_disc_date": "2026-10-28",
  "buyback_yen": 51603000000.0,
- "total_yield": 3.297103096529555,
+ "total_yield": 3.299950969573181,
  "total_payout": null,
  "interest_coverage": 0.03894061016857612,
- "warnings": [
-  "⚠ 直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）"
- ],
+ "warnings": [],
  "roa": -0.98,
  "leverage": 2.09,
- "insight_flags": [
-  {
-   "k": "payout_loss",
-   "t": "直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）"
-  }
- ],
- "review": [
-  {
-   "k": "eps",
-   "where": "EPS（1株利益）の推移",
-   "why": "【確認済み】Yahooの121.75円は、2026-05-13の当初の決算短信の値。2026-06-05に修正された決算短信（米国の反トラスト訴訟の陪審評決を受け、訴訟引当金4,025億円を追加計上）では、2026年3月期のEPSは-96.75円（親会社の所有者に帰属する当期損失1,524億円）（2026-11-12）。最新期の1株利益が、純利益÷平均株式数と大きく食い違う（株式分割の反映ずれ・訂正前の値など）。EPSの成長率が正しく計算できないため、採点から外しています",
-   "how": "IR BANK・決算短信で確認済み。Yahooの値が直るまで「―」のままにします（直ったかは夜間更新で自動判定）",
-   "keys": [
-    "eps_cagr"
-   ],
-   "names": [],
-   "confirmed": "error"
-  }
- ],
+ "insight_flags": [],
+ "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-01T08:13:28"
+ "_generated_at": "2026-12-02T15:01:36"
 }

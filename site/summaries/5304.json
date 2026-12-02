@@ -1,8 +1,8 @@
 {
  "code": "5304",
  "name": "ＳＥＣカーボン",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:18:27",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:08:10",
  "jp_sector": "化学",
  "industry": "Specialty Chemicals",
  "is_simple": false,
@@ -16,9 +16,9 @@
  },
  "price": 2128.0,
  "price_date": "2026-12-01",
- "mcap": 41825849344,
+ "mcap": 41766883328,
  "sel_score": 81.0,
- "tim_score": 94.6,
+ "tim_score": 96.7,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
@@ -28,9 +28,9 @@
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": 72.7,
@@ -39,15 +39,15 @@
   "配当の持続力": 52.5,
   "配当利回りセオリー": 105.5,
   "利回り水準とChowder": 109.0,
-  "株価バリュエーション": 56.7,
+  "株価バリュエーション": 65.0,
   "金利スプレッド": null
  },
  "div_yield": 4.6992481203007515,
  "streak_up": 0,
  "streak_flat": 5,
  "payout_ni": null,
- "payout_state": "赤字",
- "payout_fy": "2026年3月期",
+ "payout_state": null,
+ "payout_fy": null,
  "roe": 0.28600001,
  "div_policy": null,
  "dgr5": 20.11244339814313,
@@ -55,9 +55,9 @@
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 48.10369659145463,
- "per_vs_sector": 9.816946875,
- "pbr_vs_sector": 0.4132623384615384,
- "per_band_pos": 0.0,
+ "per_vs_sector": 9.8031078125,
+ "pbr_vs_sector": 0.41267973076923076,
+ "per_band_pos": null,
  "yield_band_pos": 0.821951039721295,
  "next_earn": null,
  "earn_disc_date": null,
@@ -66,16 +66,11 @@
  "total_payout": null,
  "interest_coverage": null,
  "warnings": [
-  "⚠ 直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）",
   "⚠ バリュートラップ注意：PBR 0.54倍（1倍割れ）かつROE -0.1%（5%未満）"
  ],
  "roa": -0.09,
  "leverage": 1.12,
  "insight_flags": [
-  {
-   "k": "payout_loss",
-   "t": "直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）"
-  },
   {
    "k": "trap",
    "t": "バリュートラップ注意：PBR 0.54倍（1倍割れ）かつROE -0.1%（5%未満）"
@@ -83,5 +78,5 @@
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-01T08:18:30"
+ "_generated_at": "2026-12-02T15:08:13"
 }

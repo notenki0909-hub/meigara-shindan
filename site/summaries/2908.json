@@ -1,82 +1,83 @@
 {
  "code": "2908",
  "name": "フジッコ",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:05:34",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T14:51:15",
  "jp_sector": "食料品",
  "industry": "Packaged Foods",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 32,
-  "rank": 31,
+  "dev": 31,
+  "rank": 32,
   "n": 31,
   "basis": "業種",
   "name": "食料品"
  },
- "price": 1614.0,
- "price_date": "2026-12-01",
- "mcap": 45963358208,
- "sel_score": 76.6,
- "tim_score": 84.0,
+ "price": 1634.0,
+ "price_date": "2026-12-02",
+ "mcap": 46532915200,
+ "sel_score": 76.4,
+ "tim_score": 80.3,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
+ "comment": "※データ不足（銘柄選定のカバレッジ低）。点数は目安、参考程度に。　買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  12,
+  10,
   16,
-  "中"
+  "低"
  ],
  "cov_tim": [
-  7,
+  6,
   7,
   "高"
  ],
  "groups": {
-  "業績": 74.9,
+  "業績": 71.0,
   "財務": 110.0,
   "キャッシュフロー": 60.0,
-  "配当の持続力": 56.4,
-  "配当利回りセオリー": 109.7,
-  "利回り水準とChowder": 59.8,
-  "株価バリュエーション": 80.0,
-  "金利スプレッド": 66.7
+  "配当の持続力": 59.4,
+  "配当利回りセオリー": 108.6,
+  "利回り水準とChowder": 59.1,
+  "株価バリュエーション": 65.0,
+  "金利スプレッド": 65.7
  },
- "div_yield": 2.8500619578686495,
+ "div_yield": 2.8151774785801713,
  "streak_up": 0,
  "streak_flat": 15,
- "payout_ni": 91.66998804304504,
+ "payout_ni": null,
  "payout_state": null,
- "payout_fy": "2026年3月期",
+ "payout_fy": null,
  "roe": 1.8579999999999999,
  "div_policy": null,
  "dgr5": 2.8346722100213606,
- "chowder": 5.68473416789001,
+ "chowder": 5.649849688601532,
  "ocf_positive": 1,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 1.7441106999999998,
- "pbr_vs_sector": 0.5507866666666666,
- "per_band_pos": 1.0,
- "yield_band_pos": 0.987053323821062,
+ "per_vs_sector": 1.7505893499999998,
+ "pbr_vs_sector": 0.55761175,
+ "per_band_pos": null,
+ "yield_band_pos": 0.9444676354618503,
  "next_earn": null,
  "earn_disc_date": null,
  "buyback_yen": 0.0,
- "total_yield": 2.8500619578686495,
+ "total_yield": 2.8151774785801713,
  "total_payout": 91.94677871148458,
  "interest_coverage": null,
  "warnings": [
-  "⚠ バリュートラップ注意：PBR 0.66倍（1倍割れ）かつROE 2.1%（5%未満）"
+  "銘柄選定スコアは取得できた指標が少なく（10/16・カバレッジ低）、点数は目安です。",
+  "⚠ バリュートラップ注意：PBR 0.67倍（1倍割れ）かつROE 2.1%（5%未満）"
  ],
  "roa": 1.78,
  "leverage": 1.15,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：PBR 0.66倍（1倍割れ）かつROE 2.1%（5%未満）"
+   "t": "バリュートラップ注意：PBR 0.67倍（1倍割れ）かつROE 2.1%（5%未満）"
   }
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-01T08:05:36"
+ "_generated_at": "2026-12-02T14:51:18"
 }

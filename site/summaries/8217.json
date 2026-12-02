@@ -1,29 +1,29 @@
 {
  "code": "8217",
  "name": "オークワ",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:35:52",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:30:44",
  "jp_sector": "小売業",
  "industry": "Department Stores",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 27,
-  "rank": 44,
+  "dev": 30,
+  "rank": 43,
   "n": 45,
   "basis": "業種",
   "name": "小売業"
  },
  "price": 759.0,
  "price_date": "2026-12-01",
- "mcap": 30893940736,
- "sel_score": 68.6,
+ "mcap": 31178866688,
+ "sel_score": 72.4,
  "tim_score": 92.7,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  16,
+  14,
   16,
   "高"
  ],
@@ -33,10 +33,10 @@
   "中"
  ],
  "groups": {
-  "業績": 41.2,
+  "業績": 48.2,
   "財務": 105.2,
   "キャッシュフロー": 103.3,
-  "配当の持続力": 44.0,
+  "配当の持続力": 50.0,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 59.0,
   "株価バリュエーション": 110.0,
@@ -45,9 +45,9 @@
  "div_yield": 3.4255599472990776,
  "streak_up": 0,
  "streak_flat": 15,
- "payout_ni": 403.7267080745341,
+ "payout_ni": null,
  "payout_state": null,
- "payout_fy": "2026年2月期",
+ "payout_fy": null,
  "roe": -0.214,
  "div_policy": null,
  "dgr5": 0.0,
@@ -56,26 +56,21 @@
  "fcf_positive": 1,
  "fcf_payout": 14.096338102113137,
  "per_vs_sector": null,
- "pbr_vs_sector": 0.20937377,
+ "pbr_vs_sector": 0.21130475,
  "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": null,
  "earn_disc_date": null,
  "buyback_yen": 1000000000.0,
- "total_yield": 6.66244063061936,
+ "total_yield": 6.632860616713326,
  "total_payout": 785.6060606060606,
  "interest_coverage": 5.126984126984127,
  "warnings": [
-  "⚠ 配当性向が100%超（404%：純利益を上回る配当）",
   "⚠ バリュートラップ注意：PBR 0.42倍（1倍割れ）かつROE 0.4%（5%未満）"
  ],
  "roa": 0.2,
  "leverage": 1.74,
  "insight_flags": [
-  {
-   "k": "payout",
-   "t": "配当性向が100%超（404%：純利益を上回る配当）"
-  },
   {
    "k": "trap",
    "t": "バリュートラップ注意：PBR 0.42倍（1倍割れ）かつROE 0.4%（5%未満）"
@@ -83,5 +78,5 @@
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-01T08:35:54"
+ "_generated_at": "2026-12-02T15:30:48"
 }

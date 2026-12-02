@@ -1,54 +1,54 @@
 {
  "code": "8418",
  "name": "山口フィナンシャルグループ",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:38:03",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:33:32",
  "jp_sector": "銀行業",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
  "sel_dev": {
-  "dev": 48,
-  "rank": 22,
+  "dev": 46,
+  "rank": 25,
   "n": 38,
   "basis": "業種",
   "name": "銀行業"
  },
  "price": 2855.5,
  "price_date": "2026-12-01",
- "mcap": 575508316160,
- "sel_score": 75.8,
- "tim_score": 76.8,
+ "mcap": 570570506240,
+ "sel_score": 73.8,
+ "tim_score": 81.9,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
+  4,
   5,
-  5,
-  "高"
+  "中"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "配当の持続力": 95.1,
+  "配当の持続力": 93.9,
   "配当利回りセオリー": 56.9,
   "利回り水準とChowder": 105.0,
-  "株価バリュエーション": 80.6,
+  "株価バリュエーション": 101.7,
   "金利スプレッド": null,
-  "金融品質": 67.5
+  "金融品質": 65.2
  },
  "div_yield": 3.502013657853266,
  "streak_up": 15,
  "streak_flat": 19,
- "payout_ni": 40.70728914896324,
+ "payout_ni": null,
  "payout_state": null,
- "payout_fy": "2026年3月期",
+ "payout_fy": null,
  "roe": 5.426,
  "div_policy": null,
  "dgr5": 19.74057110829954,
@@ -56,29 +56,29 @@
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 0.9617956287425149,
- "pbr_vs_sector": 0.84923875,
- "per_band_pos": 0.0,
+ "per_vs_sector": 0.9535434730538922,
+ "pbr_vs_sector": 0.8419523,
+ "per_band_pos": null,
  "yield_band_pos": 0.16879616002943057,
  "next_earn": "2027-02-05",
  "earn_disc_date": null,
  "buyback_yen": 12083000000.0,
- "total_yield": 5.601548914028564,
+ "total_yield": 5.619718633461925,
  "total_payout": 76.5026660203587,
  "interest_coverage": null,
  "warnings": [
   "銀行・保険・証券は自己資本比率・D/E・ROA・営業CFが構造的に別水準のため財務・CF・業績は参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。買い時は通常どおりの判定です。",
-  "⚠ バリュートラップ注意：PBR 0.85倍（1倍割れ）かつROE 4.9%（5%未満）"
+  "⚠ バリュートラップ注意：PBR 0.84倍（1倍割れ）かつROE 4.9%（5%未満）"
  ],
  "roa": 0.25,
  "leverage": 19.73,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：PBR 0.85倍（1倍割れ）かつROE 4.9%（5%未満）"
+   "t": "バリュートラップ注意：PBR 0.84倍（1倍割れ）かつROE 4.9%（5%未満）"
   }
  ],
  "review": [],
  "kind": "fin",
- "_generated_at": "2026-12-01T08:38:05"
+ "_generated_at": "2026-12-02T15:33:35"
 }

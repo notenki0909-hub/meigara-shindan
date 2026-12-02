@@ -1,8 +1,8 @@
 {
  "code": "4027",
  "name": "テイカ",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:10:14",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T14:57:14",
  "jp_sector": "化学",
  "industry": "Specialty Chemicals",
  "is_simple": false,
@@ -14,11 +14,11 @@
   "basis": "業種",
   "name": "化学"
  },
- "price": 2443.0,
- "price_date": "2026-12-01",
- "mcap": 54367662080,
+ "price": 2425.0,
+ "price_date": "2026-12-02",
+ "mcap": 53967081472,
  "sel_score": 72.5,
- "tim_score": 96.1,
+ "tim_score": 98.1,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
@@ -28,9 +28,9 @@
   "中"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": 64.7,
@@ -38,44 +38,39 @@
   "キャッシュフロー": 60.0,
   "配当の持続力": 55.8,
   "配当利回りセオリー": 110.0,
-  "利回り水準とChowder": 107.4,
-  "株価バリュエーション": 56.1,
+  "利回り水準とChowder": 107.6,
+  "株価バリュエーション": 64.2,
   "金利スプレッド": null
  },
- "div_yield": 4.502660663119116,
+ "div_yield": 4.536082474226804,
  "streak_up": 1,
  "streak_flat": 5,
  "payout_ni": null,
- "payout_state": "赤字",
- "payout_fy": "2026年3月期",
+ "payout_state": null,
+ "payout_fy": null,
  "roe": 0.992,
  "div_policy": null,
  "dgr5": 10.756634324829006,
- "chowder": 15.259294987948122,
+ "chowder": 15.29271679905581,
  "ocf_positive": 1,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 5.275272916666667,
- "pbr_vs_sector": 0.6713890769230769,
- "per_band_pos": 0.0,
+ "per_vs_sector": 5.2364046875,
+ "pbr_vs_sector": 0.6664422846153846,
+ "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": null,
  "earn_disc_date": null,
  "buyback_yen": 0.0,
- "total_yield": 4.502660663119116,
+ "total_yield": 4.536082474226804,
  "total_payout": null,
  "interest_coverage": -5.838028169014085,
  "warnings": [
-  "⚠ 直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）",
   "⚠ バリュートラップ注意：PBR 0.87倍（1倍割れ）かつROE -1.4%（5%未満）"
  ],
  "roa": -0.99,
  "leverage": 1.45,
  "insight_flags": [
-  {
-   "k": "payout_loss",
-   "t": "直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）"
-  },
   {
    "k": "trap",
    "t": "バリュートラップ注意：PBR 0.87倍（1倍割れ）かつROE -1.4%（5%未満）"
@@ -83,5 +78,5 @@
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-01T08:10:15"
+ "_generated_at": "2026-12-02T14:57:17"
 }

@@ -1,54 +1,54 @@
 {
  "code": "8524",
  "name": "北洋銀行",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:38:32",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:34:10",
  "jp_sector": "銀行業",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
  "sel_dev": {
-  "dev": 50,
-  "rank": 19,
+  "dev": 45,
+  "rank": 27,
   "n": 38,
   "basis": "業種",
   "name": "銀行業"
  },
  "price": 1132.0,
  "price_date": "2026-12-01",
- "mcap": 423500316672,
- "sel_score": 78.0,
- "tim_score": 75.7,
+ "mcap": 423874428928,
+ "sel_score": 72.9,
+ "tim_score": 80.4,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
+  4,
   5,
-  5,
-  "高"
+  "中"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "配当の持続力": 80.3,
+  "配当の持続力": 75.4,
   "配当利回りセオリー": 58.1,
   "利回り水準とChowder": 101.3,
-  "株価バリュエーション": 78.7,
+  "株価バリュエーション": 97.9,
   "金利スプレッド": null,
-  "金融品質": 77.0
+  "金融品質": 71.8
  },
  "div_yield": 3.224381625441696,
  "streak_up": 2,
  "streak_flat": 7,
- "payout_ni": 41.146216017634096,
+ "payout_ni": null,
  "payout_state": null,
- "payout_fy": "2026年3月期",
+ "payout_fy": null,
  "roe": 7.678999999999999,
  "div_policy": null,
  "dgr5": 22.865967908314722,
@@ -56,14 +56,14 @@
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 0.8278508982035929,
- "pbr_vs_sector": 1.0892859,
- "per_band_pos": 0.0,
+ "per_vs_sector": 0.8285822155688622,
+ "pbr_vs_sector": 1.0902481,
+ "per_band_pos": null,
  "yield_band_pos": 0.1806122637339767,
  "next_earn": "2027-02-09",
  "earn_disc_date": null,
  "buyback_yen": 2429000000.0,
- "total_yield": 3.7979349155756568,
+ "total_yield": 3.797428696514859,
  "total_payout": 56.69700402328034,
  "interest_coverage": null,
  "warnings": [
@@ -74,5 +74,5 @@
  "insight_flags": [],
  "review": [],
  "kind": "fin",
- "_generated_at": "2026-12-01T08:38:34"
+ "_generated_at": "2026-12-02T15:34:13"
 }

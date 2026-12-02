@@ -1,53 +1,53 @@
 {
  "code": "6420",
  "name": "ガリレイホールディングス",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:23:25",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:14:39",
  "jp_sector": "機械",
  "industry": "Specialty Industrial Machinery",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
   "dev": 55,
-  "rank": 18,
+  "rank": 19,
   "n": 50,
   "basis": "業種",
   "name": "機械"
  },
  "price": 3615.0,
  "price_date": "2026-12-01",
- "mcap": 145026220032,
- "sel_score": 98.1,
- "tim_score": 98.7,
+ "mcap": 147232702464,
+ "sel_score": 98.0,
+ "tim_score": 103.1,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "選定・買い時とも上位水準。",
+ "comment": "※データ不足（銘柄選定のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも上位水準。",
  "cov_sel": [
-  12,
+  10,
   16,
-  "中"
+  "低"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
-  "業績": 105.8,
+  "業績": 106.0,
   "財務": 110.0,
   "キャッシュフロー": 60.0,
-  "配当の持続力": 99.1,
+  "配当の持続力": 98.9,
   "配当利回りセオリー": 107.7,
   "利回り水準とChowder": 91.2,
-  "株価バリュエーション": 90.6,
+  "株価バリュエーション": 108.6,
   "金利スプレッド": null
  },
  "div_yield": 2.4619640387275243,
  "streak_up": 6,
  "streak_flat": 19,
- "payout_ni": 26.94443531692571,
+ "payout_ni": null,
  "payout_state": null,
- "payout_fy": "2026年3月期",
+ "payout_fy": null,
  "roe": 11.806,
  "div_policy": null,
  "dgr5": 25.346899410606795,
@@ -55,9 +55,9 @@
  "ocf_positive": 1,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 0.48148887445887445,
- "pbr_vs_sector": 0.6984173333333333,
- "per_band_pos": 0.14149470743883538,
+ "per_vs_sector": 0.4888144588744588,
+ "pbr_vs_sector": 0.7090433333333334,
+ "per_band_pos": null,
  "yield_band_pos": 0.9099824330436065,
  "next_earn": null,
  "earn_disc_date": null,
@@ -65,11 +65,13 @@
  "total_yield": null,
  "total_payout": 24.292858899729442,
  "interest_coverage": null,
- "warnings": [],
+ "warnings": [
+  "銘柄選定スコアは取得できた指標が少なく（10/16・カバレッジ低）、点数は目安です。"
+ ],
  "roa": 7.9,
  "leverage": 1.36,
  "insight_flags": [],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-01T08:23:28"
+ "_generated_at": "2026-12-02T15:14:43"
 }

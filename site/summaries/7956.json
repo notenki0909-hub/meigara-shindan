@@ -1,53 +1,53 @@
 {
  "code": "7956",
  "name": "ピジョン",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:31:47",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:25:40",
  "jp_sector": "化学",
  "industry": "Household & Personal Products",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 50,
-  "rank": 35,
+  "dev": 54,
+  "rank": 26,
   "n": 59,
   "basis": "業種",
   "name": "化学"
  },
  "price": 2396.5,
  "price_date": "2026-12-01",
- "mcap": 286267572224,
- "sel_score": 90.3,
- "tim_score": 65.2,
+ "mcap": 284535488512,
+ "sel_score": 94.5,
+ "tim_score": 61.7,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア中位（妥当水準）",
  "comment": "選定は上位水準、買い時は中位（妥当水準）。",
  "cov_sel": [
-  16,
+  14,
   16,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
-  "業績": 97.5,
+  "業績": 101.8,
   "財務": 109.8,
   "キャッシュフロー": 90.3,
-  "配当の持続力": 66.0,
+  "配当の持続力": 76.1,
   "配当利回りセオリー": 85.4,
   "利回り水準とChowder": 56.9,
-  "株価バリュエーション": 36.9,
+  "株価バリュエーション": 22.5,
   "金利スプレッド": null
  },
  "div_yield": 3.1712914667223036,
  "streak_up": 0,
  "streak_flat": 18,
- "payout_ni": 106.0711793440335,
+ "payout_ni": null,
  "payout_state": null,
- "payout_fy": "2025年12月期",
+ "payout_fy": null,
  "roe": 12.810000999999998,
  "div_policy": null,
  "dgr5": 1.087212085035083,
@@ -55,9 +55,9 @@
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 91.82129891085114,
- "per_vs_sector": 1.44331296875,
- "pbr_vs_sector": 2.6556724615384613,
- "per_band_pos": 0.2953625419122979,
+ "per_vs_sector": 1.4189923958333335,
+ "pbr_vs_sector": 2.6396043846153847,
+ "per_band_pos": null,
  "yield_band_pos": 0.4538237194151607,
  "next_earn": "2027-02-12",
  "earn_disc_date": "2026-11-04",
@@ -65,18 +65,11 @@
  "total_yield": 3.1712914667223036,
  "total_payout": 106.24270711785297,
  "interest_coverage": 155.86046511627907,
- "warnings": [
-  "⚠ 配当性向が100%超（106%：純利益を上回る配当）"
- ],
+ "warnings": [],
  "roa": 7.78,
  "leverage": 1.33,
- "insight_flags": [
-  {
-   "k": "payout",
-   "t": "配当性向が100%超（106%：純利益を上回る配当）"
-  }
- ],
+ "insight_flags": [],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-01T08:31:49"
+ "_generated_at": "2026-12-02T15:25:44"
 }

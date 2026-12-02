@@ -1,14 +1,14 @@
 {
  "code": "9535",
  "name": "広島ガス",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:49:38",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:48:48",
  "jp_sector": "石油・石炭製品",
  "industry": "Oil & Gas Integrated",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 29,
+  "dev": 28,
   "rank": 18,
   "n": 17,
   "basis": "グループ",
@@ -16,38 +16,38 @@
  },
  "price": 407.0,
  "price_date": "2026-12-01",
- "mcap": 28023078912,
- "sel_score": 74.3,
- "tim_score": 70.6,
+ "mcap": 28160784384,
+ "sel_score": 73.4,
+ "tim_score": 72.6,
  "sel_label": "選定スコア中位（一部に弱点）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定・買い時とも中位水準。",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  16,
+  14,
   16,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
-  "業績": 38.4,
+  "業績": 44.6,
   "財務": 104.5,
   "キャッシュフロー": 103.3,
-  "配当の持続力": 65.9,
+  "配当の持続力": 57.4,
   "配当利回りセオリー": 73.9,
   "利回り水準とChowder": 77.0,
-  "株価バリュエーション": 56.7,
+  "株価バリュエーション": 65.0,
   "金利スプレッド": null
  },
  "div_yield": 2.9484029484029484,
  "streak_up": 0,
  "streak_flat": 10,
- "payout_ni": 39.151712887438826,
+ "payout_ni": null,
  "payout_state": null,
- "payout_fy": "2026年3月期",
+ "payout_fy": null,
  "roe": 1.8190000000000002,
  "div_policy": null,
  "dgr5": 5.922384104881218,
@@ -55,9 +55,9 @@
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 20.866042035958472,
- "per_vs_sector": 1.9589912500000002,
- "pbr_vs_sector": 0.4385274444444444,
- "per_band_pos": 0.0,
+ "per_vs_sector": 1.9686178571428572,
+ "pbr_vs_sector": 0.44068236666666666,
+ "per_band_pos": null,
  "yield_band_pos": 0.33881322192376667,
  "next_earn": null,
  "earn_disc_date": null,
@@ -66,17 +66,17 @@
  "total_payout": 39.14489311163896,
  "interest_coverage": 17.267857142857142,
  "warnings": [
-  "⚠ バリュートラップ注意：PBR 0.39倍（1倍割れ）かつROE 2.9%（5%未満）"
+  "⚠ バリュートラップ注意：PBR 0.40倍（1倍割れ）かつROE 2.9%（5%未満）"
  ],
  "roa": 1.6,
  "leverage": 1.84,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：PBR 0.39倍（1倍割れ）かつROE 2.9%（5%未満）"
+   "t": "バリュートラップ注意：PBR 0.40倍（1倍割れ）かつROE 2.9%（5%未満）"
   }
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-01T08:49:40"
+ "_generated_at": "2026-12-02T15:48:51"
 }

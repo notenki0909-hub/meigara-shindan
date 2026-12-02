@@ -1,54 +1,54 @@
 {
  "code": "8360",
  "name": "山梨中央銀行",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:37:22",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:32:41",
  "jp_sector": "銀行業",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
  "sel_dev": {
-  "dev": 47,
-  "rank": 23,
+  "dev": 45,
+  "rank": 28,
   "n": 38,
   "basis": "業種",
   "name": "銀行業"
  },
  "price": 1125.0,
  "price_date": "2026-12-01",
- "mcap": 172838223872,
- "sel_score": 75.4,
- "tim_score": 67.3,
+ "mcap": 169919184896,
+ "sel_score": 72.4,
+ "tim_score": 72.7,
  "sel_label": "選定スコア中位（一部に弱点）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定・買い時とも中位水準。",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
+  4,
   5,
-  5,
-  "高"
+  "中"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "配当の持続力": 81.2,
+  "配当の持続力": 76.5,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 97.0,
-  "株価バリュエーション": 83.4,
+  "株価バリュエーション": 105.6,
   "金利スプレッド": null,
-  "金融品質": 72.9
+  "金融品質": 70.7
  },
  "div_yield": 2.897777777777778,
  "streak_up": 5,
  "streak_flat": 8,
- "payout_ni": 40.18528175710912,
+ "payout_ni": null,
  "payout_state": null,
- "payout_fy": "2026年3月期",
+ "payout_fy": null,
  "roe": 5.244,
  "div_policy": null,
  "dgr5": 30.208894077754643,
@@ -56,29 +56,29 @@
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 0.8530488622754491,
- "pbr_vs_sector": 0.7486096,
- "per_band_pos": 0.0,
+ "per_vs_sector": 0.8334702395209581,
+ "pbr_vs_sector": 0.7359664,
+ "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": null,
  "earn_disc_date": "2016-02-07",
  "buyback_yen": 2000000.0,
- "total_yield": 2.8989349292198576,
+ "total_yield": 2.898954807906085,
  "total_payout": 32.21187543806949,
  "interest_coverage": null,
  "warnings": [
   "銀行・保険・証券は自己資本比率・D/E・ROA・営業CFが構造的に別水準のため財務・CF・業績は参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。買い時は通常どおりの判定です。",
-  "⚠ バリュートラップ注意：PBR 0.75倍（1倍割れ）かつROE 4.3%（5%未満）"
+  "⚠ バリュートラップ注意：PBR 0.74倍（1倍割れ）かつROE 4.3%（5%未満）"
  ],
  "roa": 0.22,
  "leverage": 19.65,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：PBR 0.75倍（1倍割れ）かつROE 4.3%（5%未満）"
+   "t": "バリュートラップ注意：PBR 0.74倍（1倍割れ）かつROE 4.3%（5%未満）"
   }
  ],
  "review": [],
  "kind": "fin",
- "_generated_at": "2026-12-01T08:37:26"
+ "_generated_at": "2026-12-02T15:32:44"
 }

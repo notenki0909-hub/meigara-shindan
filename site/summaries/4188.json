@@ -1,29 +1,29 @@
 {
  "code": "4188",
  "name": "三菱ケミカルグループ",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:11:39",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T14:59:05",
  "jp_sector": "化学",
  "industry": "Specialty Chemicals",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 21,
+  "dev": 24,
   "rank": 59,
   "n": 59,
   "basis": "業種",
   "name": "化学"
  },
- "price": 1097.5,
- "price_date": "2026-12-01",
- "mcap": 1491231965184,
- "sel_score": 61.6,
- "tim_score": 67.5,
+ "price": 1104.0,
+ "price_date": "2026-12-02",
+ "mcap": 1500063858688,
+ "sel_score": 64.7,
+ "tim_score": 67.4,
  "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア中位（妥当水準）",
  "comment": "選定スコアが基準未達の水準。",
  "cov_sel": [
-  16,
+  14,
   16,
   "高"
  ],
@@ -33,49 +33,44 @@
   "中"
  ],
  "groups": {
-  "業績": 30.9,
+  "業績": 34.5,
   "財務": 85.4,
   "キャッシュフロー": 103.3,
-  "配当の持続力": 47.9,
+  "配当の持続力": 54.9,
   "配当利回りセオリー": 40.0,
-  "利回り水準とChowder": 76.4,
-  "株価バリュエーション": 109.2,
+  "利回り水準とChowder": 76.1,
+  "株価バリュエーション": 109.1,
   "金利スプレッド": null
  },
- "div_yield": 2.915717539863326,
+ "div_yield": 2.898550724637681,
  "streak_up": 0,
  "streak_flat": 5,
- "payout_ni": 370.79953650057934,
+ "payout_ni": null,
  "payout_state": null,
- "payout_fy": "2026年3月期",
+ "payout_fy": null,
  "roe": 2.987,
  "div_policy": null,
  "dgr5": 5.922384104881218,
- "chowder": 8.838101644744544,
+ "chowder": 8.8209348295189,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 30.87531390041206,
  "per_vs_sector": null,
- "pbr_vs_sector": 0.6303668,
+ "pbr_vs_sector": 0.6341002307692307,
  "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-02-11",
  "earn_disc_date": "2026-11-04",
  "buyback_yen": 50025000000.0,
- "total_yield": 6.270326424861812,
+ "total_yield": 6.233408751532172,
  "total_payout": 799.1630738016738,
  "interest_coverage": 1.0184258947313862,
  "warnings": [
-  "⚠ 配当性向が100%超（371%：純利益を上回る配当）",
   "⚠ バリュートラップ注意：PBR 0.82倍（1倍割れ）かつROE 0.7%（5%未満）"
  ],
  "roa": 0.2,
  "leverage": 3.34,
  "insight_flags": [
-  {
-   "k": "payout",
-   "t": "配当性向が100%超（371%：純利益を上回る配当）"
-  },
   {
    "k": "trap",
    "t": "バリュートラップ注意：PBR 0.82倍（1倍割れ）かつROE 0.7%（5%未満）"
@@ -83,5 +78,5 @@
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-01T08:11:41"
+ "_generated_at": "2026-12-02T14:59:08"
 }

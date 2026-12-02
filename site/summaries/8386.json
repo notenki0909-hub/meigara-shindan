@@ -1,54 +1,54 @@
 {
  "code": "8386",
  "name": "百十四銀行",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:37:46",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:33:09",
  "jp_sector": "銀行業",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
  "sel_dev": {
-  "dev": 48,
-  "rank": 21,
+  "dev": 45,
+  "rank": 27,
   "n": 38,
   "basis": "業種",
   "name": "銀行業"
  },
  "price": 2509.0,
  "price_date": "2026-12-01",
- "mcap": 283943337984,
- "sel_score": 76.5,
- "tim_score": 70.1,
+ "mcap": 280208736256,
+ "sel_score": 73.1,
+ "tim_score": 75.7,
  "sel_label": "選定スコア中位（一部に弱点）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定・買い時とも中位水準。",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
+  4,
   5,
-  5,
-  "高"
+  "中"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "配当の持続力": 79.5,
+  "配当の持続力": 74.4,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 105.3,
-  "株価バリュエーション": 85.0,
+  "株価バリュエーション": 107.9,
   "金利スプレッド": null,
-  "金融品質": 75.2
+  "金融品質": 72.6
  },
  "div_yield": 3.587086488640893,
  "streak_up": 4,
  "streak_flat": 5,
- "payout_ni": 35.22610947190944,
+ "payout_ni": null,
  "payout_state": null,
- "payout_fy": "2026年3月期",
+ "payout_fy": null,
  "roe": 6.1850000000000005,
  "div_policy": null,
  "dgr5": 27.298581260404475,
@@ -56,29 +56,29 @@
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 0.7407164670658684,
- "pbr_vs_sector": 0.73056054,
- "per_band_pos": 0.0,
+ "per_vs_sector": 0.7309740718562875,
+ "pbr_vs_sector": 0.72095174,
+ "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": null,
  "earn_disc_date": "2016-01-28",
  "buyback_yen": 1110000000.0,
- "total_yield": 3.9780095537428983,
+ "total_yield": 3.9832197480214635,
  "total_payout": 35.08511428116879,
  "interest_coverage": null,
  "warnings": [
   "銀行・保険・証券は自己資本比率・D/E・ROA・営業CFが構造的に別水準のため財務・CF・業績は参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。買い時は通常どおりの判定です。",
-  "⚠ バリュートラップ注意：PBR 0.73倍（1倍割れ）かつROE 4.9%（5%未満）"
+  "⚠ バリュートラップ注意：PBR 0.72倍（1倍割れ）かつROE 4.9%（5%未満）"
  ],
  "roa": 0.32,
  "leverage": 15.21,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：PBR 0.73倍（1倍割れ）かつROE 4.9%（5%未満）"
+   "t": "バリュートラップ注意：PBR 0.72倍（1倍割れ）かつROE 4.9%（5%未満）"
   }
  ],
  "review": [],
  "kind": "fin",
- "_generated_at": "2026-12-01T08:37:48"
+ "_generated_at": "2026-12-02T15:33:13"
 }

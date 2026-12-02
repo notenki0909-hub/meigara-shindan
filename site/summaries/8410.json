@@ -1,54 +1,54 @@
 {
  "code": "8410",
  "name": "セブン銀行",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:37:59",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:33:26",
  "jp_sector": "銀行業",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
  "sel_dev": {
-  "dev": 33,
-  "rank": 37,
+  "dev": 37,
+  "rank": 36,
   "n": 38,
   "basis": "業種",
   "name": "銀行業"
  },
  "price": 346.8999938964844,
  "price_date": "2026-12-01",
- "mcap": 404670676992,
- "sel_score": 58.4,
- "tim_score": 44.5,
+ "mcap": 405953871872,
+ "sel_score": 63.3,
+ "tim_score": 44.4,
  "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア最下位（割高水準）",
  "comment": "選定は下位、買い時は最下位水準。",
  "cov_sel": [
+  4,
   5,
-  5,
-  "高"
+  "中"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "配当の持続力": 58.1,
+  "配当の持続力": 61.1,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 55.6,
-  "株価バリュエーション": 39.6,
+  "株価バリュエーション": 39.1,
   "金利スプレッド": null,
-  "金融品質": 58.5
+  "金融品質": 64.3
  },
  "div_yield": 3.170942690556063,
  "streak_up": 0,
  "streak_flat": 15,
- "payout_ni": 90.60955518945633,
+ "payout_ni": null,
  "payout_state": null,
- "payout_fy": "2026年3月期",
+ "payout_fy": null,
  "roe": 6.449000000000001,
  "div_policy": null,
  "dgr5": 0.0,
@@ -56,14 +56,14 @@
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 20.573747745247676,
- "per_vs_sector": 1.4638799401197606,
- "pbr_vs_sector": 1.4130173,
- "per_band_pos": 0.0,
+ "per_vs_sector": 1.4726730538922157,
+ "pbr_vs_sector": 1.4174979,
+ "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-02-05",
  "earn_disc_date": "2026-11-05",
  "buyback_yen": 50824000000.0,
- "total_yield": 15.730291042105822,
+ "total_yield": 15.690591724972748,
  "total_payout": 465.16770555060845,
  "interest_coverage": null,
  "warnings": [
@@ -74,5 +74,5 @@
  "insight_flags": [],
  "review": [],
  "kind": "fin",
- "_generated_at": "2026-12-01T08:38:01"
+ "_generated_at": "2026-12-02T15:33:30"
 }

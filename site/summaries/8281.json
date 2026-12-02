@@ -1,8 +1,8 @@
 {
  "code": "8281",
  "name": "ゼビオホールディングス",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:36:20",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:31:24",
  "jp_sector": "小売業",
  "industry": "Specialty Retail",
  "is_simple": false,
@@ -46,8 +46,8 @@
  "streak_up": 2,
  "streak_flat": 5,
  "payout_ni": null,
- "payout_state": "赤字",
- "payout_fy": "2026年3月期",
+ "payout_state": null,
+ "payout_fy": null,
  "roe": -0.122,
  "div_policy": null,
  "dgr5": 3.131030647754507,
@@ -66,16 +66,11 @@
  "total_payout": null,
  "interest_coverage": -21.485436893203882,
  "warnings": [
-  "⚠ 直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）",
   "⚠ バリュートラップ注意：PBR 0.39倍（1倍割れ）かつROE -1.8%（5%未満）"
  ],
  "roa": -1.05,
  "leverage": 1.74,
  "insight_flags": [
-  {
-   "k": "payout_loss",
-   "t": "直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）"
-  },
   {
    "k": "trap",
    "t": "バリュートラップ注意：PBR 0.39倍（1倍割れ）かつROE -1.8%（5%未満）"
@@ -83,5 +78,5 @@
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-01T08:36:23"
+ "_generated_at": "2026-12-02T15:31:27"
 }

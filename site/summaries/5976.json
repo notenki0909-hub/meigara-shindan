@@ -1,8 +1,8 @@
 {
  "code": "5976",
  "name": "高周波熱錬",
- "asof": "2026-12-01",
- "data_fetched_at": "2026-12-01T08:20:16",
+ "asof": "2026-12-02",
+ "data_fetched_at": "2026-12-02T15:10:37",
  "jp_sector": "鉄鋼",
  "industry": "Steel",
  "is_simple": false,
@@ -16,16 +16,16 @@
  },
  "price": 1350.0,
  "price_date": "2026-12-01",
- "mcap": 42717577216,
- "sel_score": 74.3,
+ "mcap": 42812506112,
+ "sel_score": 74.5,
  "tim_score": 95.6,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  15,
+  13,
   16,
-  "高"
+  "中"
  ],
  "cov_tim": [
   5,
@@ -33,10 +33,10 @@
   "中"
  ],
  "groups": {
-  "業績": 81.5,
+  "業績": 72.0,
   "財務": 93.4,
   "キャッシュフロー": 60.0,
-  "配当の持続力": 57.7,
+  "配当の持続力": 67.1,
   "配当利回りセオリー": 104.9,
   "利回り水準とChowder": 110.0,
   "株価バリュエーション": 60.9,
@@ -45,9 +45,9 @@
  "div_yield": 5.2592592592592595,
  "streak_up": 3,
  "streak_flat": 5,
- "payout_ni": 178.57142857142858,
+ "payout_ni": null,
  "payout_state": null,
- "payout_fy": "2026年3月期",
+ "payout_fy": null,
  "roe": 3.83,
  "div_policy": null,
  "dgr5": 47.99657665654045,
@@ -55,27 +55,22 @@
  "ocf_positive": 1,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 1.7915249193548386,
- "pbr_vs_sector": 0.9269563749999999,
+ "per_vs_sector": 1.7955060483870968,
+ "pbr_vs_sector": 0.929016325,
  "per_band_pos": null,
  "yield_band_pos": 0.7942062271324674,
  "next_earn": null,
  "earn_disc_date": null,
  "buyback_yen": 2000000000.0,
- "total_yield": 9.941172725201081,
+ "total_yield": 9.930791439057106,
  "total_payout": 301.35440180586903,
  "interest_coverage": 21.382608695652173,
  "warnings": [
-  "⚠ 配当性向が100%超（179%：純利益を上回る配当）",
   "⚠ バリュートラップ注意：PBR 0.74倍（1倍割れ）かつROE 2.3%（5%未満）"
  ],
  "roa": 1.51,
  "leverage": 1.51,
  "insight_flags": [
-  {
-   "k": "payout",
-   "t": "配当性向が100%超（179%：純利益を上回る配当）"
-  },
   {
    "k": "trap",
    "t": "バリュートラップ注意：PBR 0.74倍（1倍割れ）かつROE 2.3%（5%未満）"
@@ -83,5 +78,5 @@
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-01T08:20:18"
+ "_generated_at": "2026-12-02T15:10:41"
 }
