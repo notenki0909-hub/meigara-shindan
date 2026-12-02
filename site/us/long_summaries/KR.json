@@ -5,12 +5,12 @@
  "gics_sector": "Consumer Staples",
  "is_simple": false,
  "is_reit": false,
- "price": 67.05999755859375,
- "price_date": "2026-11-30",
- "mcap": 39604875264,
- "q_score": 59.0,
+ "price": 67.23999786376953,
+ "price_date": "2026-12-02",
+ "mcap": 39711182848,
+ "q_score": 61.8,
  "groups": {
-  "業績": 41.714520170264386,
+  "業績": 48.573152433778176,
   "財務": 52.408596123397274,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 53.0,
+ "bt_score": 49.7,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 109.08732807062124,
-  "per_cheap": 30.0,
-  "pbr_cheap": 68.2
+  "fcf_yield": 109.00946074584175,
+  "per_cheap": 20.0,
+  "pbr_cheap": 68.0
  },
- "ev_ebit": 32.25548955767196,
- "fcf_yield": 8.726198421186373,
- "per_band_pos": 0.0,
+ "ev_ebit": 32.31173695661376,
+ "fcf_yield": 8.702838223752524,
+ "per_band_pos": null,
  "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.5703743698963952,
- "per_vs_sector": 1.5719643037974682,
- "pbr_vs_sector": 1.0369023484848485,
+ "ev_ebit_vs_sector": 1.5815828172596063,
+ "per_vs_sector": 1.593893670886076,
+ "pbr_vs_sector": 1.0396855454545455,
  "price_chg": {
-  "d": -3.316036665972222,
-  "w": -2.0163717615205634,
-  "m": 1.7139348524002118,
-  "3m": 16.54500606811322,
-  "6m": 9.00519678089655,
-  "9m": -2.881977415225334,
-  "y": 0.044754259052948164
+  "d": 1.4025039050167276,
+  "w": -4.107251525960454,
+  "m": -1.6383890236718823,
+  "3m": 15.492951655691268,
+  "6m": 9.815447274971012,
+  "9m": -1.1031034322177224,
+  "y": -0.4589269785091665
  },
- "div_yield": 2.3262750623230315,
- "implied_fcf_growth": 0.0006,
+ "div_yield": 2.3200476644282646,
+ "implied_fcf_growth": 0.0009,
  "insight": {
   "flags": {
    "lev_roe": true,
@@ -67,7 +67,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-01T10:38:33Z"
+  "fetched": "2026-12-02T17:30:25Z"
  },
  "etf_top": [
   {
@@ -78,7 +78,7 @@
  ],
  "metric_scores": {
   "rev_cagr": 86.05026860766071,
-  "eps_cagr": 21.13862337972302,
+  "eps_cagr": null,
   "op_margin": 27.314991669037266,
   "earnings_stability": 32.35419702463655,
   "equity_ratio": null,
@@ -92,7 +92,7 @@
  },
  "metric_raw": {
   "rev_cagr": -0.13868956327633963,
-  "eps_cagr": -20.62994740159002,
+  "eps_cagr": null,
   "op_margin": 1.2801235420815216,
   "earnings_stability": 0.49103663289166016,
   "equity_ratio": null,
@@ -104,5 +104,5 @@
   "fcf_positive": 1,
   "fcf_payout": 25.60763888888889
  },
- "_generated_at": "2026-12-01T11:09:26"
+ "_generated_at": "2026-12-02T18:24:45"
 }
