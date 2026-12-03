@@ -5,12 +5,12 @@
  "gics_sector": "Communication Services",
  "is_simple": false,
  "is_reit": false,
- "price": 68.48100280761719,
- "price_date": "2026-12-02",
- "mcap": 38890758144,
- "q_score": 101.8,
+ "price": 67.12999725341797,
+ "price_date": "2026-12-03",
+ "mcap": 38123515904,
+ "q_score": 101.3,
  "groups": {
-  "業績": 105.65746173891506,
+  "業績": 104.20994898522008,
   "財務": 97.07576132951633,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 82.6,
+ "bt_score": 94.9,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 102.51249277863225,
-  "fcf_yield": 70.3290094290771,
-  "per_cheap": 75.0,
+  "ev_ebit_vs_sector": 103.21343802666067,
+  "fcf_yield": 71.34188930166238,
+  "per_cheap": 110.0,
   "pbr_cheap": 75.0
  },
- "ev_ebit": 12.086315258581235,
- "fcf_yield": 3.774675707180783,
- "per_band_pos": 0.0,
+ "ev_ebit": 11.866852375286042,
+ "fcf_yield": 3.8506416976246785,
+ "per_band_pos": null,
  "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 0.7620627527478712,
- "per_vs_sector": 0.6935557971014493,
- "pbr_vs_sector": 0.3926838474576271,
+ "ev_ebit_vs_sector": 0.7375296690668764,
+ "per_vs_sector": 0.6899989855072464,
+ "pbr_vs_sector": 0.38493689830508476,
  "price_chg": {
-  "d": 0.633357437958626,
-  "w": 5.000002339587373,
-  "m": 9.115686168081183,
-  "3m": 1.4232911912466228,
-  "6m": 6.535476210483937,
-  "9m": 17.221850314983513,
-  "y": 3.1495758957557296
+  "d": -1.2648928333175324,
+  "w": 3.868172839614026,
+  "m": 0.04470757075865084,
+  "3m": -0.8565970150599123,
+  "6m": 2.4259937682026056,
+  "9m": 14.380642058608029,
+  "y": 1.3282977410082442
  },
- "div_yield": 0.8469502142504932,
- "implied_fcf_growth": 0.1153,
+ "div_yield": 0.8639952684795751,
+ "implied_fcf_growth": 0.1126,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,12 +66,18 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-02T18:21:15Z"
+  "fetched": "2026-12-03T22:06:02Z"
  },
- "etf_top": [],
+ "etf_top": [
+  {
+   "etf": "XLC",
+   "rank": 14,
+   "weight": 2.931964
+  }
+ ],
  "metric_scores": {
   "rev_cagr": 101.91129161683182,
-  "eps_cagr": 110.0,
+  "eps_cagr": null,
   "op_margin": 110.0,
   "earnings_stability": 100.71855533882842,
   "equity_ratio": null,
@@ -85,7 +91,7 @@
  },
  "metric_raw": {
   "rev_cagr": 4.720162455148635,
-  "eps_cagr": 18.120452257112785,
+  "eps_cagr": null,
   "op_margin": 20.4134065164078,
   "earnings_stability": 0.8965267727930536,
   "equity_ratio": null,
@@ -97,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 19.55040871934605
  },
- "_generated_at": "2026-12-02T18:21:17"
+ "_generated_at": "2026-12-03T22:06:03"
 }

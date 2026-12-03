@@ -5,9 +5,9 @@
  "gics_sector": "Consumer Discretionary",
  "is_simple": false,
  "is_reit": false,
- "price": 261.7749938964844,
- "price_date": "2026-12-02",
- "mcap": 2830771421184,
+ "price": 258.7799987792969,
+ "price_date": "2026-12-03",
+ "mcap": 2798223884288,
  "q_score": 104.9,
  "groups": {
   "業績": 104.9581835904673,
@@ -26,28 +26,28 @@
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 23.62445371718097,
+  "fcf_yield": 23.666611545133968,
   "per_cheap": 109.7,
   "pbr_cheap": 110.0
  },
- "ev_ebit": 36.223175006989685,
- "fcf_yield": 0.2718340287885726,
- "per_band_pos": 1.0,
+ "ev_ebit": 35.816203617230386,
+ "fcf_yield": 0.27499586588504765,
+ "per_band_pos": null,
  "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 2.059305003239891,
- "per_vs_sector": 0.7149763513513513,
- "pbr_vs_sector": 0.5013555000000001,
+ "ev_ebit_vs_sector": 2.061957606058168,
+ "per_vs_sector": 0.7067556756756757,
+ "pbr_vs_sector": 0.4955910652173914,
  "price_chg": {
-  "d": -0.2628780907214301,
-  "w": 3.7655140955252575,
-  "m": 6.579002296490266,
-  "3m": 2.670802781195314,
-  "6m": 4.707625018530326,
-  "9m": 20.740706439262247,
-  "y": 11.93347147230217
+  "d": -1.405875880765295,
+  "w": 5.870804129405616,
+  "m": 3.2270917304656033,
+  "3m": -0.04634805717125268,
+  "6m": 1.9661947378430078,
+  "9m": 18.196764361758323,
+  "y": 10.391605153411621
  },
  "div_yield": 0.0,
- "implied_fcf_growth": 0.4935,
+ "implied_fcf_growth": 0.4917,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,23 +66,23 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-02T18:14:11Z"
+  "fetched": "2026-12-03T22:00:08Z"
  },
  "etf_top": [
   {
    "etf": "XLY",
    "rank": 1,
-   "weight": 21.30673
+   "weight": 22.077764
   },
   {
    "etf": "SPY",
    "rank": 4,
-   "weight": 3.610928
+   "weight": 4.028654
   },
   {
    "etf": "QQQ",
-   "rank": 5,
-   "weight": 4.210582
+   "rank": 4,
+   "weight": 4.745464
   }
  ],
  "metric_scores": {
@@ -113,5 +113,5 @@
   "fcf_positive": 1,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-02T18:14:13"
+ "_generated_at": "2026-12-03T22:00:10"
 }

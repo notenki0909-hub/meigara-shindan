@@ -5,12 +5,12 @@
  "gics_sector": "Energy",
  "is_simple": false,
  "is_reit": false,
- "price": 56.439998626708984,
- "price_date": "2026-12-02",
- "mcap": 56434057216,
- "q_score": 83.0,
+ "price": 55.0,
+ "price_date": "2026-12-03",
+ "mcap": 54994210816,
+ "q_score": 78.7,
  "groups": {
-  "業績": 63.21722161239175,
+  "業績": 52.41291620929381,
   "財務": 92.32409322617637,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 89.7,
+ "bt_score": 90.3,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 47.14860894011668,
-  "fcf_yield": 104.24658797959661,
-  "per_cheap": 110.0,
-  "pbr_cheap": 97.3
+  "ev_ebit_vs_sector": 52.823027551534956,
+  "fcf_yield": 104.88140684319505,
+  "per_cheap": 103.3,
+  "pbr_cheap": 100.2
  },
- "ev_ebit": 20.907323271359484,
- "fcf_yield": 7.273976393878985,
- "per_band_pos": null,
- "pbr_band_pos": 0.5097654418918247,
- "ev_ebit_vs_sector": 1.3124496717739789,
- "per_vs_sector": 0.5742775462962962,
- "pbr_vs_sector": 0.8514707894736843,
+ "ev_ebit": 20.52047577001612,
+ "fcf_yield": 7.464422052958514,
+ "per_band_pos": 0.5656874991818653,
+ "pbr_band_pos": 0.561406849342289,
+ "ev_ebit_vs_sector": 1.262798508924069,
+ "per_vs_sector": 0.5671038888888889,
+ "pbr_vs_sector": 0.8297465263157896,
  "price_chg": {
-  "d": 1.0383064984248236,
-  "w": 5.732479388093403,
-  "m": -7.048752483448284,
-  "3m": -7.338698459860593,
-  "6m": -5.365527826438687,
-  "9m": 5.278862122995354,
-  "y": 33.301838505683804
+  "d": -1.9258234589725531,
+  "w": 1.9462450828765077,
+  "m": -8.985603636859008,
+  "3m": -9.255899280412539,
+  "6m": -6.255323476195174,
+  "9m": 3.3057818671050843,
+  "y": 31.01477036621729
  },
- "div_yield": 1.984408269404147,
- "implied_fcf_growth": 0.0258,
+ "div_yield": 2.0363636363636366,
+ "implied_fcf_growth": 0.0222,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,18 +64,18 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-02T17:37:06Z"
+  "fetched": "2026-12-03T21:44:12Z"
  },
  "etf_top": [
   {
    "etf": "XLE",
    "rank": 15,
-   "weight": 2.19308
+   "weight": 2.125075
   }
  ],
  "metric_scores": {
   "rev_cagr": 20.0,
-  "eps_cagr": null,
+  "eps_cagr": 20.0,
   "op_margin": 110.0,
   "earnings_stability": 59.65166483717526,
   "equity_ratio": null,
@@ -89,7 +89,7 @@
  },
  "metric_raw": {
   "rev_cagr": -16.155184276526157,
-  "eps_cagr": null,
+  "eps_cagr": -50.2623736446381,
   "op_margin": 17.237067568193396,
   "earnings_stability": 0.3478229052323454,
   "equity_ratio": null,
@@ -101,5 +101,5 @@
   "fcf_positive": 1,
   "fcf_payout": 38.830694275274055
  },
- "_generated_at": "2026-12-02T18:28:24"
+ "_generated_at": "2026-12-03T22:11:59"
 }

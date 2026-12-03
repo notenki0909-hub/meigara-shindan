@@ -5,9 +5,9 @@
  "gics_sector": "Real Estate",
  "is_simple": true,
  "is_reit": true,
- "price": 170.5500030517578,
- "price_date": "2026-12-02",
- "mcap": 65660194816,
+ "price": 171.25,
+ "price_date": "2026-12-03",
+ "mcap": 65929687040,
  "q_score": 96.9,
  "groups": {
   "業績": null,
@@ -18,14 +18,14 @@
  },
  "is_fin_simple": false,
  "is_reit_us": true,
- "current_pfo": 20.498152585597328,
+ "current_pfo": 20.58228411678855,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 71.8,
+ "bt_score": 71.9,
  "bt_cov": "高",
  "bt_components": {
-  "ffo_cheap": 71.8
+  "ffo_cheap": 71.9
  },
  "ev_ebit": null,
  "fcf_yield": null,
@@ -35,16 +35,16 @@
  "per_vs_sector": null,
  "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.3648622389806899,
-  "w": 3.1635588530323666,
-  "m": -3.06905029277883,
-  "3m": -7.188719988009529,
-  "6m": -7.057219045363594,
-  "9m": -6.609348586218255,
-  "y": 9.054289735515297
+  "d": -0.005835867777947978,
+  "w": 2.896117007953314,
+  "m": -4.993065187239942,
+  "3m": -8.807707480414606,
+  "6m": -9.247481309196036,
+  "9m": -4.7287899860917975,
+  "y": 9.424920127795522
  },
- "div_yield": 2.8613309367804804,
- "implied_fcf_growth": 0.119,
+ "div_yield": 2.8496350364963505,
+ "implied_fcf_growth": 0.1196,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -57,14 +57,32 @@
    "shares_chg_pct": 18.000958275516243
   }
  },
+ "data_notice": [
+  {
+   "tier": "confirmed",
+   "k": "eps",
+   "where": "EPS（1株利益）の推移・PERの自社過去レンジ内の位置",
+   "why": "決算書の平均株式数が、時価総額÷株価から求めた株式数の3.6倍（通常は1倍前後）で、Yahooの年次の1株利益の桁がずれている疑いがあります。ただし、Yahoo側が正しい場合もあります",
+   "how": "SEC EDGAR で、この会社の最新の年次報告書（10-K）の希薄化後1株利益を、Yahooの値と比べる",
+   "confirm": {
+    "status": "error",
+    "note": "Yahooの2025年のEPS 0.9325ドル（希薄化後0.895）は、SECの10-Kの基本EPS 3.73ドル（希薄化後3.58ドル）のちょうど4分の1。四半期ぶんの値が年次に入っている疑い。2024年も同様（0.4025ドル＝1.61ドルの4分の1）",
+    "date": "2026-11-08",
+    "replaced": "1株利益を、確認した値に置き換えて採点（最新期 3.73ドル、4年分）"
+   }
+  }
+ ],
+ "data_fix": {
+  "eps": "1株利益を、確認した値に置き換えて採点（最新期 3.73ドル、4年分）"
+ },
  "data_asof": {
-  "fetched": "2026-12-02T17:20:44Z"
+  "fetched": "2026-12-03T21:27:15Z"
  },
  "etf_top": [
   {
    "etf": "XLRE",
-   "rank": 7,
-   "weight": 4.313069
+   "rank": 11,
+   "weight": 4.019784
   }
  ],
  "metric_scores": {
@@ -83,7 +101,7 @@
  },
  "metric_raw": {
   "rev_cagr": 9.218604990875768,
-  "eps_cagr": null,
+  "eps_cagr": 46.760418495600064,
   "op_margin": 15.085579315954412,
   "earnings_stability": 1.0404153139457848,
   "equity_ratio": null,
@@ -95,5 +113,5 @@
   "fcf_positive": 1,
   "fcf_payout": 71.65707074559643
  },
- "_generated_at": "2026-12-02T18:18:57"
+ "_generated_at": "2026-12-03T22:04:06"
 }

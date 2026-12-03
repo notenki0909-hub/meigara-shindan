@@ -5,12 +5,12 @@
  "gics_sector": "Health Care",
  "is_simple": false,
  "is_reit": false,
- "price": 534.1950073242188,
- "price_date": "2026-12-02",
- "mcap": 135438565376,
- "q_score": 100.6,
+ "price": 532.75,
+ "price_date": "2026-12-03",
+ "mcap": 135072202752,
+ "q_score": 99.6,
  "groups": {
-  "業績": 93.43573980037326,
+  "業績": 90.98390045434627,
   "財務": 108.42116348719318,
   "キャッシュフロー": 100.0,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 46.0,
+ "bt_score": 43.6,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 56.67854366818723,
-  "fcf_yield": 51.44156162742844,
-  "per_cheap": 30.0,
-  "pbr_cheap": 69.4
+  "ev_ebit_vs_sector": 59.397006706530675,
+  "fcf_yield": 51.52684203883649,
+  "per_cheap": 20.0,
+  "pbr_cheap": 70.0
  },
- "ev_ebit": 29.067333869664502,
- "fcf_yield": 2.358117122057133,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.23328412306052193,
- "ev_ebit_vs_sector": 1.2290627429033616,
- "per_vs_sector": 1.4565883050847457,
- "pbr_vs_sector": 1.2456929615384613,
+ "ev_ebit": 28.98689240119445,
+ "fcf_yield": 2.3645131529127372,
+ "per_band_pos": null,
+ "pbr_band_pos": 0.24206549370623576,
+ "ev_ebit_vs_sector": 1.2052761913178565,
+ "per_vs_sector": 1.4526481779661016,
+ "pbr_vs_sector": 1.242323269230769,
  "price_chg": {
-  "d": 2.7831811515707905,
-  "w": -5.271133580430909,
-  "m": -3.4267407128694027,
-  "3m": -4.051188626094526,
-  "6m": 24.712847712410625,
-  "9m": 11.781998148089023,
-  "y": 25.515742402101928
+  "d": -1.3188351235637774,
+  "w": -5.560872755568758,
+  "m": 0.3749322099933172,
+  "3m": -4.518248795590541,
+  "6m": 20.60261959016607,
+  "9m": 15.609129710632018,
+  "y": 22.994345493934908
  },
  "div_yield": 0.0,
- "implied_fcf_growth": 0.1794,
+ "implied_fcf_growth": 0.179,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,18 +66,18 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-02T18:33:37Z"
+  "fetched": "2026-12-03T22:16:18Z"
  },
  "etf_top": [
   {
    "etf": "XLV",
    "rank": 13,
-   "weight": 2.110583
+   "weight": 2.010999
   }
  ],
  "metric_scores": {
   "rev_cagr": 108.16909266738665,
-  "eps_cagr": 100.79125783845421,
+  "eps_cagr": null,
   "op_margin": 110.0,
   "earnings_stability": 54.78260869565217,
   "equity_ratio": null,
@@ -91,7 +91,7 @@
  },
  "metric_raw": {
   "rev_cagr": 10.352183400647984,
-  "eps_cagr": 6.028635189990483,
+  "eps_cagr": null,
   "op_margin": 37.94922216759851,
   "earnings_stability": 0.62,
   "equity_ratio": null,
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-02T18:33:39"
+ "_generated_at": "2026-12-03T22:16:19"
 }

@@ -5,12 +5,12 @@
  "gics_sector": "Financials",
  "is_simple": false,
  "is_reit": false,
- "price": 162.47999572753906,
- "price_date": "2026-12-02",
- "mcap": 31054505984,
- "q_score": 106.0,
+ "price": 162.10000610351562,
+ "price_date": "2026-12-03",
+ "mcap": 30981877760,
+ "q_score": 105.8,
  "groups": {
-  "業績": 106.54021444922454,
+  "業績": 106.05929323943253,
   "財務": 106.94852382693743,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,53 +22,57 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 84.0,
+ "bt_score": 86.1,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
-  "fcf_yield": 104.10814929892612,
-  "per_cheap": 98.8,
-  "pbr_cheap": 73.1
+  "fcf_yield": 104.16466401637066,
+  "per_cheap": 106.5,
+  "pbr_cheap": 73.7
  },
  "ev_ebit": null,
- "fcf_yield": 7.232444789677836,
- "per_band_pos": 0.5126229043619872,
- "pbr_band_pos": 0.04939802706421992,
+ "fcf_yield": 7.2493992049111995,
+ "per_band_pos": null,
+ "pbr_band_pos": 0.06078089811646559,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.7912306358381502,
- "pbr_vs_sector": 0.95056448,
+ "per_vs_sector": 0.7867290173410404,
+ "pbr_vs_sector": 0.9483414800000001,
  "price_chg": {
-  "d": -0.23945441231690845,
-  "w": 1.1706037064604269,
-  "m": 0.1109012152783917,
-  "3m": -7.655584799279924,
-  "6m": 10.862444346439482,
-  "9m": 4.073789911137005,
-  "y": 4.26746699502325
+  "d": 0.589520473479821,
+  "w": -0.45442781320108594,
+  "m": 0.26597880833829635,
+  "3m": -10.491440839123833,
+  "6m": 7.700493003574782,
+  "9m": 3.7108144200337367,
+  "y": 4.15060828784406
  },
- "div_yield": 1.3293944219583071,
- "implied_fcf_growth": 0.0266,
+ "div_yield": 1.3325107456323249,
+ "implied_fcf_growth": 0.0263,
  "insight": {
   "flags": {
+   "lev_roe": true,
    "cutoff": [],
    "value_trap": []
   },
   "raw": {
-   "roe": null,
-   "roa": null,
+   "roe": 17.075901783571943,
+   "roa": 2.4198118553779895,
    "leverage": 7.056706390466288,
-   "ocf_ni": 1.009367681498829,
+   "ocf_ni": 1.1400468384074942,
+   "accrual": -0.34925418462580743,
    "capex_da": 0.9641025641025641,
-   "shares_chg_pct": -7.89453784901919
+   "shares_chg_pct": -7.89453784901919,
+   "sbc_rev_pct": 1.8349949429273225,
+   "fcf_less_sbc_pct": 14.390983961855222
   }
  },
  "data_asof": {
-  "fetched": "2026-12-02T18:29:35Z"
+  "fetched": "2026-12-03T22:12:58Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 106.05929323943253,
-  "eps_cagr": 107.02113565901654,
+  "eps_cagr": null,
   "op_margin": null,
   "earnings_stability": null,
   "equity_ratio": null,
@@ -82,7 +86,7 @@
  },
  "metric_raw": {
   "rev_cagr": 8.453363915489277,
-  "eps_cagr": 14.127476356721491,
+  "eps_cagr": null,
   "op_margin": null,
   "earnings_stability": null,
   "equity_ratio": null,
@@ -94,5 +98,5 @@
   "fcf_positive": 1,
   "fcf_payout": 18.521816562778273
  },
- "_generated_at": "2026-12-02T18:29:38"
+ "_generated_at": "2026-12-03T22:12:59"
 }

@@ -5,12 +5,12 @@
  "gics_sector": "Consumer Staples",
  "is_simple": false,
  "is_reit": false,
- "price": 67.20500183105469,
- "price_date": "2026-12-02",
- "mcap": 85070667776,
- "q_score": 83.1,
+ "price": 66.45999908447266,
+ "price_date": "2026-12-03",
+ "mcap": 84127612928,
+ "q_score": 83.9,
  "groups": {
-  "業績": 72.59298868136197,
+  "業績": 74.54290877282489,
   "財務": 86.23585295739115,
   "キャッシュフロー": 96.94315644856603,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 69.4,
+ "bt_score": 70.8,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 35.27237360289683,
-  "fcf_yield": 70.70294434141263,
-  "per_cheap": 102.2,
-  "pbr_cheap": 83.9
+  "ev_ebit_vs_sector": 36.3361282777968,
+  "fcf_yield": 71.2713148894985,
+  "per_cheap": 104.9,
+  "pbr_cheap": 90.6
  },
- "ev_ebit": 28.936372313812154,
- "fcf_yield": 3.802720825605948,
- "per_band_pos": null,
- "pbr_band_pos": 0.17880573379141373,
- "ev_ebit_vs_sector": 1.4163667309746526,
- "per_vs_sector": 0.8945280590717299,
- "pbr_vs_sector": 0.48608822727272727,
+ "ev_ebit": 28.67585992486188,
+ "fcf_yield": 3.845348616712388,
+ "per_band_pos": 0.8863924528538868,
+ "pbr_band_pos": 0.3124112324561966,
+ "ev_ebit_vs_sector": 1.4070588775692778,
+ "per_vs_sector": 0.8846118143459916,
+ "pbr_vs_sector": 0.480699696969697,
  "price_chg": {
-  "d": 1.0449551533627588,
-  "w": 0.2910008783879592,
-  "m": 1.242851177723181,
-  "3m": 7.614092890351176,
-  "6m": 9.615071482173798,
-  "9m": 14.50843994477562,
-  "y": 19.157801441225054
+  "d": -0.7467144666015169,
+  "w": -1.990854627231886,
+  "m": 2.0577338473176887,
+  "3m": 8.152967061563876,
+  "6m": 8.968678890751857,
+  "9m": 14.231692567661035,
+  "y": 18.69976262214066
  },
- "div_yield": 3.0950077275927623,
- "implied_fcf_growth": 0.1143,
+ "div_yield": 3.1297021195505246,
+ "implied_fcf_growth": 0.1128,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,18 +66,18 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-02T17:32:35Z"
+  "fetched": "2026-12-03T21:39:30Z"
  },
  "etf_top": [
   {
    "etf": "XLP",
-   "rank": 8,
-   "weight": 4.254075
+   "rank": 9,
+   "weight": 4.324136
   }
  ],
  "metric_scores": {
   "rev_cagr": 104.396198016853,
-  "eps_cagr": null,
+  "eps_cagr": 80.39266904721363,
   "op_margin": 71.96784908010483,
   "earnings_stability": 41.41491894712808,
   "equity_ratio": null,
@@ -91,7 +91,7 @@
  },
  "metric_raw": {
   "rev_cagr": 6.956578215167708,
-  "eps_cagr": null,
+  "eps_cagr": -1.3723825596555717,
   "op_margin": 9.393569816020966,
   "earnings_stability": 0.5431357839459865,
   "equity_ratio": null,
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 76.87789799072642
  },
- "_generated_at": "2026-12-02T18:26:05"
+ "_generated_at": "2026-12-03T22:10:04"
 }

@@ -5,15 +5,15 @@
  "gics_sector": "Financials",
  "is_simple": true,
  "is_reit": false,
- "price": 355.1400146484375,
- "price_date": "2026-12-02",
- "mcap": 32749674496,
- "q_score": 80.1,
+ "price": 353.239990234375,
+ "price_date": "2026-12-03",
+ "mcap": 32574459904,
+ "q_score": 67.6,
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "金融品質": 80.1,
+  "金融品質": 67.6,
   "REIT品質": null
  },
  "is_fin_simple": true,
@@ -21,33 +21,33 @@
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
- "q_cov": "高",
- "bt_score": 51.3,
+ "q_cov": "中",
+ "bt_score": 43.6,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 67.1,
-  "pbr_cheap": 35.5
+  "per_cheap": 51.3,
+  "pbr_cheap": 36.0
  },
  "ev_ebit": null,
  "fcf_yield": null,
- "per_band_pos": 0.4778721245955676,
+ "per_band_pos": null,
  "pbr_band_pos": 0.0,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 1.2854304624277455,
- "pbr_vs_sector": 1.6894736000000001,
+ "per_vs_sector": 1.2542072832369942,
+ "pbr_vs_sector": 1.6804348,
  "price_chg": {
-  "d": 1.6719230058863221,
-  "w": 2.4166583939355,
-  "m": 9.102640162785413,
-  "3m": 5.155006394387063,
-  "6m": 41.501323091093425,
-  "9m": 16.63438078048991,
-  "y": 10.707941391106445
+  "d": -0.20341316478829086,
+  "w": 0.19287289553269193,
+  "m": 7.80686879276371,
+  "3m": 3.2684303208726284,
+  "6m": 36.602341636142995,
+  "9m": 17.542926643160726,
+  "y": 11.894576167307736
  },
- "div_yield": 1.0812636823820931,
- "implied_fcf_growth": 0.0849,
+ "div_yield": 1.0870796359868986,
+ "implied_fcf_growth": 0.0842,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -61,7 +61,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-02T18:34:34Z"
+  "fetched": "2026-12-03T22:17:06Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -80,7 +80,7 @@
  },
  "metric_raw": {
   "rev_cagr": 3.0704123618950474,
-  "eps_cagr": 21.99345023413608,
+  "eps_cagr": null,
   "op_margin": 23.248866913885454,
   "earnings_stability": 1.0551659654043946,
   "equity_ratio": null,
@@ -92,5 +92,5 @@
   "fcf_positive": 1,
   "fcf_payout": 23.15653298835705
  },
- "_generated_at": "2026-12-02T18:34:36"
+ "_generated_at": "2026-12-03T22:17:07"
 }

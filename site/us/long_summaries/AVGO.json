@@ -5,12 +5,12 @@
  "gics_sector": "Information Technology",
  "is_simple": false,
  "is_reit": false,
- "price": 342.0299987792969,
- "price_date": "2026-12-02",
- "mcap": 1632724582400,
- "q_score": 102.8,
+ "price": 344.0799865722656,
+ "price_date": "2026-12-03",
+ "mcap": 1642510548992,
+ "q_score": 102.5,
  "groups": {
-  "業績": 107.84299487542717,
+  "業績": 107.12399316723622,
   "財務": 97.26131989395196,
   "キャッシュフロー": 103.17794126146657,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 45.5,
+ "bt_score": 44.8,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 41.978803847360595,
-  "per_cheap": 74.4,
-  "pbr_cheap": 58.9
+  "fcf_yield": 41.84785562281836,
+  "per_cheap": 72.6,
+  "pbr_cheap": 58.5
  },
- "ev_ebit": 64.49405876893576,
- "fcf_yield": 1.6484102885520442,
- "per_band_pos": 0.35088544802931565,
+ "ev_ebit": 64.86935950113136,
+ "fcf_yield": 1.6385891717113767,
+ "per_band_pos": null,
  "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 2.5746131245084136,
- "per_vs_sector": 1.1143364795918367,
- "pbr_vs_sector": 1.2223267910447762,
+ "ev_ebit_vs_sector": 2.5640063043925436,
+ "per_vs_sector": 1.1210154591836734,
+ "pbr_vs_sector": 1.2296528358208954,
  "price_chg": {
-  "d": 0.04973188879053847,
-  "w": 13.601040930431418,
-  "m": 6.144675268564237,
-  "3m": -6.864718474420217,
-  "6m": -28.629261327906576,
-  "9m": 7.715806410161896,
-  "y": -11.40954965940032
+  "d": 1.0929608005655123,
+  "w": 14.365486713096608,
+  "m": 3.5979831733870427,
+  "3m": -3.662228960613989,
+  "6m": -17.863029394304284,
+  "9m": 3.398743255699377,
+  "y": -9.825201151121387
  },
- "div_yield": 0.7601672395051268,
- "implied_fcf_growth": 0.2287,
+ "div_yield": 0.7556382531577243,
+ "implied_fcf_growth": 0.2296,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,33 +66,33 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-02T18:14:46Z"
+  "fetched": "2026-12-03T22:00:38Z"
  },
  "etf_top": [
   {
    "etf": "XLK",
    "rank": 4,
-   "weight": 4.725858
+   "weight": 5.358357
   },
   {
    "etf": "SOXX",
-   "rank": 4,
-   "weight": 7.58
+   "rank": 2,
+   "weight": 8.6
   },
   {
    "etf": "SPY",
    "rank": 6,
-   "weight": 2.374549
+   "weight": 2.543475
   },
   {
    "etf": "QQQ",
-   "rank": 12,
-   "weight": 2.519619
+   "rank": 13,
+   "weight": 2.726118
   }
  ],
  "metric_scores": {
   "rev_cagr": 110.0,
-  "eps_cagr": 110.0,
+  "eps_cagr": null,
   "op_margin": 110.0,
   "earnings_stability": 101.37197950170864,
   "equity_ratio": null,
@@ -106,7 +106,7 @@
  },
  "metric_raw": {
   "rev_cagr": 24.378426000041763,
-  "eps_cagr": 21.403850627516043,
+  "eps_cagr": null,
   "op_margin": 40.81425016043953,
   "earnings_stability": 0.9115555285392986,
   "equity_ratio": null,
@@ -118,5 +118,5 @@
   "fcf_positive": 1,
   "fcf_payout": 41.39852864680092
  },
- "_generated_at": "2026-12-02T18:14:48"
+ "_generated_at": "2026-12-03T22:00:40"
 }

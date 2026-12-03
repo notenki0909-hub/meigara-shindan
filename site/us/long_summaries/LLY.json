@@ -5,9 +5,9 @@
  "gics_sector": "Health Care",
  "is_simple": false,
  "is_reit": false,
- "price": 1407.123046875,
- "price_date": "2026-12-02",
- "mcap": 1253387796480,
+ "price": 1390.949951171875,
+ "price_date": "2026-12-03",
+ "mcap": 1238981804032,
  "q_score": 94.9,
  "groups": {
   "業績": 110.0,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 36.2,
+ "bt_score": 22.1,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 26.344405157232508,
-  "per_cheap": 62.3,
+  "fcf_yield": 26.41817335341159,
+  "per_cheap": 20.0,
   "pbr_cheap": 20.0
  },
- "ev_ebit": 43.393817230603446,
- "fcf_yield": 0.475830386792438,
- "per_band_pos": 0.7818869627990827,
+ "ev_ebit": 42.90870164439655,
+ "fcf_yield": 0.4813630015058691,
+ "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 1.834833709539258,
- "per_vs_sector": 1.9593775423728812,
- "pbr_vs_sector": 5.988460961538461,
+ "ev_ebit_vs_sector": 1.784145598519607,
+ "per_vs_sector": 1.9129685169491524,
+ "pbr_vs_sector": 5.9196311538461535,
  "price_chg": {
-  "d": 2.1920422642344395,
-  "w": -0.03317151703624566,
-  "m": -0.2740588796616983,
-  "3m": 21.29535033606482,
-  "6m": 30.436512417840333,
-  "9m": 40.211747721193824,
-  "y": 33.01222503197756
+  "d": -1.3895357823377918,
+  "w": -0.09122261984280122,
+  "m": -1.30767100761231,
+  "3m": 19.950843433662378,
+  "6m": 23.610327035221147,
+  "9m": 41.463085791867925,
+  "y": 32.962753571693206
  },
- "div_yield": 0.4917835732538271,
- "implied_fcf_growth": 0.4076,
+ "div_yield": 0.4975017249304981,
+ "implied_fcf_growth": 0.4058,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,23 +66,23 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-02T18:25:16Z"
+  "fetched": "2026-12-03T22:09:22Z"
  },
  "etf_top": [
   {
    "etf": "XLV",
    "rank": 1,
-   "weight": 16.899589
+   "weight": 16.819002
   },
   {
    "etf": "SPY",
-   "rank": 9,
-   "weight": 1.736258
+   "rank": 10,
+   "weight": 1.722907
   }
  ],
  "metric_scores": {
   "rev_cagr": 110.0,
-  "eps_cagr": 110.0,
+  "eps_cagr": null,
   "op_margin": 110.0,
   "earnings_stability": 110.0,
   "equity_ratio": null,
@@ -96,7 +96,7 @@
  },
  "metric_raw": {
   "rev_cagr": 31.687374880620432,
-  "eps_cagr": 51.969809135334735,
+  "eps_cagr": null,
   "op_margin": 45.560686724251674,
   "earnings_stability": 1.2469204386261534,
   "equity_ratio": null,
@@ -108,5 +108,5 @@
   "fcf_positive": 1,
   "fcf_payout": 90.27498323272971
  },
- "_generated_at": "2026-12-02T18:25:19"
+ "_generated_at": "2026-12-03T22:09:25"
 }
