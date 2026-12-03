@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 1396.0,
- "price_date": "2026-12-01",
- "mcap": 306346786816,
+ "price": 1419.0,
+ "price_date": "2026-12-02",
+ "mcap": 303216394240,
  "q_score": 89.2,
  "groups": {
   "業績": 104.00002371580476,
@@ -23,37 +23,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 85.4,
+ "bt_score": 85.1,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": 110.0,
-  "per_cheap": 97.4,
-  "pbr_cheap": 74.1
+  "per_cheap": 96.2,
+  "pbr_cheap": 74.2
  },
  "ev_ebit": null,
- "fcf_yield": 87.08072402934278,
+ "fcf_yield": 87.97974155343613,
  "per_band_pos": null,
  "pbr_band_pos": 0.0,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.9663605755395682,
- "pbr_vs_sector": 0.6708097,
+ "per_vs_sector": 0.973910071942446,
+ "pbr_vs_sector": 0.66395503,
  "price_chg": {
-  "d": 1.8234865061998562,
-  "w": 0.35945363048166534,
-  "m": -3.8567493112947604,
-  "3m": -18.955007256894053,
-  "6m": -9.380071405387858,
-  "9m": -24.458874458874458,
-  "y": -8.758169934640526
+  "d": 1.6475644699140313,
+  "w": 2.2334293948126804,
+  "m": -2.002762430939231,
+  "3m": -17.452006980802793,
+  "6m": -6.521739130434778,
+  "9m": -20.504201680672274,
+  "y": -5.557404326123128
  },
- "div_yield": 3.7965616045845274,
- "implied_fcf_growth": -0.4173,
+ "div_yield": 3.7350246652572237,
+ "implied_fcf_growth": -0.4199,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.67倍（1倍割れ）かつROE 4.4%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.66倍（1倍割れ）かつROE 4.4%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-02T15:34:37Z"
+  "fetched": "2026-12-03T19:52:21Z"
  },
  "lease_quality": {
   "score": 65.8,
@@ -116,5 +116,5 @@
   "fcf_positive": 1,
   "fcf_payout": 4.288729200169435
  },
- "_generated_at": "2026-12-02T16:07:03"
+ "_generated_at": "2026-12-03T20:20:55"
 }

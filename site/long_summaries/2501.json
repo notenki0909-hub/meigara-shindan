@@ -7,7 +7,7 @@
  "is_reit": false,
  "price": 2178.5,
  "price_date": "2026-12-02",
- "mcap": 849340989440,
+ "mcap": 833551073280,
  "q_score": 82.0,
  "groups": {
   "業績": 63.60259339318043,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 48.0,
+ "bt_score": 48.6,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 69.05136317605735,
+  "fcf_yield": 69.98054068768354,
   "per_cheap": 20.0,
-  "pbr_cheap": 82.8
+  "pbr_cheap": 84.3
  },
- "ev_ebit": 41.96611652166796,
- "fcf_yield": 3.678852238204301,
+ "ev_ebit": 41.31996862462659,
+ "fcf_yield": 3.748540551576266,
  "per_band_pos": null,
- "pbr_band_pos": 0.7734015927422941,
- "ev_ebit_vs_sector": 2.5825302474872593,
- "per_vs_sector": 7.0960905,
- "pbr_vs_sector": 1.3878515,
+ "pbr_band_pos": 0.7959559140745769,
+ "ev_ebit_vs_sector": 2.4801901935550172,
+ "per_vs_sector": 6.9146185000000004,
+ "pbr_vs_sector": 1.36205025,
  "price_chg": {
   "d": 1.3963230160577211,
   "w": -5.076252723311548,
@@ -47,7 +47,7 @@
   "y": 34.24327917497683
  },
  "div_yield": 1.7443194858847832,
- "implied_fcf_growth": 0.1188,
+ "implied_fcf_growth": 0.1163,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -67,8 +67,8 @@
   {
    "tier": "check",
    "k": "per",
-   "where": "PER（Yahoo表示 141.9倍）",
-   "why": "直近4四半期の純利益（3,103.9億円）から求めたPERは2.7倍で、Yahoo表示と51.9倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
+   "where": "PER（Yahoo表示 138.3倍）",
+   "why": "直近4四半期の純利益（3,103.9億円）から求めたPERは2.7倍で、Yahoo表示と50.5倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
    "how": "IR BANK（irbank.net/2501/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認する",
    "confirm": {
     "status": "unclear",
@@ -78,7 +78,7 @@
   }
  ],
  "data_asof": {
-  "fetched": "2026-12-02T14:49:01Z"
+  "fetched": "2026-12-03T19:14:22Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -109,5 +109,5 @@
   "fcf_positive": 1,
   "fcf_payout": 12.977661140626001
  },
- "_generated_at": "2026-12-02T15:51:24"
+ "_generated_at": "2026-12-03T20:07:10"
 }
