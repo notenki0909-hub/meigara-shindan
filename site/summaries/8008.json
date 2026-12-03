@@ -1,8 +1,8 @@
 {
  "code": "8008",
  "name": "ヨンドシーホールディングス",
- "asof": "2026-12-02",
- "data_fetched_at": "2026-12-02T15:26:52",
+ "asof": "2026-12-03",
+ "data_fetched_at": "2026-12-03T19:45:55",
  "jp_sector": "繊維製品",
  "industry": "Apparel Manufacturing",
  "is_simple": false,
@@ -14,11 +14,11 @@
   "basis": "業種",
   "name": "繊維製品"
  },
- "price": 1953.0,
- "price_date": "2026-12-01",
- "mcap": 42234040320,
+ "price": 1965.0,
+ "price_date": "2026-12-02",
+ "mcap": 41761189888,
  "sel_score": 78.6,
- "tim_score": 65.1,
+ "tim_score": 63.5,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア中位（妥当水準）",
  "comment": "選定・買い時とも中位水準。",
@@ -37,12 +37,12 @@
   "財務": 84.8,
   "キャッシュフロー": 73.3,
   "配当の持続力": 64.4,
-  "配当利回りセオリー": 43.5,
-  "利回り水準とChowder": 67.0,
-  "株価バリュエーション": 103.9,
+  "配当利回りセオリー": 40.0,
+  "利回り水準とChowder": 66.8,
+  "株価バリュエーション": 104.2,
   "金利スプレッド": null
  },
- "div_yield": 4.352278545826933,
+ "div_yield": 4.325699745547073,
  "streak_up": 0,
  "streak_flat": 23,
  "payout_ni": null,
@@ -51,22 +51,23 @@
  "roe": 6.317,
  "div_policy": null,
  "dgr5": 0.4890208856860756,
- "chowder": 4.841299431513009,
+ "chowder": 4.814720631233149,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 456.7430025445293,
- "per_vs_sector": 0.809889802955665,
- "pbr_vs_sector": 0.9122668181818181,
+ "per_vs_sector": 0.8008224137931035,
+ "pbr_vs_sector": 0.9020531818181818,
  "per_band_pos": null,
- "yield_band_pos": 0.034790678057450085,
+ "yield_band_pos": 0.0,
  "next_earn": null,
  "earn_disc_date": null,
  "buyback_yen": 0.0,
- "total_yield": 4.352278545826933,
+ "total_yield": 4.325699745547073,
  "total_payout": 100.16741071428572,
  "interest_coverage": 21.77777777777778,
  "warnings": [
-  "⚠ FCF配当性向が100%超（457%：フリーCFで配当を賄えていない）"
+  "⚠ FCF配当性向が100%超（457%：フリーCFで配当を賄えていない）",
+  "⚠ バリュートラップ注意：PBR 0.99倍（1倍割れ）かつROE 4.4%（5%未満）"
  ],
  "roa": 2.6,
  "leverage": 1.68,
@@ -74,9 +75,13 @@
   {
    "k": "fcf_payout",
    "t": "FCF配当性向が100%超（457%：フリーCFで配当を賄えていない）"
+  },
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：PBR 0.99倍（1倍割れ）かつROE 4.4%（5%未満）"
   }
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-02T15:26:56"
+ "_generated_at": "2026-12-03T19:45:57"
 }
