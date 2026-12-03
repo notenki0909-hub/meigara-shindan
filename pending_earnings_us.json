@@ -1,74 +1,4 @@
 {
- "DLB": {
-  "ticker": "DLB",
-  "name": "Dolby",
-  "target_date": "2026-11-17",
-  "detected_at": "2026-11-17T07:58:53",
-  "status": "resolved",
-  "attempts": 2,
-  "next_retry_at": "2026-11-18T02:59:32",
-  "resolved_at": "2026-11-18T07:34:39"
- },
- "LZB": {
-  "ticker": "LZB",
-  "name": "La-Z-Boy, Inc.",
-  "target_date": "2026-11-17",
-  "detected_at": "2026-11-17T07:58:53",
-  "status": "resolved",
-  "attempts": 2,
-  "next_retry_at": "2026-11-18T02:59:32",
-  "resolved_at": "2026-11-18T07:34:39"
- },
- "JJSF": {
-  "ticker": "JJSF",
-  "name": "J&J Snack Foods Corp.",
-  "target_date": "2026-11-18",
-  "detected_at": "2026-11-18T07:34:39",
-  "status": "resolved",
-  "attempts": 1,
-  "next_retry_at": "2026-11-18T13:34:39",
-  "resolved_at": "2026-11-18T20:36:30"
- },
- "LOW": {
-  "ticker": "LOW",
-  "name": "Lowe's",
-  "target_date": "2026-11-18",
-  "detected_at": "2026-11-18T07:34:39",
-  "status": "resolved",
-  "attempts": 1,
-  "next_retry_at": "2026-11-18T13:34:39",
-  "resolved_at": "2026-11-18T20:36:30"
- },
- "NJR": {
-  "ticker": "NJR",
-  "name": "New Jersey Resources",
-  "target_date": "2026-11-18",
-  "detected_at": "2026-11-18T07:34:39",
-  "status": "resolved",
-  "attempts": 2,
-  "next_retry_at": "2026-11-19T02:36:30",
-  "resolved_at": "2026-11-19T07:30:45"
- },
- "TGT": {
-  "ticker": "TGT",
-  "name": "Target Corporation",
-  "target_date": "2026-11-18",
-  "detected_at": "2026-11-18T07:34:39",
-  "status": "resolved",
-  "attempts": 1,
-  "next_retry_at": "2026-11-18T13:34:39",
-  "resolved_at": "2026-11-18T20:36:30"
- },
- "UGI": {
-  "ticker": "UGI",
-  "name": "UGI Corp",
-  "target_date": "2026-11-18",
-  "detected_at": "2026-11-18T07:34:39",
-  "status": "resolved",
-  "attempts": 2,
-  "next_retry_at": "2026-11-19T02:36:30",
-  "resolved_at": "2026-11-19T07:30:45"
- },
  "BBWI": {
   "ticker": "BBWI",
   "name": "Bath & Body Works, Inc.",
@@ -184,8 +114,45 @@
   "name": "Macy's",
   "target_date": "2026-12-02",
   "detected_at": "2026-12-02T07:03:42",
+  "status": "resolved",
+  "attempts": 1,
+  "next_retry_at": "2026-12-02T13:03:42",
+  "resolved_at": "2026-12-03T11:45:16"
+ },
+ "BF-B": {
+  "ticker": "BF-B",
+  "name": "Brown–Forman",
+  "target_date": "2026-12-03",
+  "detected_at": "2026-12-03T11:45:16",
   "status": "pending",
   "attempts": 1,
-  "next_retry_at": "2026-12-02T13:03:42"
+  "next_retry_at": "2026-12-03T17:45:16"
+ },
+ "DG": {
+  "ticker": "DG",
+  "name": "Dollar General",
+  "target_date": "2026-12-03",
+  "detected_at": "2026-12-03T11:45:16",
+  "status": "pending",
+  "attempts": 1,
+  "next_retry_at": "2026-12-03T17:45:16"
+ },
+ "HRL": {
+  "ticker": "HRL",
+  "name": "Hormel Foods",
+  "target_date": "2026-12-03",
+  "detected_at": "2026-12-03T11:45:16",
+  "status": "pending",
+  "attempts": 1,
+  "next_retry_at": "2026-12-03T17:45:16"
+ },
+ "KR": {
+  "ticker": "KR",
+  "name": "Kroger",
+  "target_date": "2026-12-03",
+  "detected_at": "2026-12-03T11:45:16",
+  "status": "pending",
+  "attempts": 1,
+  "next_retry_at": "2026-12-03T17:45:16"
  }
 }
