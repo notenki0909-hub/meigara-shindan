@@ -1,73 +1,67 @@
 {
  "code": "FHN",
  "name": "First Horizon Corporation",
- "asof": "2026-12-02",
- "data_fetched_at": "2026-12-02T17:24:10",
+ "asof": "2026-12-03",
+ "data_fetched_at": "2026-12-03T21:30:50",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
- "price": 21.954999923706055,
- "price_date": "2026-12-02",
- "mcap": 10337814528,
- "sel_score": 67.8,
- "tim_score": 77.9,
- "sel_label": "選定スコア下位（質に不安）",
+ "price": 21.459999084472656,
+ "price_date": "2026-12-03",
+ "mcap": 10104735744,
+ "sel_score": 73.1,
+ "tim_score": 75.2,
+ "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア下位（やや割高水準）",
- "comment": "選定・買い時とも下位水準。",
+ "comment": "選定は中位、買い時は下位（やや割高水準）。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
   "配当の持続力": 75.3,
-  "配当利回りセオリー": 74.4,
-  "利回り水準とChowder": 60.3,
-  "株価バリュエーション": 105.5,
+  "配当利回りセオリー": 79.8,
+  "利回り水準とChowder": 60.6,
+  "株価バリュエーション": 84.2,
   "金利スプレッド": null,
-  "金融品質": 64.6
+  "金融品質": 72.1
  },
- "div_yield": 3.0972443742337052,
- "total_yield": 11.977264396972501,
+ "div_yield": 3.168686062489224,
+ "total_yield": 12.253535218936397,
  "streak_up": 1,
  "streak_flat": 15,
  "payout_ni": 47.48,
  "roe": 7.9159999999999995,
- "chowder": 3.0972443742337052,
+ "chowder": 3.168686062489224,
  "dgr5": 0.0,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 57.14285714285714,
  "interest_coverage": null,
- "per_vs_sector": 0.9263321965317919,
- "pbr_vs_sector": 0.5107001600000001,
- "per_band_pos": null,
- "yield_band_pos": 0.3442843722410062,
+ "per_vs_sector": 0.8860445664739884,
+ "pbr_vs_sector": 0.49918584,
+ "per_band_pos": 0.0,
+ "yield_band_pos": 0.3978921689789898,
  "next_earn": "2027-01-13",
  "earn_disc_date": "2026-10-14",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。",
-  "⚠ バリュートラップ注意：買い時が高い（78）のに質が低め（選定68）。安さの理由を確認"
+  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
  ],
  "roa": 1.17,
  "leverage": 9.48,
- "insight_flags": [
-  {
-   "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（78）のに質が低め（選定68）。安さの理由を確認"
-  }
- ],
+ "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-02T17:24:12"
+ "_generated_at": "2026-12-03T21:30:52"
 }

@@ -1,73 +1,67 @@
 {
  "code": "FIBK",
  "name": "First Interstate BancSystem, Inc.",
- "asof": "2026-12-02",
- "data_fetched_at": "2026-12-02T17:24:14",
+ "asof": "2026-12-03",
+ "data_fetched_at": "2026-12-03T21:30:54",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
- "price": 35.5099983215332,
- "price_date": "2026-12-02",
- "mcap": 3287552256,
- "sel_score": 67.5,
- "tim_score": 93.3,
- "sel_label": "選定スコア下位（質に不安）",
+ "price": 34.400001525878906,
+ "price_date": "2026-12-03",
+ "mcap": 3184787712,
+ "sel_score": 75.3,
+ "tim_score": 96.1,
+ "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定スコアが基準未達の水準。",
+ "comment": "選定・買い時とも中位水準。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
   "配当の持続力": 79.3,
-  "配当利回りセオリー": 89.6,
-  "利回り水準とChowder": 85.3,
-  "株価バリュエーション": 110.0,
+  "配当利回りセオリー": 95.3,
+  "利回り水準とChowder": 86.2,
+  "株価バリュエーション": 109.7,
   "金利スプレッド": null,
-  "金融品質": 62.4
+  "金融品質": 73.6
  },
- "div_yield": 5.294283550725969,
- "total_yield": 9.00220940277971,
+ "div_yield": 5.4651160366539155,
+ "total_yield": 9.292686695153115,
  "streak_up": 0,
  "streak_flat": 16,
  "payout_ni": 58.75,
  "roe": 9.543,
- "chowder": 8.063442006843262,
+ "chowder": 8.23427449277121,
  "dgr5": 2.7691584561172933,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 69.94240460763139,
  "interest_coverage": null,
- "per_vs_sector": 0.641437803468208,
- "pbr_vs_sector": 0.42100891999999995,
- "per_band_pos": null,
- "yield_band_pos": 0.4958069041125451,
+ "per_vs_sector": 0.6213872832369942,
+ "pbr_vs_sector": 0.40784871999999994,
+ "per_band_pos": 0.959273691896531,
+ "yield_band_pos": 0.5532334371735695,
  "next_earn": "2027-01-27",
  "earn_disc_date": "2026-10-22",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。",
-  "⚠ バリュートラップ注意：買い時が高い（93）のに質が低め（選定68）。安さの理由を確認"
+  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
  ],
  "roa": 1.13,
  "leverage": 7.73,
- "insight_flags": [
-  {
-   "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（93）のに質が低め（選定68）。安さの理由を確認"
-  }
- ],
+ "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-02T17:24:16"
+ "_generated_at": "2026-12-03T21:30:56"
 }

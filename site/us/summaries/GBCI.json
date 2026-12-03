@@ -1,67 +1,73 @@
 {
  "code": "GBCI",
  "name": "Glacier Bancorp, Inc.",
- "asof": "2026-12-02",
- "data_fetched_at": "2026-12-02T17:25:03",
+ "asof": "2026-12-03",
+ "data_fetched_at": "2026-12-03T21:31:44",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
- "price": 45.119998931884766,
- "price_date": "2026-12-02",
- "mcap": 5875681280,
- "sel_score": 68.2,
- "tim_score": 95.1,
- "sel_label": "選定スコア中位（一部に弱点）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定・買い時とも中位水準。",
+ "price": 43.91999816894531,
+ "price_date": "2026-12-03",
+ "mcap": 5719413248,
+ "sel_score": 65.3,
+ "tim_score": 99.6,
+ "sel_label": "選定スコア下位（質に不安）",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
  "cov_sel": [
   5,
   6,
   "中"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
   "配当の持続力": 76.0,
-  "配当利回りセオリー": 84.8,
-  "利回り水準とChowder": 105.3,
-  "株価バリュエーション": 102.6,
+  "配当利回りセオリー": 92.3,
+  "利回り水準とChowder": 105.6,
+  "株価バリュエーション": 106.4,
   "金利スプレッド": null,
-  "金融品質": 64.9
+  "金融品質": 60.7
  },
- "div_yield": 3.1028369528853594,
+ "div_yield": 3.187613976245344,
  "total_yield": null,
  "streak_up": 1,
  "streak_flat": 8,
  "payout_ni": 50.380002999999995,
  "roe": 8.765,
- "chowder": 20.18332824937459,
+ "chowder": 20.268105272734577,
  "dgr5": 17.08049129648923,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 46.823631639673025,
  "interest_coverage": null,
- "per_vs_sector": 0.9804857803468208,
- "pbr_vs_sector": 0.54154288,
- "per_band_pos": null,
- "yield_band_pos": 0.44777180278332535,
+ "per_vs_sector": 0.9544090173410403,
+ "pbr_vs_sector": 0.52714016,
+ "per_band_pos": 1.0,
+ "yield_band_pos": 0.5225085536209297,
  "next_earn": "2027-01-21",
  "earn_disc_date": "2026-10-22",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
+  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。",
+  "⚠ バリュートラップ注意：買い時が高い（100）のに質が低め（選定65）。安さの理由を確認"
  ],
  "roa": 0.75,
  "leverage": 7.59,
- "insight_flags": [],
+ "insight_flags": [
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：買い時が高い（100）のに質が低め（選定65）。安さの理由を確認"
+  }
+ ],
  "kind": "fin",
- "_generated_at": "2026-12-02T17:25:05"
+ "_generated_at": "2026-12-03T21:31:47"
 }

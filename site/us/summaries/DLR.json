@@ -1,17 +1,17 @@
 {
  "code": "DLR",
  "name": "Digital Realty Trust, Inc.",
- "asof": "2026-12-02",
- "data_fetched_at": "2026-12-02T17:20:44",
+ "asof": "2026-12-03",
+ "data_fetched_at": "2026-12-03T21:27:15",
  "gics_sector": "Real Estate",
  "industry": "REIT - Specialty",
  "is_simple": true,
  "is_reit": true,
- "price": 170.5500030517578,
- "price_date": "2026-12-02",
- "mcap": 65660194816,
+ "price": 171.25,
+ "price_date": "2026-12-03",
+ "mcap": 65929687040,
  "sel_score": 85.8,
- "tim_score": 57.4,
+ "tim_score": 57.3,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア最下位（割高水準）",
  "comment": "選定は上位水準だが、買い時は最下位（割高水準）。",
@@ -31,25 +31,38 @@
   "キャッシュフロー": null,
   "配当の持続力": 59.9,
   "配当利回りセオリー": 40.0,
-  "利回り水準とChowder": 75.4,
-  "株価バリュエーション": 62.8,
-  "金利スプレッド": 64.3,
+  "利回り水準とChowder": 75.2,
+  "株価バリュエーション": 62.7,
+  "金利スプレッド": 64.0,
   "REIT品質": 96.9
  },
- "div_yield": 2.8613309367804804,
- "total_yield": 2.8613309367804804,
+ "div_yield": 2.8496350364963505,
+ "total_yield": 2.8496350364963505,
  "streak_up": 0,
  "streak_flat": 22,
+ "review": [
+  {
+   "k": "eps",
+   "where": "EPS（1株利益）の推移・PERの自社過去レンジ内の位置",
+   "why": "決算書の平均株式数が、時価総額÷株価から求めた株式数の3.6倍（通常は1倍前後）で、Yahoo Financeの年次の1株利益の桁がずれている疑いがあります。同じ特徴の銘柄で、SEC（米国証券取引委員会）の提出書類と照合して、1株利益が実際より小さく出ていることを確認しています。EPSの成長率と、PERの自社過去レンジ内の位置を「―」にして、採点から外しています（現在のPER・PBRはSECとほぼ一致するため、そのまま使っています）",
+   "how": "SEC EDGAR（米国の公式な開示書類の検索）で、この会社の最新の年次報告書（10-K）にある希薄化後1株利益を探し、Yahooの値と比べて確認。Yahooが誤りならそのまま「―」、Yahooが正しければ報告（基準の見直し）",
+   "keys": [
+    "eps_cagr",
+    "per_band_pos"
+   ],
+   "names": []
+  }
+ ],
  "payout_ni": 205.91002,
  "roe": 3.3390000000000004,
- "chowder": 4.586486249405307,
+ "chowder": 4.5747903491211765,
  "dgr5": 1.7251553126248265,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 71.65707074559643,
  "interest_coverage": 4.071615971795674,
- "per_vs_sector": 1.630263231850117,
- "pbr_vs_sector": 0.7783726,
+ "per_vs_sector": 1.6922104215456673,
+ "pbr_vs_sector": 0.7815673333333333,
  "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-02-11",
@@ -69,5 +82,5 @@
   }
  ],
  "kind": "fin",
- "_generated_at": "2026-12-02T17:20:46"
+ "_generated_at": "2026-12-03T21:27:17"
 }

@@ -1,29 +1,29 @@
 {
  "code": "AGO",
  "name": "Assured Guaranty Ltd.",
- "asof": "2026-12-02",
- "data_fetched_at": "2026-12-02T17:12:58",
+ "asof": "2026-12-03",
+ "data_fetched_at": "2026-12-03T21:19:11",
  "gics_sector": "Financials",
  "industry": "Insurance - Specialty",
  "is_simple": true,
  "is_reit": false,
- "price": 72.45999908447266,
- "price_date": "2026-12-02",
- "mcap": 3186799872,
- "sel_score": 67.2,
- "tim_score": 104.2,
- "sel_label": "選定スコア下位（質に不安）",
+ "price": 71.01000213623047,
+ "price_date": "2026-12-03",
+ "mcap": 3123028736,
+ "sel_score": 76.0,
+ "tim_score": 100.1,
+ "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
+ "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
   "業績": null,
@@ -31,43 +31,37 @@
   "キャッシュフロー": null,
   "配当の持続力": 82.4,
   "配当利回りセオリー": 110.0,
-  "利回り水準とChowder": 90.0,
-  "株価バリュエーション": 110.0,
+  "利回り水準とChowder": 90.7,
+  "株価バリュエーション": 92.7,
   "金利スプレッド": null,
-  "金融品質": 60.7
+  "金融品質": 73.2
  },
- "div_yield": 2.0977091073766223,
- "total_yield": 17.787429832958477,
+ "div_yield": 2.1405435210154304,
+ "total_yield": 18.150642763342738,
  "streak_up": 0,
  "streak_flat": 22,
  "payout_ni": 20.899999,
  "roe": 6.1440002,
- "chowder": 13.648379121430722,
+ "chowder": 13.69121353506953,
  "dgr5": 11.550670014054099,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 26.254826254826252,
  "interest_coverage": 8.438202247191011,
- "per_vs_sector": 0.591587514450867,
- "pbr_vs_sector": 0.23567868,
- "per_band_pos": null,
+ "per_vs_sector": 0.5797491907514452,
+ "pbr_vs_sector": 0.23096252,
+ "per_band_pos": 0.1821776869597286,
  "yield_band_pos": 1.0,
  "next_earn": "2027-02-25",
  "earn_disc_date": "2026-11-05",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。",
-  "⚠ バリュートラップ注意：買い時が高い（104）のに質が低め（選定67）。安さの理由を確認"
+  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
  ],
  "roa": 4.13,
  "leverage": 2.15,
- "insight_flags": [
-  {
-   "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（104）のに質が低め（選定67）。安さの理由を確認"
-  }
- ],
+ "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-02T17:13:00"
+ "_generated_at": "2026-12-03T21:19:13"
 }
