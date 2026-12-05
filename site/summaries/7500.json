@@ -1,8 +1,8 @@
 {
  "code": "7500",
  "name": "西川計測",
- "asof": "2026-12-03",
- "data_fetched_at": "2026-12-03T19:42:34",
+ "asof": "2026-12-05",
+ "data_fetched_at": "2026-12-05T00:50:57",
  "jp_sector": "精密機器",
  "industry": "Scientific & Technical Instruments",
  "is_simple": false,
@@ -14,11 +14,11 @@
   "basis": "業種",
   "name": "精密機器"
  },
- "price": 11030.0,
- "price_date": "2026-12-02",
- "mcap": 34154821632,
+ "price": 10000.0,
+ "price_date": "2026-12-04",
+ "mcap": 33917399040,
  "sel_score": 97.2,
- "tim_score": 80.3,
+ "tim_score": 91.6,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "選定・買い時とも上位水準。",
@@ -37,12 +37,12 @@
   "財務": 109.9,
   "キャッシュフロー": 103.3,
   "配当の持続力": 74.7,
-  "配当利回りセオリー": 51.8,
-  "利回り水準とChowder": 100.6,
+  "配当利回りセオリー": 73.5,
+  "利回り水準とChowder": 105.0,
   "株価バリュエーション": 110.0,
   "金利スプレッド": null
  },
- "div_yield": 3.1731640979147784,
+ "div_yield": 3.5000000000000004,
  "streak_up": 5,
  "streak_flat": 5,
  "payout_ni": null,
@@ -51,14 +51,14 @@
  "roe": 5.721000200000001,
  "div_policy": null,
  "dgr5": 31.284338853824423,
- "chowder": 34.4575029517392,
+ "chowder": 34.78433885382442,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 26.441394184911843,
- "per_vs_sector": 0.3889229718875502,
+ "per_vs_sector": 0.42685489959839357,
  "pbr_vs_sector": null,
  "per_band_pos": null,
- "yield_band_pos": 0.1180284616164413,
+ "yield_band_pos": 0.3347636024401732,
  "next_earn": null,
  "earn_disc_date": null,
  "buyback_yen": null,
@@ -72,8 +72,8 @@
  "review": [
   {
    "k": "pbr",
-   "where": "PBR（Yahoo表示 8.76倍）",
-   "why": "【確認済み】Yahoo 9.22倍に対し、決算短信（2026年6月期）の1株純資産7,554.40円から求めたPBRは1.36倍（IR BANKは1.43倍）（2026-11-12）。株価÷（純資産÷発行済株式数）で求めたPBRは1.56倍で、Yahoo表示と0.18倍ずれています。どちらが正しいか機械では決められないため、PBR（業種比）を採点から外しています",
+   "where": "PBR（Yahoo表示 8.70倍）",
+   "why": "【確認済み】Yahoo 9.22倍に対し、決算短信（2026年6月期）の1株純資産7,554.40円から求めたPBRは1.36倍（IR BANKは1.43倍）（2026-11-12）。株価÷（純資産÷発行済株式数）で求めたPBRは1.41倍で、Yahoo表示と0.16倍ずれています。どちらが正しいか機械では決められないため、PBR（業種比）を採点から外しています",
    "how": "IR BANK・決算短信で確認済み。Yahooの値が直るまで「―」のままにします（直ったかは夜間更新で自動判定）",
    "keys": [
     "pbr_vs_sector"
@@ -83,5 +83,5 @@
   }
  ],
  "kind": "gen",
- "_generated_at": "2026-12-03T19:42:37"
+ "_generated_at": "2026-12-05T00:51:00"
 }
