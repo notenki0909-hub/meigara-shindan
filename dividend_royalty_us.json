@@ -1,5 +1,5 @@
 {
- "取得日": "2026-11-05",
+ "取得日": "2026-12-05",
  "説明": "配当貴族(S&P500で25年以上連続増配・S&P Dow Jones Indices)と配当王(50年以上連続増配)の固定リスト。年1回(1月)程度の入れ替えがあるため手で更新する。ランキング上の『配当王／配当貴族』一覧の表示と、配当株の米国株の連続増配・連続非減配の年数評価（Yahooの配当履歴が短い王・貴族を、リストの年数まで引き上げる。analyze_us.py の royalty floor）に使う。対象銘柄の選定には使わない。確認日＝最後に取得・検査に成功した日。",
  "出典": {
   "aristocrats": "Wikipedia: S&P 500 Dividend Aristocrats",
@@ -489,8 +489,8 @@
    "name": "American States Water"
   },
   {
-   "ticker": "BKH",
-   "name": "Black Hills Corp."
+   "ticker": "HZN",
+   "name": "Bright Horizon Energy Corp."
   },
   {
    "ticker": "CWT",
@@ -525,5 +525,5 @@
    "name": "H2O America"
   }
  ],
- "確認日": "2026-11-05"
+ "確認日": "2026-12-05"
 }
