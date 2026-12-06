@@ -1,8 +1,8 @@
 {
  "code": "BNY",
  "name": "The Bank of New York Mellon Corporation",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:20:42",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:01:09",
  "gics_sector": "Financials",
  "industry": "Banks - Diversified",
  "is_simple": true,
@@ -10,20 +10,20 @@
  "price": 146.13999938964844,
  "price_date": "2026-12-04",
  "mcap": 98337382400,
- "sel_score": 100.1,
- "tim_score": 61.3,
+ "sel_score": 91.3,
+ "tim_score": 66.2,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
- "tim_label": "買い時スコア最下位（割高水準）",
- "comment": "選定は上位水準だが、買い時は最下位（割高水準）。",
+ "tim_label": "買い時スコア下位（やや割高水準）",
+ "comment": "選定は上位水準だが、買い時は下位（やや割高水準）。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -32,9 +32,9 @@
   "配当の持続力": 97.0,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 79.3,
-  "株価バリュエーション": 80.2,
+  "株価バリュエーション": 100.3,
   "金利スプレッド": null,
-  "金融品質": 101.4
+  "金融品質": 88.9
  },
  "div_yield": 1.5875188242024398,
  "total_yield": 6.199193336295209,
@@ -50,7 +50,7 @@
  "interest_coverage": null,
  "per_vs_sector": 0.9354816184971098,
  "pbr_vs_sector": 1.0004792,
- "per_band_pos": 0.0,
+ "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-01-15",
  "earn_disc_date": "2026-10-15",
@@ -63,5 +63,5 @@
  "leverage": 10.66,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:20:44"
+ "_generated_at": "2026-12-06T03:01:12"
 }

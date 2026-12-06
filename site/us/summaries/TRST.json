@@ -1,8 +1,8 @@
 {
  "code": "TRST",
  "name": "TrustCo Bank Corp NY",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:45:59",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:31:29",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
@@ -10,20 +10,20 @@
  "price": 54.5099983215332,
  "price_date": "2026-12-04",
  "mcap": 900927104,
- "sel_score": 65.6,
- "tim_score": 58.8,
+ "sel_score": 66.4,
+ "tim_score": 64.2,
  "sel_label": "選定スコア下位（質に不安）",
- "tim_label": "買い時スコア最下位（割高水準）",
- "comment": "選定は下位、買い時は最下位水準。",
+ "tim_label": "買い時スコア下位（やや割高水準）",
+ "comment": "選定・買い時とも下位水準。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -32,9 +32,9 @@
   "配当の持続力": 83.8,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 66.8,
-  "株価バリュエーション": 84.8,
+  "株価バリュエーション": 107.2,
   "金利スプレッド": null,
-  "金融品質": 57.8
+  "金融品質": 59.0
  },
  "div_yield": 2.9352413305210994,
  "total_yield": 7.167992219099094,
@@ -50,7 +50,7 @@
  "interest_coverage": null,
  "per_vs_sector": 0.8402311560693642,
  "pbr_vs_sector": 0.5708152,
- "per_band_pos": 0.0,
+ "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-01-20",
  "earn_disc_date": "2025-07-21",
@@ -63,5 +63,5 @@
  "leverage": 9.38,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:46:01"
+ "_generated_at": "2026-12-06T03:31:32"
 }

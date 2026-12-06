@@ -1,8 +1,8 @@
 {
  "code": "OZK",
  "name": "Bank OZK",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:38:49",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:23:04",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
@@ -10,8 +10,8 @@
  "price": 46.380001068115234,
  "price_date": "2026-12-04",
  "mcap": 4998749184,
- "sel_score": 98.4,
- "tim_score": 108.6,
+ "sel_score": 91.0,
+ "tim_score": 109.4,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "選定・買い時とも上位水準。",
@@ -21,9 +21,9 @@
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -32,9 +32,9 @@
   "配当の持続力": 103.4,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 108.0,
-  "株価バリュエーション": 106.8,
+  "株価バリュエーション": 110.0,
   "金利スプレッド": null,
-  "金融品質": 96.2
+  "金融品質": 85.7
  },
  "div_yield": 4.22595936796439,
  "total_yield": 7.117142635622415,
@@ -50,7 +50,7 @@
  "interest_coverage": null,
  "per_vs_sector": 0.449066161849711,
  "pbr_vs_sector": 0.346158148,
- "per_band_pos": 0.6146425229682891,
+ "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-01-19",
  "earn_disc_date": "2026-10-19",
@@ -59,9 +59,9 @@
  "warnings": [
   "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
  ],
- "roa": null,
- "leverage": null,
+ "roa": 1.75,
+ "leverage": 6.65,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:38:51"
+ "_generated_at": "2026-12-06T03:23:06"
 }

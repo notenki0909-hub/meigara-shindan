@@ -1,8 +1,8 @@
 {
  "code": "TNC",
  "name": "Tennant Company",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:45:31",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:30:56",
  "gics_sector": "Industrials",
  "industry": "Specialty Industrial Machinery",
  "is_simple": false,
@@ -10,29 +10,29 @@
  "price": 76.47000122070312,
  "price_date": "2026-12-04",
  "mcap": 1300742144,
- "sel_score": 83.6,
- "tim_score": 82.6,
- "sel_label": "選定スコア中位（一部に弱点）",
+ "sel_score": 85.4,
+ "tim_score": 84.7,
+ "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定・買い時とも中位水準。",
+ "comment": "選定は上位水準、買い時は中位（妥当水準）。",
  "cov_sel": [
-  17,
+  16,
   17,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
-  "業績": 65.1,
+  "業績": 71.7,
   "財務": 91.1,
   "キャッシュフロー": 102.1,
   "配当の持続力": 84.8,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 60.9,
-  "株価バリュエーション": 56.7,
+  "株価バリュエーション": 65.0,
   "金利スプレッド": null
  },
  "div_yield": 1.700013049886083,
@@ -42,8 +42,8 @@
  "royalty": {
   "kind": "王",
   "years": 50,
-  "asof": "2026-11-05",
-  "age": 30,
+  "asof": "2026-12-05",
+  "age": 1,
   "fresh": true,
   "floored": true,
   "raw_up": 7,
@@ -61,7 +61,7 @@
  "interest_coverage": 7.433333333333334,
  "per_vs_sector": 1.6734505952380951,
  "pbr_vs_sector": 0.3547298656716418,
- "per_band_pos": 0.0,
+ "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-02-22",
  "earn_disc_date": "2026-11-02",
@@ -72,5 +72,5 @@
  "leverage": 2.11,
  "insight_flags": [],
  "kind": "gen",
- "_generated_at": "2026-12-05T03:45:33"
+ "_generated_at": "2026-12-06T03:30:59"
 }

@@ -1,8 +1,8 @@
 {
  "code": "FFBC",
  "name": "First Financial Bancorp.",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:27:02",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:08:45",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
@@ -10,20 +10,20 @@
  "price": 29.6200008392334,
  "price_date": "2026-12-04",
  "mcap": 3115584000,
- "sel_score": 85.3,
- "tim_score": 60.1,
- "sel_label": "選定スコア上位（質・持続力とも高水準）",
- "tim_label": "買い時スコア最下位（割高水準）",
- "comment": "選定は上位水準だが、買い時は最下位（割高水準）。",
+ "sel_score": 80.3,
+ "tim_score": 65.8,
+ "sel_label": "選定スコア中位（一部に弱点）",
+ "tim_label": "買い時スコア下位（やや割高水準）",
+ "comment": "選定は中位、買い時は下位（やや割高水準）。",
  "cov_sel": [
   5,
   6,
   "中"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -32,9 +32,9 @@
   "配当の持続力": 78.3,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 69.7,
-  "株価バリュエーション": 86.7,
+  "株価バリュエーション": 110.0,
   "金利スプレッド": null,
-  "金融品質": 88.3
+  "金融品質": 81.1
  },
  "div_yield": 3.5111410213819445,
  "total_yield": null,
@@ -50,7 +50,7 @@
  "interest_coverage": null,
  "per_vs_sector": 0.6007504624277455,
  "pbr_vs_sector": 0.43250352000000003,
- "per_band_pos": 0.0,
+ "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-01-28",
  "earn_disc_date": "2026-10-27",
@@ -63,5 +63,5 @@
  "leverage": 7.63,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:27:04"
+ "_generated_at": "2026-12-06T03:08:48"
 }

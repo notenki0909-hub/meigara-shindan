@@ -1,8 +1,8 @@
 {
  "code": "BLK",
  "name": "BlackRock, Inc.",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:20:30",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:00:55",
  "gics_sector": "Financials",
  "industry": "Asset Management",
  "is_simple": false,
@@ -10,29 +10,29 @@
  "price": 1144.699951171875,
  "price_date": "2026-12-04",
  "mcap": 176768483328,
- "sel_score": 99.0,
- "tim_score": 56.3,
+ "sel_score": 100.3,
+ "tim_score": 54.6,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア最下位（割高水準）",
  "comment": "選定は上位水準だが、買い時は最下位（割高水準）。",
  "cov_sel": [
-  17,
+  16,
   17,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
-  "業績": 103.0,
+  "業績": 107.6,
   "財務": 101.5,
   "キャッシュフロー": 89.2,
   "配当の持続力": 98.0,
   "配当利回りセオリー": 45.1,
   "利回り水準とChowder": 74.2,
-  "株価バリュエーション": 56.3,
+  "株価バリュエーション": 49.1,
   "金利スプレッド": null
  },
  "div_yield": 2.0022714228768757,
@@ -49,7 +49,7 @@
  "interest_coverage": 13.408794788273616,
  "per_vs_sector": 1.506548959537572,
  "pbr_vs_sector": 1.2177853600000001,
- "per_band_pos": 0.3053868911126916,
+ "per_band_pos": null,
  "yield_band_pos": 0.05094379163339588,
  "next_earn": "2027-01-14",
  "earn_disc_date": "2026-10-14",
@@ -60,5 +60,5 @@
  "leverage": 3.04,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:20:33"
+ "_generated_at": "2026-12-06T03:00:58"
 }

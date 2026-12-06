@@ -1,8 +1,8 @@
 {
  "code": "VLY",
  "name": "Valley National Bancorp",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:47:38",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:33:26",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
@@ -10,20 +10,20 @@
  "price": 13.210000038146973,
  "price_date": "2026-12-04",
  "mcap": 7262405632,
- "sel_score": 68.1,
- "tim_score": 62.6,
- "sel_label": "選定スコア中位（一部に弱点）",
+ "sel_score": 67.7,
+ "tim_score": 63.2,
+ "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア最下位（割高水準）",
- "comment": "選定は中位、買い時は最下位（割高水準）。",
+ "comment": "選定は下位、買い時は最下位水準。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -32,9 +32,9 @@
   "配当の持続力": 73.3,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 61.1,
-  "株価バリュエーション": 107.5,
+  "株価バリュエーション": 110.0,
   "金利スプレッド": null,
-  "金融品質": 65.9
+  "金融品質": 65.3
  },
  "div_yield": 3.3308099828114828,
  "total_yield": 4.333260185802293,
@@ -50,7 +50,7 @@
  "interest_coverage": null,
  "per_vs_sector": 0.6060189017341041,
  "pbr_vs_sector": 0.385749744,
- "per_band_pos": 0.7004859540739485,
+ "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-01-28",
  "earn_disc_date": "2026-10-22",
@@ -63,5 +63,5 @@
  "leverage": 8.21,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:47:40"
+ "_generated_at": "2026-12-06T03:33:29"
 }

@@ -1,8 +1,8 @@
 {
  "code": "HBAN",
  "name": "Huntington Bancshares Incorporated",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:29:12",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:11:29",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
@@ -10,20 +10,20 @@
  "price": 14.300000190734863,
  "price_date": "2026-12-04",
  "mcap": 28820037632,
- "sel_score": 73.8,
- "tim_score": 77.5,
+ "sel_score": 72.1,
+ "tim_score": 82.8,
  "sel_label": "選定スコア中位（一部に弱点）",
- "tim_label": "買い時スコア下位（やや割高水準）",
- "comment": "選定は中位、買い時は下位（やや割高水準）。",
+ "tim_label": "買い時スコア中位（妥当水準）",
+ "comment": "選定・買い時とも中位水準。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -32,9 +32,9 @@
   "配当の持続力": 76.1,
   "配当利回りセオリー": 76.9,
   "利回り水準とChowder": 69.4,
-  "株価バリュエーション": 88.3,
+  "株価バリュエーション": 110.0,
   "金利スプレッド": null,
-  "金融品質": 72.8
+  "金融品質": 70.4
  },
  "div_yield": 4.335664277834802,
  "total_yield": 4.335664277834802,
@@ -50,7 +50,7 @@
  "interest_coverage": null,
  "per_vs_sector": 0.6720241040462427,
  "pbr_vs_sector": 0.39347872,
- "per_band_pos": 0.05001942213755956,
+ "per_band_pos": null,
  "yield_band_pos": 0.369340600058227,
  "next_earn": "2027-01-21",
  "earn_disc_date": "2026-10-22",
@@ -63,5 +63,5 @@
  "leverage": 9.25,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:29:14"
+ "_generated_at": "2026-12-06T03:11:32"
 }

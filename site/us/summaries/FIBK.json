@@ -1,8 +1,8 @@
 {
  "code": "FIBK",
  "name": "First Interstate BancSystem, Inc.",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:27:21",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:09:08",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
@@ -10,20 +10,20 @@
  "price": 34.4900016784668,
  "price_date": "2026-12-04",
  "mcap": 3193120000,
- "sel_score": 75.3,
- "tim_score": 95.9,
- "sel_label": "選定スコア中位（一部に弱点）",
+ "sel_score": 67.5,
+ "tim_score": 96.0,
+ "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定・買い時とも中位水準。",
+ "comment": "選定スコアが基準未達の水準。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -32,9 +32,9 @@
   "配当の持続力": 79.3,
   "配当利回りセオリー": 94.8,
   "利回り水準とChowder": 86.1,
-  "株価バリュエーション": 109.6,
+  "株価バリュエーション": 110.0,
   "金利スプレッド": null,
-  "金融品質": 73.6
+  "金融品質": 62.4
  },
  "div_yield": 5.450855055115128,
  "total_yield": 9.268437858141635,
@@ -50,18 +50,24 @@
  "interest_coverage": null,
  "per_vs_sector": 0.623013063583815,
  "pbr_vs_sector": 0.40891580000000005,
- "per_band_pos": 0.9563793606768906,
+ "per_band_pos": null,
  "yield_band_pos": 0.5484395086454484,
  "next_earn": "2027-01-27",
  "earn_disc_date": "2026-10-22",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
+  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。",
+  "⚠ バリュートラップ注意：買い時が高い（96）のに質が低め（選定68）。安さの理由を確認"
  ],
  "roa": 1.13,
  "leverage": 7.73,
- "insight_flags": [],
+ "insight_flags": [
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：買い時が高い（96）のに質が低め（選定68）。安さの理由を確認"
+  }
+ ],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:27:23"
+ "_generated_at": "2026-12-06T03:09:11"
 }

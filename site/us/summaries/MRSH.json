@@ -1,8 +1,8 @@
 {
  "code": "MRSH",
  "name": "Marsh & McLennan Companies, Inc.",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:35:29",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:19:07",
  "gics_sector": "Financials",
  "industry": "Insurance Brokers",
  "is_simple": true,
@@ -10,20 +10,20 @@
  "price": 215.27999877929688,
  "price_date": "2026-12-04",
  "mcap": 102368722944,
- "sel_score": 103.7,
- "tim_score": 85.6,
+ "sel_score": 96.3,
+ "tim_score": 81.8,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定は上位水準、買い時は中位（妥当水準）。",
+ "tim_label": "買い時スコア下位（やや割高水準）",
+ "comment": "選定は上位水準だが、買い時は下位（やや割高水準）。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -32,9 +32,9 @@
   "配当の持続力": 103.1,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 88.8,
-  "株価バリュエーション": 35.4,
+  "株価バリュエーション": 20.0,
   "金利スプレッド": null,
-  "金融品質": 103.9
+  "金融品質": 93.4
  },
  "div_yield": 1.8394648933734696,
  "total_yield": 3.8049089686118105,
@@ -50,7 +50,7 @@
  "interest_coverage": 6.769791666666666,
  "per_vs_sector": 1.4885085549132946,
  "pbr_vs_sector": 2.78968504,
- "per_band_pos": 0.26157493071098475,
+ "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-01-28",
  "earn_disc_date": "2026-10-15",
@@ -63,5 +63,5 @@
  "leverage": 3.89,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:35:30"
+ "_generated_at": "2026-12-06T03:19:10"
 }

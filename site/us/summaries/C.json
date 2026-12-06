@@ -1,8 +1,8 @@
 {
  "code": "C",
  "name": "Citigroup Inc.",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:20:58",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:01:27",
  "gics_sector": "Financials",
  "industry": "Banks - Diversified",
  "is_simple": true,
@@ -10,20 +10,20 @@
  "price": 116.58999633789062,
  "price_date": "2026-12-04",
  "mcap": 192980287488,
- "sel_score": 72.9,
- "tim_score": 60.4,
+ "sel_score": 70.3,
+ "tim_score": 64.3,
  "sel_label": "選定スコア中位（一部に弱点）",
- "tim_label": "買い時スコア最下位（割高水準）",
- "comment": "選定は中位、買い時は最下位（割高水準）。",
+ "tim_label": "買い時スコア下位（やや割高水準）",
+ "comment": "選定は中位、買い時は下位（やや割高水準）。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -32,9 +32,9 @@
   "配当の持続力": 87.2,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 64.6,
-  "株価バリュエーション": 94.3,
+  "株価バリュエーション": 110.0,
   "金利スプレッド": null,
-  "金融品質": 66.7
+  "金融品質": 63.0
  },
  "div_yield": 2.298653473007294,
  "total_yield": 11.755577927602083,
@@ -50,7 +50,7 @@
  "interest_coverage": null,
  "per_vs_sector": 0.6568524277456648,
  "pbr_vs_sector": 0.40339067999999995,
- "per_band_pos": 0.22764586371931833,
+ "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-01-14",
  "earn_disc_date": "2026-10-13",
@@ -63,5 +63,5 @@
  "leverage": 12.52,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:21:00"
+ "_generated_at": "2026-12-06T03:01:30"
 }

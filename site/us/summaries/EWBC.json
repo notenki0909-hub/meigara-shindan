@@ -1,8 +1,8 @@
 {
  "code": "EWBC",
  "name": "East West Bancorp, Inc.",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:26:11",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:07:43",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
@@ -10,20 +10,20 @@
  "price": 119.05999755859375,
  "price_date": "2026-12-04",
  "mcap": 16315664384,
- "sel_score": 97.9,
- "tim_score": 97.2,
+ "sel_score": 92.0,
+ "tim_score": 102.8,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定は上位水準、買い時は中位（妥当水準）。",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "選定・買い時とも上位水準。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -32,9 +32,9 @@
   "配当の持続力": 94.2,
   "配当利回りセオリー": 101.0,
   "利回り水準とChowder": 100.8,
-  "株価バリュエーション": 85.7,
+  "株価バリュエーション": 108.5,
   "金利スプレッド": null,
-  "金融品質": 99.4
+  "金融品質": 91.1
  },
  "div_yield": 2.6877205321839215,
  "total_yield": 3.514098158167822,
@@ -50,7 +50,7 @@
  "interest_coverage": null,
  "per_vs_sector": 0.6541901734104045,
  "pbr_vs_sector": 0.72186012,
- "per_band_pos": 0.0,
+ "per_band_pos": null,
  "yield_band_pos": 0.6397279010280913,
  "next_earn": "2027-01-19",
  "earn_disc_date": "2026-10-20",
@@ -63,5 +63,5 @@
  "leverage": 9.04,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:26:13"
+ "_generated_at": "2026-12-06T03:07:46"
 }

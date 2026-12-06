@@ -1,8 +1,8 @@
 {
  "code": "MS",
  "name": "Morgan Stanley",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:35:32",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:19:12",
  "gics_sector": "Financials",
  "industry": "Capital Markets",
  "is_simple": false,
@@ -10,29 +10,29 @@
  "price": 169.89999389648438,
  "price_date": "2026-12-04",
  "mcap": 265561145344,
- "sel_score": 75.9,
- "tim_score": 85.8,
+ "sel_score": 75.6,
+ "tim_score": 85.6,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア中位（妥当水準）",
  "comment": "選定・買い時とも中位水準。",
  "cov_sel": [
-  13,
+  12,
   17,
   "中"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
-  "業績": 108.6,
+  "業績": 107.2,
   "財務": 50.0,
   "キャッシュフロー": 20.0,
   "配当の持続力": 96.8,
   "配当利回りセオリー": 66.5,
   "利回り水準とChowder": 101.1,
-  "株価バリュエーション": 104.3,
+  "株価バリュエーション": 103.5,
   "金利スプレッド": null
  },
  "div_yield": 2.7074750825492435,
@@ -49,7 +49,7 @@
  "interest_coverage": null,
  "per_vs_sector": 0.7788111849710982,
  "pbr_vs_sector": 0.9908004800000001,
- "per_band_pos": 0.8272070044085723,
+ "per_band_pos": null,
  "yield_band_pos": 0.26475076155403143,
  "next_earn": "2027-01-14",
  "earn_disc_date": "2026-10-14",
@@ -60,5 +60,5 @@
  "leverage": 12.72,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:35:34"
+ "_generated_at": "2026-12-06T03:19:15"
 }

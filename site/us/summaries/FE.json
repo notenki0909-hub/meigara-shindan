@@ -1,8 +1,8 @@
 {
  "code": "FE",
  "name": "FirstEnergy Corp.",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:26:58",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:08:40",
  "gics_sector": "Utilities",
  "industry": "Utilities - Regulated Electric",
  "is_simple": false,
@@ -39,19 +39,6 @@
  "total_yield": null,
  "streak_up": 4,
  "streak_flat": 12,
- "review": [
-  {
-   "k": "eps",
-   "where": "EPS（1株利益）の推移・PERの自社過去レンジ内の位置",
-   "why": "決算書の平均株式数が、時価総額÷株価から求めた株式数の4.0倍（通常は1倍前後）で、Yahoo Financeの年次の1株利益の桁がずれている疑いがあります。同じ特徴の銘柄で、SEC（米国証券取引委員会）の提出書類と照合して、1株利益が実際より小さく出ていることを確認しています。EPSの成長率と、PERの自社過去レンジ内の位置を「―」にして、採点から外しています（現在のPER・PBRはSECとほぼ一致するため、そのまま使っています）",
-   "how": "SEC EDGAR（米国の公式な開示書類の検索）で、この会社の最新の年次報告書（10-K）にある希薄化後1株利益を探し、Yahooの値と比べて確認。Yahooが誤りならそのまま「―」、Yahooが正しければ報告（基準の見直し）",
-   "keys": [
-    "eps_cagr",
-    "per_band_pos"
-   ],
-   "names": []
-  }
- ],
  "payout_ni": 87.92,
  "roe": 10.041001,
  "chowder": 7.284896882188496,
@@ -73,5 +60,5 @@
  "leverage": 4.47,
  "insight_flags": [],
  "kind": "gen",
- "_generated_at": "2026-12-05T03:27:00"
+ "_generated_at": "2026-12-06T03:08:43"
 }

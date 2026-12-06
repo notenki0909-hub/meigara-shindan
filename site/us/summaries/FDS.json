@@ -1,8 +1,8 @@
 {
  "code": "FDS",
  "name": "FactSet Research Systems Inc.",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:26:50",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:08:31",
  "gics_sector": "Financials",
  "industry": "Financial Data & Stock Exchanges",
  "is_simple": false,
@@ -10,29 +10,29 @@
  "price": 332.05999755859375,
  "price_date": "2026-12-04",
  "mcap": 11706994688,
- "sel_score": 104.1,
- "tim_score": 83.0,
+ "sel_score": 104.5,
+ "tim_score": 76.6,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定は上位水準、買い時は中位（妥当水準）。",
+ "tim_label": "買い時スコア下位（やや割高水準）",
+ "comment": "選定は上位水準だが、買い時は下位（やや割高水準）。",
  "cov_sel": [
-  17,
+  16,
   17,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
-  "業績": 104.1,
+  "業績": 105.2,
   "財務": 101.9,
   "キャッシュフロー": 103.3,
   "配当の持続力": 106.7,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 62.0,
-  "株価バリュエーション": 56.8,
+  "株価バリュエーション": 30.6,
   "金利スプレッド": null
  },
  "div_yield": 1.3973378407862111,
@@ -42,8 +42,8 @@
  "royalty": {
   "kind": "貴族",
   "years": 25,
-  "asof": "2026-11-05",
-  "age": 30,
+  "asof": "2026-12-05",
+  "age": 1,
   "fresh": true,
   "floored": false,
   "raw_up": 27,
@@ -59,9 +59,9 @@
  "fcf_positive": 1,
  "fcf_payout": 23.206875106010063,
  "interest_coverage": 12.881281544876014,
- "per_vs_sector": 1.322826994219653,
+ "per_vs_sector": 1.3173795953757224,
  "pbr_vs_sector": 2.3393156,
- "per_band_pos": 1.0,
+ "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2026-12-17",
  "earn_disc_date": "2026-09-30",
@@ -72,5 +72,5 @@
  "leverage": 2.07,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:26:52"
+ "_generated_at": "2026-12-06T03:08:34"
 }

@@ -1,8 +1,8 @@
 {
  "code": "STT",
  "name": "State Street Corporation",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:44:33",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:29:51",
  "gics_sector": "Financials",
  "industry": "Asset Management",
  "is_simple": false,
@@ -10,29 +10,29 @@
  "price": 163.19000244140625,
  "price_date": "2026-12-04",
  "mcap": 44400418816,
- "sel_score": 100.9,
- "tim_score": 65.3,
+ "sel_score": 100.7,
+ "tim_score": 70.7,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア下位（やや割高水準）",
  "comment": "選定は上位水準だが、買い時は下位（やや割高水準）。",
  "cov_sel": [
-  14,
+  13,
   17,
   "中"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
-  "業績": 102.7,
+  "業績": 102.0,
   "財務": 103.4,
   "キャッシュフロー": 103.3,
   "配当の持続力": 95.5,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 89.1,
-  "株価バリュエーション": 84.7,
+  "株価バリュエーション": 107.1,
   "金利スプレッド": null
  },
  "div_yield": 2.255040103526754,
@@ -49,7 +49,7 @@
  "interest_coverage": null,
  "per_vs_sector": 0.7706657225433525,
  "pbr_vs_sector": 0.7223354,
- "per_band_pos": 0.0,
+ "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-01-15",
  "earn_disc_date": "2026-10-14",
@@ -60,5 +60,5 @@
  "leverage": 13.15,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:44:35"
+ "_generated_at": "2026-12-06T03:29:54"
 }

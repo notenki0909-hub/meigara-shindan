@@ -1,8 +1,8 @@
 {
  "code": "MTB",
  "name": "M&T Bank Corporation",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:35:45",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:19:26",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
@@ -10,20 +10,20 @@
  "price": 206.97999572753906,
  "price_date": "2026-12-04",
  "mcap": 29688057856,
- "sel_score": 91.9,
- "tim_score": 98.4,
- "sel_label": "選定スコア上位（質・持続力とも高水準）",
+ "sel_score": 84.1,
+ "tim_score": 99.3,
+ "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "選定・買い時とも上位水準。",
+ "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -32,9 +32,9 @@
   "配当の持続力": 94.1,
   "配当利回りセオリー": 97.1,
   "利回り水準とChowder": 93.8,
-  "株価バリュエーション": 106.4,
+  "株価バリュエーション": 110.0,
   "金利スプレッド": null,
-  "金融品質": 90.9
+  "金融品質": 79.8
  },
  "div_yield": 3.4785970376952844,
  "total_yield": 12.340746299063255,
@@ -48,9 +48,9 @@
  "fcf_positive": 1,
  "fcf_payout": 36.53846153846153,
  "interest_coverage": null,
- "per_vs_sector": 0.6293615028901735,
+ "per_vs_sector": 0.6250868208092486,
  "pbr_vs_sector": 0.4732188,
- "per_band_pos": 0.5916573996280543,
+ "per_band_pos": null,
  "yield_band_pos": 0.5709436618026194,
  "next_earn": "2027-01-19",
  "earn_disc_date": "2026-10-16",
@@ -63,5 +63,5 @@
  "leverage": 7.32,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:35:46"
+ "_generated_at": "2026-12-06T03:19:29"
 }

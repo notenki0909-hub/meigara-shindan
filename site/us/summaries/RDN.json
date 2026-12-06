@@ -1,8 +1,8 @@
 {
  "code": "RDN",
  "name": "Radian Group Inc.",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:41:22",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:26:05",
  "gics_sector": "Financials",
  "industry": "Insurance - Specialty",
  "is_simple": true,
@@ -10,20 +10,20 @@
  "price": 37.08000183105469,
  "price_date": "2026-12-04",
  "mcap": 4688301056,
- "sel_score": 76.2,
- "tim_score": 80.0,
+ "sel_score": 74.8,
+ "tim_score": 85.6,
  "sel_label": "選定スコア中位（一部に弱点）",
- "tim_label": "買い時スコア下位（やや割高水準）",
- "comment": "選定は中位、買い時は下位（やや割高水準）。",
+ "tim_label": "買い時スコア中位（妥当水準）",
+ "comment": "選定・買い時とも中位水準。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": null,
@@ -32,9 +32,9 @@
   "配当の持続力": 89.3,
   "配当利回りセオリー": 62.7,
   "利回り水準とChowder": 101.7,
-  "株価バリュエーション": 86.7,
+  "株価バリュエーション": 110.0,
   "金利スプレッド": null,
-  "金融品質": 70.6
+  "金融品質": 68.6
  },
  "div_yield": 2.7508089256504427,
  "total_yield": 11.963293252936783,
@@ -50,7 +50,7 @@
  "interest_coverage": 12.673989701521165,
  "per_vs_sector": 0.5091098843930636,
  "pbr_vs_sector": 0.41449852,
- "per_band_pos": 0.0,
+ "per_band_pos": null,
  "yield_band_pos": 0.22695011773632243,
  "next_earn": "2027-02-17",
  "earn_disc_date": "2026-11-04",
@@ -63,5 +63,5 @@
  "leverage": 1.7,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:41:24"
+ "_generated_at": "2026-12-06T03:26:07"
 }

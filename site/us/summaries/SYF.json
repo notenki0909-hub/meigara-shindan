@@ -1,8 +1,8 @@
 {
  "code": "SYF",
  "name": "Synchrony Financial",
- "asof": "2026-12-05",
- "data_fetched_at": "2026-12-05T03:45:00",
+ "asof": "2026-12-06",
+ "data_fetched_at": "2026-12-06T03:30:23",
  "gics_sector": "Financials",
  "industry": "Credit Services",
  "is_simple": false,
@@ -10,29 +10,29 @@
  "price": 66.01000213623047,
  "price_date": "2026-12-04",
  "mcap": 20555835392,
- "sel_score": 97.9,
- "tim_score": 77.2,
+ "sel_score": 97.7,
+ "tim_score": 81.2,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア下位（やや割高水準）",
  "comment": "選定は上位水準だが、買い時は下位（やや割高水準）。",
  "cov_sel": [
-  14,
+  13,
   17,
   "中"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
-  "業績": 98.8,
+  "業績": 98.2,
   "財務": 103.6,
   "キャッシュフロー": 103.3,
   "配当の持続力": 89.1,
   "配当利回りセオリー": 69.0,
   "利回り水準とChowder": 76.7,
-  "株価バリュエーション": 93.6,
+  "株価バリュエーション": 110.0,
   "金利スプレッド": null
  },
  "div_yield": 2.060293828188722,
@@ -49,7 +49,7 @@
  "interest_coverage": null,
  "per_vs_sector": 0.39828884393063585,
  "pbr_vs_sector": 0.553543,
- "per_band_pos": 0.20737993818767397,
+ "per_band_pos": null,
  "yield_band_pos": 0.28995682907930564,
  "next_earn": "2027-01-26",
  "earn_disc_date": "2026-10-19",
@@ -66,5 +66,5 @@
  "leverage": 7.1,
  "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-05T03:45:02"
+ "_generated_at": "2026-12-06T03:30:26"
 }
