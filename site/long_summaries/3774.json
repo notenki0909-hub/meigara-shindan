@@ -25,7 +25,7 @@
  "bt_score": 40.2,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 51.17152749149226,
+  "ev_ebit_vs_sector": 50.90580298363176,
   "fcf_yield": 59.72494530438377,
   "per_cheap": 20.0,
   "pbr_cheap": 30.0
@@ -34,8 +34,8 @@
  "fcf_yield": 2.9793708978287827,
  "per_band_pos": null,
  "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.2772491344494425,
- "per_vs_sector": 1.6399035911602209,
+ "ev_ebit_vs_sector": 1.279574223893222,
+ "per_vs_sector": 1.6394354696132596,
  "pbr_vs_sector": 2.1690898,
  "price_chg": {
   "d": 5.267156242086601,
@@ -54,15 +54,17 @@
    "value_trap": []
   },
   "raw": {
-   "roe": null,
-   "roa": null,
+   "roe": 15.308182548874417,
+   "roa": 6.971951356601995,
    "leverage": 2.195681203997291,
+   "ocf_ni": 2.0861584256656194,
+   "accrual": -7.968842891981412,
    "capex_da": 0.8719471139132031,
    "shares_chg_pct": -1.9015022357651734
   }
  },
  "data_asof": {
-  "fetched": "2026-12-05T01:16:09Z"
+  "fetched": "2026-12-06T00:25:00Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -93,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 29.827036868456986
  },
- "_generated_at": "2026-12-05T01:16:12"
+ "_generated_at": "2026-12-06T00:25:01"
 }

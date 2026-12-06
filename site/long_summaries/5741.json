@@ -22,10 +22,10 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 91.2,
+ "bt_score": 91.1,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 107.53657517483803,
+  "ev_ebit_vs_sector": 106.96190850055493,
   "fcf_yield": 49.37611972864339,
   "per_cheap": 110.0,
   "pbr_cheap": 97.9
@@ -34,7 +34,7 @@
  "fcf_yield": 2.2032089796482546,
  "per_band_pos": null,
  "pbr_band_pos": 0.4582774849416613,
- "ev_ebit_vs_sector": 0.586219868880669,
+ "ev_ebit_vs_sector": 0.6063332024805775,
  "per_vs_sector": 0.2514761368778069,
  "pbr_vs_sector": 0.5103989066666667,
  "price_chg": {
@@ -67,8 +67,8 @@
   {
    "tier": "confirmed",
    "k": "per",
-   "where": "PER（Yahoo表示 7.7倍）",
-   "why": "直近4四半期の純利益（769.6億円）から求めたPERは3.8倍で、Yahoo表示と2.0倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
+   "where": "PER（Yahoo表示 7.9倍）",
+   "why": "直近4四半期の純利益（769.6億円）から求めたPERは3.8倍で、Yahoo表示と2.1倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
    "how": "IR BANK（irbank.net/5741/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認する",
    "confirm": {
     "status": "error",
@@ -82,7 +82,7 @@
   "per": "PERを、株価÷直近12か月の1株利益425.04円＝3.8倍に置き換えて採点"
  },
  "data_asof": {
-  "fetched": "2026-12-05T01:20:35Z"
+  "fetched": "2026-12-06T00:28:46Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -113,5 +113,5 @@
   "fcf_positive": 1,
   "fcf_payout": 112.45341614906832
  },
- "_generated_at": "2026-12-05T01:20:37"
+ "_generated_at": "2026-12-06T00:28:48"
 }
