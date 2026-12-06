@@ -8,9 +8,9 @@
  "price": 47.349998474121094,
  "price_date": "2026-12-04",
  "mcap": 27710533632,
- "q_score": 86.8,
+ "q_score": 86.4,
  "groups": {
-  "業績": 107.14666304011475,
+  "業績": 106.195550720153,
   "財務": 80.48440364558819,
   "キャッシュフロー": 60.0,
   "金融品質": null,
@@ -22,19 +22,19 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 71.3,
+ "bt_score": 66.2,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 100.86176061239323,
+  "ev_ebit_vs_sector": 100.07335473144886,
   "fcf_yield": 20.0,
-  "per_cheap": 93.1,
+  "per_cheap": 78.5,
   "pbr_cheap": 98.1
  },
  "ev_ebit": 19.13502775573597,
  "fcf_yield": -3.626779669228133,
- "per_band_pos": 0.9088031959495031,
+ "per_band_pos": null,
  "pbr_band_pos": 0.5326969651802673,
- "ev_ebit_vs_sector": 0.8198383785662369,
+ "ev_ebit_vs_sector": 0.8474325843992901,
  "per_vs_sector": 1.084094549763033,
  "pbr_vs_sector": 0.8802555000000001,
  "price_chg": {
@@ -63,31 +63,13 @@
    "shares_chg_pct": 0.9997921245062047
   }
  },
- "data_notice": [
-  {
-   "tier": "confirmed",
-   "k": "eps",
-   "where": "EPS（1株利益）の推移・PERの自社過去レンジ内の位置",
-   "why": "決算書の平均株式数が、時価総額÷株価から求めた株式数の4.0倍（通常は1倍前後）で、Yahooの年次の1株利益の桁がずれている疑いがあります。ただし、Yahoo側が正しい場合もあります",
-   "how": "SEC EDGAR で、この会社の最新の年次報告書（10-K）の希薄化後1株利益を、Yahooの値と比べる",
-   "confirm": {
-    "status": "error",
-    "note": "Yahooの2025年のEPS 0.4425ドルは、SECの10-Kの基本EPS（継続事業）1.77ドルのちょうど4分の1。四半期ぶんの値が年次に入っている疑い。2024年も同様",
-    "date": "2026-11-08",
-    "replaced": "1株利益を、確認した値に置き換えて採点（最新期 1.77ドル、4年分）"
-   }
-  }
- ],
- "data_fix": {
-  "eps": "1株利益を、確認した値に置き換えて採点（最新期 1.77ドル、4年分）"
- },
  "data_asof": {
-  "fetched": "2026-12-05T03:26:58Z"
+  "fetched": "2026-12-06T03:08:40Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 103.99404011363089,
-  "eps_cagr": 110.0,
+  "eps_cagr": null,
   "op_margin": 105.391460759254,
   "earnings_stability": 109.2011512875741,
   "equity_ratio": null,
@@ -101,7 +83,7 @@
  },
  "metric_raw": {
   "rev_cagr": 6.5946361022678035,
-  "eps_cagr": 35.593323535769315,
+  "eps_cagr": null,
   "op_margin": 18.7740225314778,
   "earnings_stability": 1.0916264796142043,
   "equity_ratio": null,
@@ -113,5 +95,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-05T03:58:18"
+ "_generated_at": "2026-12-06T03:45:18"
 }
