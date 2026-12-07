@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": true,
  "is_reit": false,
- "price": 7367.0,
- "price_date": "2026-12-04",
- "mcap": 6477434585088,
+ "price": 7276.0,
+ "price_date": "2026-12-07",
+ "mcap": 6397422993408,
  "q_score": 69.6,
  "groups": {
   "業績": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "中",
- "bt_score": 85.7,
+ "bt_score": 86.6,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 98.3,
-  "pbr_cheap": 73.0
+  "per_cheap": 100.1,
+  "pbr_cheap": 73.1
  },
  "ev_ebit": null,
  "fcf_yield": null,
  "per_band_pos": null,
  "pbr_band_pos": 0.0,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.9605973828252438,
- "pbr_vs_sector": 0.7596181874999999,
+ "per_vs_sector": 0.9487317167688982,
+ "pbr_vs_sector": 0.750235125,
  "price_chg": {
-  "d": 1.7822602928985853,
-  "w": 2.149195784803104,
-  "m": 3.0782146355114115,
-  "3m": 7.547445255474461,
-  "6m": 24.737555028784296,
-  "9m": 22.967785010849617,
-  "y": 64.33192058889136
+  "d": -1.235238224514723,
+  "w": 0.7337671327703132,
+  "m": -0.27412280701754055,
+  "3m": 5.250976421235354,
+  "6m": 23.322033898305094,
+  "9m": 18.347430058555638,
+  "y": 46.84157416750756
  },
- "div_yield": 2.7148092846477536,
- "implied_fcf_growth": -0.0183,
+ "div_yield": 2.7487630566245187,
+ "implied_fcf_growth": -0.02,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,22 +64,22 @@
   {
    "tier": "confirmed",
    "k": "per",
-   "where": "PER（Yahoo表示 72.5倍）",
-   "why": "直近4四半期の純利益（3,057.1億円）から求めたPERは21.2倍で、Yahoo表示と3.4倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
+   "where": "PER（Yahoo表示 71.6倍）",
+   "why": "直近4四半期の純利益（3,057.1億円）から求めたPERは20.9倍で、Yahoo表示と3.4倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
    "how": "IR BANK（irbank.net/8630/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認する",
    "confirm": {
     "status": "error",
     "note": "Yahoo 68.7倍（直近の1株利益 101.61円）は誤り。決算短信で求めた直近12か月の1株利益は、2026/03期 701.03円 − 2026/03期中間期 389.96円 ＋ 2027/03期中間期 240.67円 ＝ 551.74円で、株価6,983円ならPERは約12.7倍。Yahooの2026/03期の1株利益701.03円は短信と一致",
     "date": "2026-11-24",
-    "replaced": "PERを、株価÷直近12か月の1株利益551.74円＝13.4倍に置き換えて採点"
+    "replaced": "PERを、株価÷直近12か月の1株利益551.74円＝13.2倍に置き換えて採点"
    }
   }
  ],
  "data_fix": {
-  "per": "PERを、株価÷直近12か月の1株利益551.74円＝13.4倍に置き換えて採点"
+  "per": "PERを、株価÷直近12か月の1株利益551.74円＝13.2倍に置き換えて採点"
  },
  "data_asof": {
-  "fetched": "2026-12-06T00:11:05Z"
+  "fetched": "2026-12-07T00:18:10Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -110,5 +110,5 @@
   "fcf_positive": 1,
   "fcf_payout": 21.65926989278416
  },
- "_generated_at": "2026-12-06T00:36:26"
+ "_generated_at": "2026-12-07T00:45:05"
 }

@@ -8,10 +8,10 @@
  "price": 2137.0,
  "price_date": "2026-12-04",
  "mcap": 4123092058112,
- "q_score": 104.8,
+ "q_score": 104.9,
  "groups": {
   "業績": 103.90765351831793,
-  "財務": 106.52224630157414,
+  "財務": 106.81983100859148,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
   "REIT品質": null
@@ -22,19 +22,19 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 97.3,
+ "bt_score": 101.3,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 105.22261147813212,
+  "ev_ebit_vs_sector": 105.0586277980669,
   "fcf_yield": 103.74156707805616,
   "per_cheap": 110.0,
-  "pbr_cheap": 70.1
+  "pbr_cheap": 86.5
  },
  "ev_ebit": 6.258416651729226,
  "fcf_yield": 7.122470123416848,
  "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": 0.6672085982653758,
+ "pbr_band_pos": 0.7188684518614199,
+ "ev_ebit_vs_sector": 0.6729480270676587,
  "per_vs_sector": 0.5570244594594594,
  "pbr_vs_sector": 1.299058888888889,
  "price_chg": {
@@ -54,9 +54,9 @@
    "value_trap": []
   },
   "raw": {
-   "roe": null,
+   "roe": 12.988060908026208,
    "roa": 6.618641622525262,
-   "leverage": null,
+   "leverage": 1.9623453948350764,
    "ocf_ni": 1.6334825971447888,
    "accrual": -4.406296138418264,
    "capex_da": 1.5259106994358866,
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-06T00:00:14Z"
+  "fetched": "2026-12-07T00:08:20Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -72,9 +72,9 @@
   "eps_cagr": null,
   "op_margin": 99.32329747372478,
   "earnings_stability": 103.8685785814789,
-  "equity_ratio": null,
-  "de": null,
-  "net_de": null,
+  "equity_ratio": 107.30628572088669,
+  "de": 107.78650316979211,
+  "net_de": 105.66428884211298,
   "debt_to_ocf": 106.52224630157414,
   "interest_coverage": null,
   "ocf_positive": 100.0,
@@ -86,14 +86,14 @@
   "eps_cagr": null,
   "op_margin": 9.898494621058715,
   "earnings_stability": 0.9689773073740146,
-  "equity_ratio": null,
-  "de": null,
-  "net_de": null,
+  "equity_ratio": 50.959428581330044,
+  "de": 0.22134968302078925,
+  "net_de": -0.06642888421129818,
   "debt_to_ocf": 1.0433261095277582,
   "interest_coverage": null,
   "ocf_positive": 1,
   "fcf_positive": 1,
   "fcf_payout": 28.248758794004075
  },
- "_generated_at": "2026-12-06T00:33:47"
+ "_generated_at": "2026-12-07T00:42:01"
 }
