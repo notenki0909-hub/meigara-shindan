@@ -1,14 +1,4 @@
 {
- "BBY": {
-  "ticker": "BBY",
-  "name": "Best Buy",
-  "target_date": "2026-11-24",
-  "detected_at": "2026-11-24T20:14:57",
-  "status": "resolved",
-  "attempts": 0,
-  "next_retry_at": "2026-11-24T20:14:57",
-  "resolved_at": "2026-11-24T20:14:57"
- },
  "HPQ": {
   "ticker": "HPQ",
   "name": "HP Inc.",
@@ -18,26 +8,6 @@
   "attempts": 1,
   "next_retry_at": "2026-11-25T02:14:57",
   "resolved_at": "2026-11-25T19:26:10"
- },
- "MDT": {
-  "ticker": "MDT",
-  "name": "Medtronic",
-  "target_date": "2026-11-24",
-  "detected_at": "2026-11-24T20:14:57",
-  "status": "resolved",
-  "attempts": 0,
-  "next_retry_at": "2026-11-24T20:14:57",
-  "resolved_at": "2026-11-24T20:14:57"
- },
- "SJM": {
-  "ticker": "SJM",
-  "name": "J.M. Smucker Company (The)",
-  "target_date": "2026-11-24",
-  "detected_at": "2026-11-24T20:14:57",
-  "status": "resolved",
-  "attempts": 0,
-  "next_retry_at": "2026-11-24T20:14:57",
-  "resolved_at": "2026-11-24T20:14:57"
  },
  "M": {
   "ticker": "M",
@@ -88,5 +58,35 @@
   "attempts": 1,
   "next_retry_at": "2026-12-03T17:45:16",
   "resolved_at": "2026-12-04T08:19:46"
+ },
+ "KFY": {
+  "ticker": "KFY",
+  "name": "Korn/Ferry International",
+  "target_date": "2026-12-08",
+  "detected_at": "2026-12-08T21:27:58",
+  "status": "resolved",
+  "attempts": 0,
+  "next_retry_at": "2026-12-08T21:27:58",
+  "resolved_at": "2026-12-08T21:27:58"
+ },
+ "THO": {
+  "ticker": "THO",
+  "name": "Thor Industries",
+  "target_date": "2026-12-08",
+  "detected_at": "2026-12-08T21:27:58",
+  "status": "resolved",
+  "attempts": 0,
+  "next_retry_at": "2026-12-08T21:27:58",
+  "resolved_at": "2026-12-08T21:27:58"
+ },
+ "WLY": {
+  "ticker": "WLY",
+  "name": "John Wiley & Sons",
+  "target_date": "2026-12-08",
+  "detected_at": "2026-12-08T21:27:58",
+  "status": "resolved",
+  "attempts": 0,
+  "next_retry_at": "2026-12-08T21:27:58",
+  "resolved_at": "2026-12-08T21:27:58"
  }
 }
