@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 1879.5,
- "price_date": "2026-12-07",
- "mcap": 7316925579264,
+ "price": 1850.5,
+ "price_date": "2026-12-08",
+ "mcap": 7204028022784,
  "q_score": 71.7,
  "groups": {
   "業績": 48.82771692962063,
@@ -22,37 +22,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 64.4,
+ "bt_score": 64.5,
  "bt_cov": "中",
  "bt_components": {
   "ev_ebit_vs_sector": null,
-  "fcf_yield": 63.318011538194256,
+  "fcf_yield": 63.99686753913811,
   "per_cheap": null,
-  "pbr_cheap": 74.1
+  "pbr_cheap": 74.2
  },
  "ev_ebit": null,
- "fcf_yield": 3.2488508653645694,
+ "fcf_yield": 3.2997650654353583,
  "per_band_pos": null,
  "pbr_band_pos": 0.0,
  "ev_ebit_vs_sector": null,
  "per_vs_sector": null,
- "pbr_vs_sector": 0.6754246666666667,
+ "pbr_vs_sector": 0.6650030666666666,
  "price_chg": {
-  "d": 2.4809160305343525,
-  "w": 3.4397358282883816,
-  "m": -3.19340715941282,
-  "3m": 8.453548759376805,
-  "6m": 35.50829127613555,
-  "9m": 20.403587443946194,
-  "y": 24.14134742404228
+  "d": -1.3329778725673203,
+  "w": 1.009825327510927,
+  "m": 1.0649918077553222,
+  "3m": 9.367612293144202,
+  "6m": 23.65519545606416,
+  "9m": 16.787630167245183,
+  "y": 20.27949301267469
  },
- "div_yield": 3.7243947858473,
- "implied_fcf_growth": 0.1357,
+ "div_yield": 3.7827614158335585,
+ "implied_fcf_growth": 0.1336,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.61倍（1倍割れ）かつROE -3.6%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.60倍（1倍割れ）かつROE -3.6%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-07T00:41:56Z"
+  "fetched": "2026-12-08T06:57:55Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 119.63435359841155
  },
- "_generated_at": "2026-12-07T00:41:58"
+ "_generated_at": "2026-12-08T06:57:58"
 }

@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 2187.5,
- "price_date": "2026-12-04",
- "mcap": 852849852416,
+ "price": 2152.5,
+ "price_date": "2026-12-08",
+ "mcap": 839204208640,
  "q_score": 82.0,
  "groups": {
   "業績": 63.60259339318043,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 47.8,
+ "bt_score": 48.4,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 68.84955214017194,
+  "fcf_yield": 69.64385653028239,
   "per_cheap": 20.0,
-  "pbr_cheap": 82.4
+  "pbr_cheap": 83.8
  },
- "ev_ebit": 42.10970464525106,
- "fcf_yield": 3.663716410512895,
+ "ev_ebit": 41.55130370503744,
+ "fcf_yield": 3.7232892397711796,
  "per_band_pos": null,
- "pbr_band_pos": 0.7683895456172354,
- "ev_ebit_vs_sector": 2.4946507491262477,
- "per_vs_sector": 7.0747085,
- "pbr_vs_sector": 1.3935850833333334,
+ "pbr_band_pos": 0.7878809694970784,
+ "ev_ebit_vs_sector": 2.4485152448460483,
+ "per_vs_sector": 6.9615135,
+ "pbr_vs_sector": 1.3712876666666667,
  "price_chg": {
-  "d": 2.315247895229189,
-  "w": -0.31897926634768536,
-  "m": 2.796052631578938,
-  "3m": 15.86334745762712,
-  "6m": 35.61686298822071,
-  "9m": 29.017988793866124,
-  "y": 37.31952291274325
+  "d": -1.6224862888482683,
+  "w": 0.18617640214102504,
+  "m": -0.4163775156141525,
+  "3m": 15.943980608672238,
+  "6m": 35.164835164835175,
+  "9m": 21.26760563380281,
+  "y": 32.83756896870853
  },
- "div_yield": 1.7371428571428573,
- "implied_fcf_growth": 0.1194,
+ "div_yield": 1.7653890824622531,
+ "implied_fcf_growth": 0.1172,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -67,7 +67,7 @@
   {
    "tier": "check",
    "k": "per",
-   "where": "PER（Yahoo表示 141.5倍）",
+   "where": "PER（Yahoo表示 139.2倍）",
    "why": "直近4四半期の純利益（3,103.9億円）から求めたPERは2.7倍で、Yahoo表示と51.5倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
    "how": "IR BANK（irbank.net/2501/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認する",
    "confirm": {
@@ -78,7 +78,7 @@
   }
  ],
  "data_asof": {
-  "fetched": "2026-12-06T23:46:22Z"
+  "fetched": "2026-12-08T05:56:30Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -109,5 +109,5 @@
   "fcf_positive": 1,
   "fcf_payout": 12.977661140626001
  },
- "_generated_at": "2026-12-07T00:29:19"
+ "_generated_at": "2026-12-08T06:45:23"
 }

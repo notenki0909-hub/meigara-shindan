@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 1610.0,
- "price_date": "2026-12-07",
- "mcap": 291576479744,
+ "price": 1605.0,
+ "price_date": "2026-12-08",
+ "mcap": 290670968832,
  "q_score": 85.8,
  "groups": {
   "業績": 96.76731935485738,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 91.1,
+ "bt_score": 91.3,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 106.98170796851281,
-  "fcf_yield": 49.44910602599235,
+  "ev_ebit_vs_sector": 107.11690620965673,
+  "fcf_yield": 49.54084716877773,
   "per_cheap": 110.0,
-  "pbr_cheap": 98.1
+  "pbr_cheap": 98.4
  },
- "ev_ebit": 8.472906693217707,
- "fcf_yield": 2.2086829519494264,
+ "ev_ebit": 8.460788619881162,
+ "fcf_yield": 2.2155635376583294,
  "per_band_pos": null,
- "pbr_band_pos": 0.4628059954925272,
- "ev_ebit_vs_sector": 0.605640221102052,
- "per_vs_sector": 0.25085289985952236,
- "pbr_vs_sector": 0.5091339733333333,
+ "pbr_band_pos": 0.46846658594725743,
+ "ev_ebit_vs_sector": 0.6009082826620143,
+ "per_vs_sector": 0.25007385358666673,
+ "pbr_vs_sector": 0.50755282,
  "price_chg": {
-  "d": -0.24783147459727095,
-  "w": -3.9379474940334114,
-  "m": -12.925905895078415,
-  "3m": -31.923890063424942,
-  "6m": -50.764525993883794,
-  "9m": -38.0292532717475,
-  "y": -19.940328194927893
+  "d": 0.9433962264151052,
+  "w": -2.6092233009708754,
+  "m": -8.651109846328975,
+  "3m": -28.123600537393646,
+  "6m": -52.44444444444445,
+  "9m": -41.95298372513563,
+  "y": -18.980312973245837
  },
- "div_yield": 4.3478260869565215,
- "implied_fcf_growth": 0.1884,
+ "div_yield": 4.361370716510903,
+ "implied_fcf_growth": 0.188,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -67,7 +67,7 @@
   {
    "tier": "confirmed",
    "k": "per",
-   "where": "PER（Yahoo表示 7.7倍）",
+   "where": "PER（Yahoo表示 7.6倍）",
    "why": "直近4四半期の純利益（769.6億円）から求めたPERは3.8倍で、Yahoo表示と2.0倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
    "how": "IR BANK（irbank.net/5741/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認する",
    "confirm": {
@@ -82,7 +82,7 @@
   "per": "PERを、株価÷直近12か月の1株利益425.04円＝3.8倍に置き換えて採点"
  },
  "data_asof": {
-  "fetched": "2026-12-07T00:36:03Z"
+  "fetched": "2026-12-08T06:52:03Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -113,5 +113,5 @@
   "fcf_positive": 1,
   "fcf_payout": 112.45341614906832
  },
- "_generated_at": "2026-12-07T00:36:05"
+ "_generated_at": "2026-12-08T06:52:05"
 }

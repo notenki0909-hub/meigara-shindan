@@ -5,15 +5,15 @@
  "gics_sector": null,
  "is_simple": true,
  "is_reit": false,
- "price": 792.0,
- "price_date": "2026-12-07",
- "mcap": 220653731840,
- "q_score": 74.2,
+ "price": 782.0,
+ "price_date": "2026-12-08",
+ "mcap": 217867698176,
+ "q_score": 67.0,
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "金融品質": 74.2,
+  "金融品質": 67.0,
   "REIT品質": null
  },
  "is_fin_simple": true,
@@ -21,37 +21,39 @@
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
- "q_cov": "中",
+ "q_cov": "低",
  "bt_score": 90.8,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
   "per_cheap": 110.0,
-  "pbr_cheap": 71.6
+  "pbr_cheap": 71.7
  },
  "ev_ebit": null,
  "fcf_yield": null,
  "per_band_pos": null,
  "pbr_band_pos": 0.0,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.6962000598802395,
- "pbr_vs_sector": 0.87545735,
+ "per_vs_sector": 0.6980671556886228,
+ "pbr_vs_sector": 0.8644036,
  "price_chg": {
-  "d": 1.0204081632652962,
-  "w": -0.12610340479193294,
-  "m": -8.75576036866359,
-  "3m": -28.195829555757022,
-  "6m": -16.455696202531644,
-  "9m": -11.310190369540873,
-  "y": 9.241379310344833
+  "d": 1.2953367875647714,
+  "w": -1.1378002528445008,
+  "m": -1.1378002528445008,
+  "3m": -27.458256029684602,
+  "6m": -17.42344244984161,
+  "9m": -15.276273022751896,
+  "y": 6.539509536784749
  },
- "div_yield": 4.103535353535354,
- "implied_fcf_growth": -0.0157,
+ "div_yield": 4.156010230179028,
+ "implied_fcf_growth": -0.0175,
  "insight": {
   "flags": {
    "cutoff": [],
-   "value_trap": []
+   "value_trap": [
+    "買い時スコアは高い（割安圏）が、品質スコアは低め。安い理由がある可能性（バリュートラップ）"
+   ]
   },
   "raw": {
    "roe": 6.913603879530372,
@@ -61,7 +63,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-07T00:18:13Z"
+  "fetched": "2026-12-08T06:32:44Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -92,5 +94,5 @@
   "fcf_positive": 1,
   "fcf_payout": 23.803357535957083
  },
- "_generated_at": "2026-12-07T00:45:09"
+ "_generated_at": "2026-12-08T07:01:12"
 }
