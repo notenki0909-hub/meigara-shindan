@@ -5,23 +5,23 @@
  "gics_sector": "Real Estate",
  "is_simple": true,
  "is_reit": true,
- "price": 39.619998931884766,
- "price_date": "2026-12-04",
- "mcap": 6900244480,
- "q_score": 42.3,
+ "price": 38.27000045776367,
+ "price_date": "2026-12-07",
+ "mcap": 6665127936,
+ "q_score": 40.1,
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
   "金融品質": null,
-  "REIT品質": 42.3
+  "REIT品質": 40.1
  },
  "is_fin_simple": false,
  "is_reit_us": true,
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
- "q_cov": "中",
+ "q_cov": "低",
  "bt_score": 60.0,
  "bt_cov": "高",
  "bt_components": {
@@ -35,21 +35,21 @@
  "per_vs_sector": null,
  "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.6350012872302413,
-  "w": -8.646530072296299,
-  "m": -13.869567539380945,
-  "3m": -24.748342291290413,
-  "6m": -22.737909760090645,
-  "9m": -21.90025765937904,
-  "y": -18.174307248744427
+  "d": -3.407366255718558,
+  "w": -11.16527662221145,
+  "m": -15.275620967205262,
+  "3m": -24.620838856203953,
+  "6m": -23.855945611189135,
+  "9m": -25.22469669877383,
+  "y": -17.857908709111857
  },
- "div_yield": 7.269056228273339,
- "implied_fcf_growth": -0.125,
+ "div_yield": 7.525476784821272,
+ "implied_fcf_growth": -0.1305,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.46倍（1倍割れ）かつROE -9.2%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.44倍（1倍割れ）かつROE -9.2%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -60,7 +60,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-07T03:33:51Z"
+  "fetched": "2026-12-08T08:00:03Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -91,5 +91,5 @@
   "fcf_positive": 1,
   "fcf_payout": 64.45688471237852
  },
- "_generated_at": "2026-12-07T03:33:54"
+ "_generated_at": "2026-12-08T08:00:05"
 }
