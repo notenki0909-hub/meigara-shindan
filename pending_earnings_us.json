@@ -1,14 +1,4 @@
 {
- "HPQ": {
-  "ticker": "HPQ",
-  "name": "HP Inc.",
-  "target_date": "2026-11-24",
-  "detected_at": "2026-11-24T20:14:57",
-  "status": "resolved",
-  "attempts": 1,
-  "next_retry_at": "2026-11-25T02:14:57",
-  "resolved_at": "2026-11-25T19:26:10"
- },
  "M": {
   "ticker": "M",
   "name": "Macy's",
@@ -88,5 +78,23 @@
   "attempts": 0,
   "next_retry_at": "2026-12-08T21:27:58",
   "resolved_at": "2026-12-08T21:27:58"
+ },
+ "MTN": {
+  "ticker": "MTN",
+  "name": "Vail Resorts",
+  "target_date": "2026-12-09",
+  "detected_at": "2026-12-10T00:12:34",
+  "status": "pending",
+  "attempts": 1,
+  "next_retry_at": "2026-12-10T06:12:34"
+ },
+ "NX": {
+  "ticker": "NX",
+  "name": "Quanex Building Products Corporation",
+  "target_date": "2026-12-10",
+  "detected_at": "2026-12-10T00:12:34",
+  "status": "pending",
+  "attempts": 1,
+  "next_retry_at": "2026-12-10T06:12:34"
  }
 }
