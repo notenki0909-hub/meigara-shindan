@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 2180.5,
- "price_date": "2026-12-09",
- "mcap": 850120736768,
+ "price": 2172.5,
+ "price_date": "2026-12-10",
+ "mcap": 847001747456,
  "q_score": 82.0,
  "groups": {
   "業績": 63.60259339318043,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 47.9,
+ "bt_score": 48.0,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 69.0063723086228,
+  "fcf_yield": 69.18683279989048,
   "per_cheap": 20.0,
-  "pbr_cheap": 82.7
+  "pbr_cheap": 83.0
  },
- "ev_ebit": 41.998024993575314,
- "fcf_yield": 3.6754779231467105,
+ "ev_ebit": 41.8703911059459,
+ "fcf_yield": 3.689012459991786,
  "per_band_pos": null,
- "pbr_band_pos": 0.7722877721161274,
- "ev_ebit_vs_sector": 2.485090236306232,
- "per_vs_sector": 7.153871,
- "pbr_vs_sector": 1.3891256666666667,
+ "pbr_band_pos": 0.7767429817744484,
+ "ev_ebit_vs_sector": 2.458625431940452,
+ "per_vs_sector": 7.035298,
+ "pbr_vs_sector": 1.3840290833333333,
  "price_chg": {
-  "d": 1.0894761242466355,
-  "w": 0.09180628873077801,
-  "m": -2.634516633177053,
-  "3m": 17.452194990573666,
-  "6m": 37.78830963665087,
-  "9m": 23.331447963800912,
-  "y": 33.85512584407613
+  "d": 0.8354606637270834,
+  "w": 1.6136576239476064,
+  "m": -0.9347925216598219,
+  "3m": 16.958277254374153,
+  "6m": 37.45650110724454,
+  "9m": 24.39164042370454,
+  "y": 32.95593635250918
  },
- "div_yield": 1.742719559734006,
- "implied_fcf_growth": 0.1189,
+ "div_yield": 1.7491369390103566,
+ "implied_fcf_growth": 0.1184,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -67,8 +67,8 @@
   {
    "tier": "check",
    "k": "per",
-   "where": "PER（Yahoo表示 143.1倍）",
-   "why": "直近4四半期の純利益（3,103.9億円）から求めたPERは2.7倍で、Yahoo表示と52.2倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
+   "where": "PER（Yahoo表示 140.7倍）",
+   "why": "直近4四半期の純利益（3,103.9億円）から求めたPERは2.7倍で、Yahoo表示と51.6倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
    "how": "IR BANK（irbank.net/2501/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認する",
    "confirm": {
     "status": "unclear",
@@ -78,7 +78,7 @@
   }
  ],
  "data_asof": {
-  "fetched": "2026-12-09T03:03:32Z"
+  "fetched": "2026-12-10T07:17:32Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -109,5 +109,5 @@
   "fcf_positive": 1,
   "fcf_payout": 12.977661140626001
  },
- "_generated_at": "2026-12-09T03:52:29"
+ "_generated_at": "2026-12-10T08:03:49"
 }
