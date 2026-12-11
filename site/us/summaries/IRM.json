@@ -1,17 +1,17 @@
 {
  "code": "IRM",
  "name": "Iron Mountain Incorporated",
- "asof": "2026-12-10",
- "data_fetched_at": "2026-12-10T10:22:33",
+ "asof": "2026-12-11",
+ "data_fetched_at": "2026-12-11T11:36:17",
  "gics_sector": "Real Estate",
  "industry": "REIT - Specialty",
  "is_simple": true,
  "is_reit": true,
- "price": 106.69999694824219,
- "price_date": "2026-12-09",
- "mcap": 31778865152,
+ "price": 102.16000366210938,
+ "price_date": "2026-12-10",
+ "mcap": 30426701824,
  "sel_score": 59.3,
- "tim_score": 71.3,
+ "tim_score": 74.4,
  "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア下位（やや割高水準）",
  "comment": "選定・買い時とも下位水準。",
@@ -30,28 +30,28 @@
   "財務": null,
   "キャッシュフロー": null,
   "配当の持続力": 71.8,
-  "配当利回りセオリー": 69.9,
-  "利回り水準とChowder": 104.3,
+  "配当利回りセオリー": 75.4,
+  "利回り水準とChowder": 105.1,
   "株価バリュエーション": 20.0,
-  "金利スプレッド": 87.2,
+  "金利スプレッド": 91.6,
   "REIT品質": 54.0
  },
- "div_yield": 3.7207123838304885,
+ "div_yield": 3.886060941354932,
  "total_yield": null,
  "streak_up": 4,
  "streak_flat": 16,
  "payout_ni": 225.88,
  "roe": null,
- "chowder": 9.109417205716648,
+ "chowder": 9.27476576324109,
  "dgr5": 5.388704821886159,
  "ocf_positive": 1,
  "fcf_positive": 0,
  "fcf_payout": null,
  "interest_coverage": 1.2494949566548763,
- "per_vs_sector": 1.6018135831381732,
+ "per_vs_sector": 1.563729508196721,
  "pbr_vs_sector": null,
  "per_band_pos": null,
- "yield_band_pos": 0.29925146162131644,
+ "yield_band_pos": 0.3542373570802,
  "next_earn": "2027-02-11",
  "earn_disc_date": "2026-11-05",
  "quarter_decel_factor": null,
@@ -59,7 +59,8 @@
  "warnings": [
   "REITは業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「REIT品質」スコア（FFO成長率・増収率・FFOの安定度・利払い余裕度）を銘柄選定に使用しています。NAV倍率・LTV・分配金の内訳等は本ツールでは評価できないため、あくまで参考程度にご利用ください。",
   "⚠ 債務超過（自己資本がマイナス）",
-  "⚠ 配当性向が100%超（226%：純利益を上回る配当）"
+  "⚠ 配当性向が100%超（226%：純利益を上回る配当）",
+  "⚠ バリュートラップ注意：買い時が高い（74）のに質が低め（選定59）。安さの理由を確認"
  ],
  "roa": 0.68,
  "leverage": null,
@@ -71,8 +72,12 @@
   {
    "k": "payout",
    "t": "配当性向が100%超（226%：純利益を上回る配当）"
+  },
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：買い時が高い（74）のに質が低め（選定59）。安さの理由を確認"
   }
  ],
  "kind": "fin",
- "_generated_at": "2026-12-10T10:22:35"
+ "_generated_at": "2026-12-11T11:36:19"
 }
