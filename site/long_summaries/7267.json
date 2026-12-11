@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 1824.5,
- "price_date": "2026-12-10",
- "mcap": 7102809505792,
+ "price": 1800.0,
+ "price_date": "2026-12-11",
+ "mcap": 7007430508544,
  "q_score": 71.7,
  "groups": {
   "業績": 48.82771692962063,
@@ -22,37 +22,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 64.7,
+ "bt_score": 64.9,
  "bt_cov": "中",
  "bt_components": {
   "ev_ebit_vs_sector": null,
-  "fcf_yield": 64.62384446720772,
+  "fcf_yield": 65.23122509459225,
   "per_cheap": null,
-  "pbr_cheap": 74.3
+  "pbr_cheap": 74.4
  },
  "ev_ebit": null,
- "fcf_yield": 3.3467883350405785,
+ "fcf_yield": 3.3923418820944184,
  "per_band_pos": null,
  "pbr_band_pos": 0.0,
  "ev_ebit_vs_sector": null,
  "per_vs_sector": null,
- "pbr_vs_sector": 0.6556596666666668,
+ "pbr_vs_sector": 0.6468551666666666,
  "price_chg": {
-  "d": -1.0037981551817676,
-  "w": 0.19220208676551387,
-  "m": -1.5380464112250358,
-  "3m": 7.5449454759799695,
-  "6m": 26.306680512287993,
-  "9m": 22.367538564721666,
-  "y": 16.21019108280255
+  "d": -1.3428336530556306,
+  "w": -1.8538713195201728,
+  "m": 1.7524024872809463,
+  "3m": 6.194690265486735,
+  "6m": 25.1303441084463,
+  "9m": 24.095139607032067,
+  "y": 15.569823434991982
  },
- "div_yield": 3.836667580158948,
- "implied_fcf_growth": 0.1317,
+ "div_yield": 3.888888888888889,
+ "implied_fcf_growth": 0.1298,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.59倍（1倍割れ）かつROE -3.6%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.58倍（1倍割れ）かつROE -3.6%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-10T08:14:28Z"
+  "fetched": "2026-12-11T09:48:01Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 119.63435359841155
  },
- "_generated_at": "2026-12-10T08:14:30"
+ "_generated_at": "2026-12-11T09:48:03"
 }
