@@ -1,8 +1,8 @@
 {
  "code": "1793",
  "name": "大本組",
- "asof": "2026-12-10",
- "data_fetched_at": "2026-12-10T07:12:00",
+ "asof": "2026-12-11",
+ "data_fetched_at": "2026-12-11T08:43:07",
  "jp_sector": "建設業",
  "industry": "Engineering & Construction",
  "is_simple": false,
@@ -14,11 +14,11 @@
   "basis": "業種",
   "name": "建設業"
  },
- "price": 2079.0,
- "price_date": "2026-12-10",
- "mcap": 52907823104,
+ "price": 2070.0,
+ "price_date": "2026-12-11",
+ "mcap": 52678782976,
  "sel_score": 77.4,
- "tim_score": 86.4,
+ "tim_score": 86.6,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
@@ -37,12 +37,12 @@
   "財務": 109.7,
   "キャッシュフロー": 20.0,
   "配当の持続力": 77.5,
-  "配当利回りセオリー": 109.4,
+  "配当利回りセオリー": 109.8,
   "利回り水準とChowder": 105.2,
   "株価バリュエーション": 20.0,
   "金利スプレッド": null
  },
- "div_yield": 3.5594035594035596,
+ "div_yield": 3.5748792270531404,
  "streak_up": 3,
  "streak_flat": 22,
  "payout_ni": null,
@@ -51,18 +51,18 @@
  "roe": 3.313,
  "div_policy": null,
  "dgr5": 14.869835499703509,
- "chowder": 18.42923905910707,
+ "chowder": 18.44471472675665,
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 1.4582228682170542,
+ "per_vs_sector": 1.4519103100775193,
  "pbr_vs_sector": null,
  "per_band_pos": null,
- "yield_band_pos": 0.9771981626356477,
+ "yield_band_pos": 0.9936567116266553,
  "next_earn": null,
  "earn_disc_date": null,
  "buyback_yen": 0.0,
- "total_yield": 3.5594035594035596,
+ "total_yield": 3.5748792270531404,
  "total_payout": 58.41147269718698,
  "interest_coverage": 53.07692307692308,
  "warnings": [
@@ -79,7 +79,7 @@
  "review": [
   {
    "k": "pbr",
-   "where": "PBR（Yahoo表示 1.48倍）",
+   "where": "PBR（Yahoo表示 1.47倍）",
    "why": "【確認済み】Yahoo 1.42倍に対し、決算短信（2026年3月期）の1株純資産2,701.11円から求めたPBRは0.74倍（IR BANKは0.75倍）（2026-11-12）。株価÷（純資産÷発行済株式数）で求めたPBRは0.76倍で、Yahoo表示と0.51倍ずれています。どちらが正しいか機械では決められないため、PBR（業種比）を採点から外しています",
    "how": "IR BANK・決算短信で確認済み。Yahooの値が直るまで「―」のままにします（直ったかは夜間更新で自動判定）",
    "keys": [
@@ -90,5 +90,5 @@
   }
  ],
  "kind": "gen",
- "_generated_at": "2026-12-10T07:12:02"
+ "_generated_at": "2026-12-11T08:43:09"
 }
