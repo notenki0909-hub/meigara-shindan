@@ -22,10 +22,10 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 85.0,
+ "bt_score": 84.6,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 99.88852582293894,
+  "ev_ebit_vs_sector": 98.33162617534154,
   "fcf_yield": 20.0,
   "per_cheap": 110.0,
   "pbr_cheap": 110.0
@@ -34,7 +34,7 @@
  "fcf_yield": -17.54096945373435,
  "per_band_pos": null,
  "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.8509753990492842,
+ "ev_ebit_vs_sector": 0.8645982709657616,
  "per_vs_sector": 0.34266214189189187,
  "pbr_vs_sector": 0.3668386111111111,
  "price_chg": {
@@ -52,7 +52,6 @@
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "買い時スコアは高い（割安圏）が、品質スコアは低め。安い理由がある可能性（バリュートラップ）",
     "PBR 0.33倍（1倍割れ）かつROE 1.8%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
@@ -67,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-11T09:47:57Z"
+  "fetched": "2026-12-12T09:59:22Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -98,5 +97,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-11T09:47:59"
+ "_generated_at": "2026-12-12T09:59:24"
 }
