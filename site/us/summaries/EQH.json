@@ -1,20 +1,20 @@
 {
  "code": "EQH",
  "name": "Equitable Holdings, Inc.",
- "asof": "2026-12-11",
- "data_fetched_at": "2026-12-11T11:30:19",
+ "asof": "2026-12-12",
+ "data_fetched_at": "2026-12-12T11:50:08",
  "gics_sector": "Financials",
  "industry": "Asset Management",
  "is_simple": false,
  "is_reit": false,
- "price": 47.95000076293945,
- "price_date": "2026-12-10",
- "mcap": 12787177472,
+ "price": 46.599998474121094,
+ "price_date": "2026-12-11",
+ "mcap": 12427162624,
  "sel_score": 68.0,
- "tim_score": 95.3,
+ "tim_score": 99.1,
  "sel_label": "選定スコア下位（質に不安）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定スコアが基準未達の水準。",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
  "cov_sel": [
   15,
   17,
@@ -30,34 +30,34 @@
   "財務": 50.0,
   "キャッシュフロー": 101.7,
   "配当の持続力": 95.0,
-  "配当利回りセオリー": 88.0,
-  "利回り水準とChowder": 94.6,
+  "配当利回りセオリー": 95.5,
+  "利回り水準とChowder": 95.7,
   "株価バリュエーション": 110.0,
   "金利スプレッド": null
  },
- "div_yield": 2.502606842349583,
- "total_yield": 17.353421294234906,
+ "div_yield": 2.575107380457125,
+ "total_yield": 17.856149863417393,
  "streak_up": 8,
  "streak_flat": 8,
  "payout_ni": 22.489999,
  "roe": 171.077,
- "chowder": 13.00851616261701,
+ "chowder": 13.08101670072455,
  "dgr5": 10.505909320267426,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 55.14705882352941,
  "interest_coverage": -4.325892857142857,
- "per_vs_sector": 0.545605549132948,
+ "per_vs_sector": 0.5190060693641618,
  "pbr_vs_sector": null,
  "per_band_pos": null,
- "yield_band_pos": 0.4801089377557029,
+ "yield_band_pos": 0.5545921840786073,
  "next_earn": "2027-02-03",
  "earn_disc_date": "2026-11-02",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
   "⚠ 債務超過（自己資本がマイナス）",
-  "⚠ バリュートラップ注意：買い時が高い（95）のに質が低め（選定68）。安さの理由を確認"
+  "⚠ バリュートラップ注意：買い時が高い（99）のに質が低め（選定68）。安さの理由を確認"
  ],
  "roa": -0.43,
  "leverage": null,
@@ -68,9 +68,9 @@
   },
   {
    "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（95）のに質が低め（選定68）。安さの理由を確認"
+   "t": "バリュートラップ注意：買い時が高い（99）のに質が低め（選定68）。安さの理由を確認"
   }
  ],
  "kind": "fin",
- "_generated_at": "2026-12-11T11:30:21"
+ "_generated_at": "2026-12-12T11:50:10"
 }
