@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 8750.0,
- "price_date": "2026-12-11",
- "mcap": 13984025542656,
+ "price": 8820.0,
+ "price_date": "2026-12-14",
+ "mcap": 14095898116096,
  "q_score": 96.6,
  "groups": {
   "業績": 91.59420289855073,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 65.8,
+ "bt_score": 65.6,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 81.59168169187912,
-  "fcf_yield": 51.73773760492129,
+  "ev_ebit_vs_sector": 80.71625415260652,
+  "fcf_yield": 51.48584997408126,
   "per_cheap": 110.0,
   "pbr_cheap": 20.0
  },
- "ev_ebit": 16.96580133558985,
- "fcf_yield": 2.3803303203690973,
+ "ev_ebit": 17.09433598404355,
+ "fcf_yield": 2.3614387480560945,
  "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 1.0110727851960577,
- "per_vs_sector": 0.17990959614757424,
- "pbr_vs_sector": 1.835996153846154,
+ "ev_ebit_vs_sector": 1.018732776164693,
+ "per_vs_sector": 0.18134887291675483,
+ "pbr_vs_sector": 1.8506842307692306,
  "price_chg": {
-  "d": -8.146126390930085,
-  "w": -10.19193266960895,
-  "m": -8.577996029672974,
-  "3m": -55.90458736979427,
-  "6m": -63.48080133555926,
-  "9m": 36.39906469212784,
-  "y": 190.0873102908716
+  "d": 0.8000000000000007,
+  "w": -13.017751479289942,
+  "m": -5.161290322580648,
+  "3m": -53.91046699148896,
+  "6m": -65.38914411509913,
+  "9m": 30.344830721425463,
+  "y": 181.30980955551274
  },
- "div_yield": 0.6857142857142857,
- "implied_fcf_growth": 0.1781,
+ "div_yield": 0.6802721088435374,
+ "implied_fcf_growth": 0.1792,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -67,7 +67,7 @@
   {
    "tier": "confirmed",
    "k": "per",
-   "where": "PER（Yahoo表示 12.0倍）",
+   "where": "PER（Yahoo表示 12.1倍）",
    "why": "直近4四半期の純利益（26,934.2億円）から求めたPERは5.2倍で、Yahoo表示と2.3倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
    "how": "IR BANK（irbank.net/285A/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認する",
    "confirm": {
@@ -82,7 +82,7 @@
   "per": "PERを、株価÷直近12か月の1株利益1,654.27円＝5.3倍に置き換えて採点"
  },
  "data_asof": {
-  "fetched": "2026-12-13T08:06:47Z"
+  "fetched": "2026-12-14T08:06:50Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -113,5 +113,5 @@
   "fcf_positive": 1,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-13T08:06:48"
+ "_generated_at": "2026-12-14T08:06:52"
 }

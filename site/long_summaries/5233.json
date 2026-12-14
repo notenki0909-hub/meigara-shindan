@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 3859.0,
- "price_date": "2026-12-11",
- "mcap": 421523914752,
+ "price": 3950.0,
+ "price_date": "2026-12-14",
+ "mcap": 431463956480,
  "q_score": 99.8,
  "groups": {
   "業績": 97.58812435579311,
@@ -22,37 +22,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 97.1,
+ "bt_score": 96.7,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": 110.0,
   "per_cheap": 110.0,
-  "pbr_cheap": 108.3
+  "pbr_cheap": 106.8
  },
- "ev_ebit": 10.255479961833288,
- "fcf_yield": 27.093361966708706,
+ "ev_ebit": 10.38868877619941,
+ "fcf_yield": 26.469186657378142,
  "per_band_pos": null,
- "pbr_band_pos": 0.8661343209028466,
+ "pbr_band_pos": 0.7419042316985678,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.5203210185185185,
- "pbr_vs_sector": 0.35001207647058824,
+ "per_vs_sector": 0.5338345833333333,
+ "pbr_vs_sector": 0.3582658235294118,
  "price_chg": {
-  "d": -1.8565615462868723,
-  "w": -0.3871966959215323,
-  "m": -2.179974651457539,
-  "3m": -8.402563493947302,
-  "6m": -9.519343493552167,
-  "9m": -0.4129032258064491,
-  "y": 2.387901300079598
+  "d": 2.358123866286599,
+  "w": 1.9354838709677358,
+  "m": -1.5698978320458523,
+  "3m": -4.81927710843374,
+  "6m": -5.547584887613577,
+  "9m": -1.126408010012514,
+  "y": 4.249142253892857
  },
- "div_yield": 3.1096138896087067,
- "implied_fcf_growth": -0.1708,
+ "div_yield": 3.0379746835443036,
+ "implied_fcf_growth": -0.1668,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.60倍（1倍割れ）かつROE 3.7%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.61倍（1倍割れ）かつROE 3.7%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -65,7 +65,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-13T07:29:38Z"
+  "fetched": "2026-12-14T07:33:43Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -96,5 +96,5 @@
   "fcf_positive": 1,
   "fcf_payout": 8.790333172803292
  },
- "_generated_at": "2026-12-13T08:10:55"
+ "_generated_at": "2026-12-14T08:11:19"
 }
