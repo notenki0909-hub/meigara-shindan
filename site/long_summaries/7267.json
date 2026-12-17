@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 1859.5,
- "price_date": "2026-12-15",
- "mcap": 7239065141248,
+ "price": 1775.5,
+ "price_date": "2026-12-17",
+ "mcap": 6912052035584,
  "q_score": 71.7,
  "groups": {
   "業績": 48.82771692962063,
@@ -22,37 +22,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 64.5,
+ "bt_score": 65.1,
  "bt_cov": "中",
  "bt_components": {
   "ev_ebit_vs_sector": null,
-  "fcf_yield": 63.783922437811405,
+  "fcf_yield": 65.85536466377124,
   "per_cheap": null,
-  "pbr_cheap": 74.1
+  "pbr_cheap": 74.5
  },
  "ev_ebit": null,
- "fcf_yield": 3.2837941828358552,
+ "fcf_yield": 3.439152349782843,
  "per_band_pos": null,
  "pbr_band_pos": 0.0,
  "ev_ebit_vs_sector": null,
  "per_vs_sector": null,
- "pbr_vs_sector": 0.6682373333333333,
+ "pbr_vs_sector": 0.6380507777777777,
  "price_chg": {
-  "d": 0.2696144513345988,
-  "w": 0.4863550391785987,
-  "m": 0.9774640238935595,
-  "3m": 14.783950617283947,
-  "6m": 29.356521739130436,
-  "9m": 27.18878248974008,
-  "y": 21.1400651465798
+  "d": -1.5252357182473641,
+  "w": -2.6856673061112613,
+  "m": -1.1964385086254858,
+  "3m": 6.700721153846145,
+  "6m": 25.832742735648484,
+  "9m": 21.070576201841117,
+  "y": 18.091120718323907
  },
- "div_yield": 3.764452809895133,
- "implied_fcf_growth": 0.1342,
+ "div_yield": 3.9425513939735284,
+ "implied_fcf_growth": 0.128,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.60倍（1倍割れ）かつROE -3.6%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.57倍（1倍割れ）かつROE -3.6%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-15T14:31:38Z"
+  "fetched": "2026-12-17T00:45:48Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 119.63435359841155
  },
- "_generated_at": "2026-12-15T14:31:40"
+ "_generated_at": "2026-12-17T00:45:50"
 }
