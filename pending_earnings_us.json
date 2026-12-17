@@ -1,14 +1,4 @@
 {
- "M": {
-  "ticker": "M",
-  "name": "Macy's",
-  "target_date": "2026-12-02",
-  "detected_at": "2026-12-02T07:03:42",
-  "status": "resolved",
-  "attempts": 1,
-  "next_retry_at": "2026-12-02T13:03:42",
-  "resolved_at": "2026-12-03T11:45:16"
- },
  "BF-B": {
   "ticker": "BF-B",
   "name": "Brown–Forman",
@@ -114,18 +104,20 @@
   "name": "Lennar",
   "target_date": "2026-12-16",
   "detected_at": "2026-12-16T04:25:01",
-  "status": "pending",
+  "status": "resolved",
   "attempts": 2,
-  "next_retry_at": "2026-12-17T01:31:03"
+  "next_retry_at": "2026-12-17T01:31:03",
+  "resolved_at": "2026-12-17T15:53:28"
  },
  "MLKN": {
   "ticker": "MLKN",
   "name": "MillerKnoll, Inc.",
   "target_date": "2026-12-16",
   "detected_at": "2026-12-16T04:25:01",
-  "status": "pending",
+  "status": "resolved",
   "attempts": 2,
-  "next_retry_at": "2026-12-17T01:31:03"
+  "next_retry_at": "2026-12-17T01:31:03",
+  "resolved_at": "2026-12-17T15:53:28"
  },
  "TTC": {
   "ticker": "TTC",
@@ -136,5 +128,53 @@
   "attempts": 1,
   "next_retry_at": "2026-12-16T10:25:01",
   "resolved_at": "2026-12-16T19:31:03"
+ },
+ "ACN": {
+  "ticker": "ACN",
+  "name": "Accenture",
+  "target_date": "2026-12-17",
+  "detected_at": "2026-12-17T15:53:28",
+  "status": "resolved",
+  "attempts": 0,
+  "next_retry_at": "2026-12-17T15:53:28",
+  "resolved_at": "2026-12-17T15:53:28"
+ },
+ "FDS": {
+  "ticker": "FDS",
+  "name": "FactSet",
+  "target_date": "2026-12-17",
+  "detected_at": "2026-12-17T15:53:28",
+  "status": "resolved",
+  "attempts": 0,
+  "next_retry_at": "2026-12-17T15:53:28",
+  "resolved_at": "2026-12-17T15:53:28"
+ },
+ "GIS": {
+  "ticker": "GIS",
+  "name": "General Mills",
+  "target_date": "2026-12-17",
+  "detected_at": "2026-12-17T15:53:28",
+  "status": "resolved",
+  "attempts": 0,
+  "next_retry_at": "2026-12-17T15:53:28",
+  "resolved_at": "2026-12-17T15:53:28"
+ },
+ "NKE": {
+  "ticker": "NKE",
+  "name": "Nike, Inc.",
+  "target_date": "2026-12-17",
+  "detected_at": "2026-12-17T15:53:28",
+  "status": "pending",
+  "attempts": 1,
+  "next_retry_at": "2026-12-17T21:53:28"
+ },
+ "SCHL": {
+  "ticker": "SCHL",
+  "name": "Scholastic Corporation",
+  "target_date": "2026-12-17",
+  "detected_at": "2026-12-17T15:53:28",
+  "status": "pending",
+  "attempts": 1,
+  "next_retry_at": "2026-12-17T21:53:28"
  }
 }
