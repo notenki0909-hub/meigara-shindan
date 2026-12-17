@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 3027.0,
- "price_date": "2026-12-16",
- "mcap": 590341144576,
+ "price": 3102.0,
+ "price_date": "2026-12-17",
+ "mcap": 604967993344,
  "q_score": 96.3,
  "groups": {
   "業績": 84.3553538068591,
@@ -22,37 +22,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 74.4,
+ "bt_score": 72.0,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 73.7722010296094,
+  "ev_ebit_vs_sector": 70.60532837361886,
   "fcf_yield": 110.0,
-  "per_cheap": 39.9,
-  "pbr_cheap": 74.1
+  "per_cheap": 33.4,
+  "pbr_cheap": 73.9
  },
- "ev_ebit": 16.462271925111494,
- "fcf_yield": 12.658104671608205,
+ "ev_ebit": 16.785203191239457,
+ "fcf_yield": 12.352058426586696,
  "per_band_pos": null,
  "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.0794932409909177,
- "per_vs_sector": 1.3258451041666668,
- "pbr_vs_sector": 0.6693737692307692,
+ "ev_ebit_vs_sector": 1.107203376730835,
+ "per_vs_sector": 1.3662790104166667,
+ "pbr_vs_sector": 0.6859588461538462,
  "price_chg": {
-  "d": 0.5647840531561421,
-  "w": -1.5289525048796326,
-  "m": -5.2285535378835295,
-  "3m": -21.641211493657774,
-  "6m": -32.19086021505376,
-  "9m": -25.589970501474923,
-  "y": 12.90563222678105
+  "d": 2.4777006937561907,
+  "w": -1.02105934907466,
+  "m": -0.8945686900958427,
+  "3m": -18.561302179049623,
+  "6m": -36.73261268611054,
+  "9m": -24.286062972907008,
+  "y": 14.952751528627006
  },
- "div_yield": 3.6339610175090846,
- "implied_fcf_growth": -0.0523,
+ "div_yield": 3.546099290780142,
+ "implied_fcf_growth": -0.0487,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.87倍（1倍割れ）かつROE -6.2%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.89倍（1倍割れ）かつROE -6.2%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -65,7 +65,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-16T23:51:11Z"
+  "fetched": "2026-12-17T21:49:33Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -96,5 +96,5 @@
   "fcf_positive": 1,
   "fcf_payout": 26.05786473248936
  },
- "_generated_at": "2026-12-17T00:35:35"
+ "_generated_at": "2026-12-17T22:38:25"
 }

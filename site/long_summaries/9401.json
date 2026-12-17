@@ -5,12 +5,12 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 6504.0,
+ "price": 6452.0,
  "price_date": "2026-12-17",
- "mcap": 989638623232,
- "q_score": 78.8,
+ "mcap": 981726396416,
+ "q_score": 82.1,
  "groups": {
-  "業績": 76.44729431279454,
+  "業績": 84.5771845188114,
   "財務": 91.80013163355622,
   "キャッシュフロー": 60.0,
   "金融品質": null,
@@ -22,31 +22,31 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 38.4,
+ "bt_score": 41.0,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
   "fcf_yield": 20.0,
-  "per_cheap": 20.0,
-  "pbr_cheap": 93.4
+  "per_cheap": 30.0,
+  "pbr_cheap": 94.2
  },
- "ev_ebit": 37.96014639321212,
- "fcf_yield": -0.6590284419882685,
- "per_band_pos": null,
- "pbr_band_pos": 0.36867546350214675,
- "ev_ebit_vs_sector": 2.190429682239592,
- "per_vs_sector": 2.3312380110497237,
- "pbr_vs_sector": 0.34072365,
+ "ev_ebit": 37.64046046125252,
+ "fcf_yield": -0.664339883679398,
+ "per_band_pos": 0.0,
+ "pbr_band_pos": 0.3839429383820836,
+ "ev_ebit_vs_sector": 2.2688644039332444,
+ "per_vs_sector": 2.2860521546961325,
+ "pbr_vs_sector": 0.33799955,
  "price_chg": {
-  "d": 0.9781089892873851,
-  "w": 0.8528454023879695,
-  "m": 2.878835811452074,
-  "3m": 14.406332453825854,
-  "6m": 12.389839294971484,
-  "9m": 13.507853403141358,
-  "y": 15.23742026931254
+  "d": 0.17078093463747113,
+  "w": 0.04651884013024965,
+  "m": 2.0563112938943418,
+  "3m": 13.491644678979764,
+  "6m": 11.491273544150694,
+  "9m": 12.600349040139625,
+  "y": 14.316087880935502
  },
- "div_yield": 2.1525215252152523,
+ "div_yield": 2.1698698078115313,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -65,13 +65,31 @@
    "shares_chg_pct": -5.060087568823024
   }
  },
+ "data_notice": [
+  {
+   "tier": "confirmed",
+   "k": "eps",
+   "where": "EPS（1株利益）の推移",
+   "why": "自動チェックには引っかかりませんでしたが、手作業の確認でYahooの値の誤りが分かりました",
+   "how": "",
+   "confirm": {
+    "status": "error",
+    "note": "Yahooの2026/03期のEPS 273.04円は前の年（2025/03期、IR BANKでは273.03円）と同じ値。決算短信（2026年3月期）は、2026/03期 331.42円、2025/03期 273.04円。",
+    "date": "2026-11-12",
+    "replaced": "1株利益を、確認した値に置き換えて採点（最新期 331.42円）"
+   }
+  }
+ ],
+ "data_fix": {
+  "eps": "1株利益を、確認した値に置き換えて採点（最新期 331.42円）"
+ },
  "data_asof": {
-  "fetched": "2026-12-17T00:50:24Z"
+  "fetched": "2026-12-17T22:52:49Z"
  },
  "etf_top": null,
  "metric_scores": {
   "rev_cagr": 102.10287638488879,
-  "eps_cagr": null,
+  "eps_cagr": 108.96685513686201,
   "op_margin": 53.28906000437129,
   "earnings_stability": 73.94994654912355,
   "equity_ratio": 110.0,
@@ -85,7 +103,7 @@
  },
  "metric_raw": {
   "rev_cagr": 4.892588746399906,
-  "eps_cagr": null,
+  "eps_cagr": 16.656911677920604,
   "op_margin": 5.8255855007649755,
   "earnings_stability": 0.7302121926574604,
   "equity_ratio": 69.26066502069746,
@@ -97,5 +115,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-17T00:50:26"
+ "_generated_at": "2026-12-17T22:52:52"
 }
