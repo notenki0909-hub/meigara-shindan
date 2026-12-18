@@ -1,29 +1,29 @@
 {
  "code": "7943",
  "name": "ニチハ",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T22:12:57",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T21:49:44",
  "jp_sector": "建設業",
  "industry": "Building Products & Equipment",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 36,
-  "rank": 60,
+  "dev": 28,
+  "rank": 66,
   "n": 67,
   "basis": "業種",
   "name": "建設業"
  },
- "price": 2658.0,
- "price_date": "2026-12-17",
- "mcap": 86538387456,
- "sel_score": 81.6,
- "tim_score": 97.8,
+ "price": 2637.0,
+ "price_date": "2026-12-18",
+ "mcap": 85854674944,
+ "sel_score": 75.3,
+ "tim_score": 97.9,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  14,
+  16,
   16,
   "高"
  ],
@@ -33,50 +33,55 @@
   "中"
  ],
  "groups": {
-  "業績": 78.3,
+  "業績": 63.7,
   "財務": 107.0,
   "キャッシュフロー": 90.8,
-  "配当の持続力": 57.2,
+  "配当の持続力": 49.8,
   "配当利回りセオリー": 110.0,
-  "利回り水準とChowder": 105.9,
+  "利回り水準とChowder": 106.0,
   "株価バリュエーション": 65.0,
   "金利スプレッド": null
  },
- "div_yield": 4.552294958615501,
+ "div_yield": 4.588547591960562,
  "streak_up": 0,
  "streak_flat": 7,
- "payout_ni": null,
+ "payout_ni": 153.41138473960436,
  "payout_state": null,
- "payout_fy": null,
+ "payout_fy": "2026年3月期",
  "roe": 3.0949999999999998,
  "div_policy": null,
  "dgr5": 9.32422271713589,
- "chowder": 13.87651767575139,
+ "chowder": 13.912770309096452,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 90.68998109640832,
- "per_vs_sector": 1.8237431782945737,
- "pbr_vs_sector": 0.5059062142857143,
+ "per_vs_sector": 1.809334418604651,
+ "pbr_vs_sector": 0.5019092142857143,
  "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": null,
  "earn_disc_date": "2026-11-09",
  "buyback_yen": 2500000000.0,
- "total_yield": 7.441186320580284,
+ "total_yield": 7.500444936666208,
  "total_payout": 254.94770716009657,
  "interest_coverage": 13.30791788856305,
  "warnings": [
-  "⚠ バリュートラップ注意：PBR 0.71倍（1倍割れ）かつROE 2.0%（5%未満）"
+  "⚠ 配当性向が100%超（153%：純利益を上回る配当）",
+  "⚠ バリュートラップ注意：PBR 0.70倍（1倍割れ）かつROE 2.0%（5%未満）"
  ],
  "roa": 1.48,
  "leverage": 1.38,
  "insight_flags": [
   {
+   "k": "payout",
+   "t": "配当性向が100%超（153%：純利益を上回る配当）"
+  },
+  {
    "k": "trap",
-   "t": "バリュートラップ注意：PBR 0.71倍（1倍割れ）かつROE 2.0%（5%未満）"
+   "t": "バリュートラップ注意：PBR 0.70倍（1倍割れ）かつROE 2.0%（5%未満）"
   }
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-17T22:13:00"
+ "_generated_at": "2026-12-18T21:49:45"
 }

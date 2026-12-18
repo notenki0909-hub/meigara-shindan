@@ -1,84 +1,84 @@
 {
  "code": "8386",
  "name": "百十四銀行",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T22:19:44",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T21:54:47",
  "jp_sector": "銀行業",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
  "sel_dev": {
-  "dev": 48,
-  "rank": 21,
+  "dev": 51,
+  "rank": 20,
   "n": 38,
   "basis": "業種",
   "name": "銀行業"
  },
- "price": 2336.0,
- "price_date": "2026-12-17",
- "mcap": 263772782592,
- "sel_score": 73.1,
- "tim_score": 76.2,
+ "price": 2300.0,
+ "price_date": "2026-12-18",
+ "mcap": 259707797504,
+ "sel_score": 76.5,
+ "tim_score": 72.8,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  4,
   5,
-  "中"
+  5,
+  "高"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "配当の持続力": 74.4,
-  "配当利回りセオリー": 40.0,
-  "利回り水準とChowder": 106.2,
-  "株価バリュエーション": 109.0,
+  "配当の持続力": 79.5,
+  "配当利回りセオリー": 44.6,
+  "利回り水準とChowder": 106.4,
+  "株価バリュエーション": 86.1,
   "金利スプレッド": null,
-  "金融品質": 72.6
+  "金融品質": 75.2
  },
- "div_yield": 3.8527397260273974,
+ "div_yield": 3.91304347826087,
  "streak_up": 4,
  "streak_flat": 5,
- "payout_ni": null,
+ "payout_ni": 35.22610947190944,
  "payout_state": null,
- "payout_fy": null,
+ "payout_fy": "2026年3月期",
  "roe": 6.1850000000000005,
  "div_policy": null,
  "dgr5": 27.298581260404475,
- "chowder": 31.151320986431873,
+ "chowder": 31.211624738665346,
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 0.6896427544910181,
- "pbr_vs_sector": 0.6801871,
- "per_band_pos": null,
- "yield_band_pos": 0.0,
+ "per_vs_sector": 0.6790146706586826,
+ "pbr_vs_sector": 0.6697048,
+ "per_band_pos": 0.0,
+ "yield_band_pos": 0.046387867391365196,
  "next_earn": null,
  "earn_disc_date": "2016-01-28",
  "buyback_yen": 1110000000.0,
- "total_yield": 4.273556456659129,
+ "total_yield": 4.340446894973033,
  "total_payout": 35.08511428116879,
  "interest_coverage": null,
  "warnings": [
   "銀行・保険・証券は自己資本比率・D/E・ROA・営業CFが構造的に別水準のため財務・CF・業績は参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。買い時は通常どおりの判定です。",
-  "⚠ バリュートラップ注意：PBR 0.68倍（1倍割れ）かつROE 4.9%（5%未満）"
+  "⚠ バリュートラップ注意：PBR 0.67倍（1倍割れ）かつROE 4.9%（5%未満）"
  ],
  "roa": 0.32,
  "leverage": 15.21,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：PBR 0.68倍（1倍割れ）かつROE 4.9%（5%未満）"
+   "t": "バリュートラップ注意：PBR 0.67倍（1倍割れ）かつROE 4.9%（5%未満）"
   }
  ],
  "review": [],
  "kind": "fin",
- "_generated_at": "2026-12-17T22:19:47"
+ "_generated_at": "2026-12-18T21:54:49"
 }

@@ -1,31 +1,31 @@
 {
  "code": "5976",
  "name": "高周波熱錬",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T21:59:52",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T21:40:05",
  "jp_sector": "鉄鋼",
  "industry": "Steel",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 41,
-  "rank": 9,
+  "dev": 40,
+  "rank": 10,
   "n": 10,
   "basis": "業種",
   "name": "鉄鋼"
  },
  "price": 1388.0,
  "price_date": "2026-12-17",
- "mcap": 43664859136,
- "sel_score": 74.5,
+ "mcap": 43853611008,
+ "sel_score": 74.3,
  "tim_score": 95.1,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  13,
+  15,
   16,
-  "中"
+  "高"
  ],
  "cov_tim": [
   5,
@@ -33,21 +33,21 @@
   "中"
  ],
  "groups": {
-  "業績": 72.0,
+  "業績": 81.5,
   "財務": 93.4,
   "キャッシュフロー": 60.0,
-  "配当の持続力": 67.1,
+  "配当の持続力": 57.7,
   "配当利回りセオリー": 103.8,
   "利回り水準とChowder": 110.0,
-  "株価バリュエーション": 60.6,
+  "株価バリュエーション": 60.5,
   "金利スプレッド": null
  },
  "div_yield": 5.115273775216139,
  "streak_up": 3,
  "streak_flat": 5,
- "payout_ni": null,
+ "payout_ni": 178.57142857142858,
  "payout_state": null,
- "payout_fy": null,
+ "payout_fy": "2026年3月期",
  "roe": 3.83,
  "div_policy": null,
  "dgr5": 47.99657665654045,
@@ -55,28 +55,33 @@
  "ocf_positive": 1,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 1.841953064516129,
- "pbr_vs_sector": 0.9530485,
+ "per_vs_sector": 1.849915322580645,
+ "pbr_vs_sector": 0.95716825,
  "per_band_pos": null,
  "yield_band_pos": 0.7516682001204931,
  "next_earn": null,
  "earn_disc_date": null,
  "buyback_yen": 2000000000.0,
- "total_yield": 9.695616044890556,
+ "total_yield": 9.675901632372874,
  "total_payout": 301.35440180586903,
  "interest_coverage": 21.382608695652173,
  "warnings": [
-  "⚠ バリュートラップ注意：PBR 0.76倍（1倍割れ）かつROE 2.3%（5%未満）"
+  "⚠ 配当性向が100%超（179%：純利益を上回る配当）",
+  "⚠ バリュートラップ注意：PBR 0.77倍（1倍割れ）かつROE 2.3%（5%未満）"
  ],
  "roa": 1.51,
  "leverage": 1.51,
  "insight_flags": [
   {
+   "k": "payout",
+   "t": "配当性向が100%超（179%：純利益を上回る配当）"
+  },
+  {
    "k": "trap",
-   "t": "バリュートラップ注意：PBR 0.76倍（1倍割れ）かつROE 2.3%（5%未満）"
+   "t": "バリュートラップ注意：PBR 0.77倍（1倍割れ）かつROE 2.3%（5%未満）"
   }
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-17T21:59:55"
+ "_generated_at": "2026-12-18T21:40:07"
 }

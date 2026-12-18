@@ -1,42 +1,42 @@
 {
  "code": "3156",
  "name": "レスター",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T21:44:47",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T21:28:59",
  "jp_sector": "電気機器",
  "industry": "Semiconductors",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 39,
-  "rank": 26,
+  "dev": 41,
+  "rank": 25,
   "n": 30,
   "basis": "業種",
   "name": "電気機器"
  },
  "price": 4920.0,
  "price_date": "2026-12-17",
- "mcap": 138339221504,
- "sel_score": 74.2,
+ "mcap": 136230395904,
+ "sel_score": 76.5,
  "tim_score": 67.2,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア中位（妥当水準）",
  "comment": "選定・買い時とも中位水準。",
  "cov_sel": [
-  13,
+  15,
   16,
-  "中"
+  "高"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
-  "業績": 82.8,
+  "業績": 87.1,
   "財務": 87.0,
   "キャッシュフロー": 20.0,
-  "配当の持続力": 81.9,
+  "配当の持続力": 85.5,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 74.5,
   "株価バリュエーション": 110.0,
@@ -45,9 +45,9 @@
  "div_yield": 3.048780487804878,
  "streak_up": 2,
  "streak_flat": 6,
- "payout_ni": null,
+ "payout_ni": 46.790466442462346,
  "payout_state": null,
- "payout_fy": null,
+ "payout_fy": "2026年3月期",
  "roe": 15.299,
  "div_policy": null,
  "dgr5": 5.061112176150684,
@@ -55,9 +55,9 @@
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 0.3038362585034014,
- "pbr_vs_sector": 0.5248623076923077,
- "per_band_pos": null,
+ "per_vs_sector": 0.29920462585034013,
+ "pbr_vs_sector": 0.5168613461538462,
+ "per_band_pos": 1.0,
  "yield_band_pos": 0.0,
  "next_earn": null,
  "earn_disc_date": null,
@@ -71,5 +71,5 @@
  "insight_flags": [],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-17T21:44:50"
+ "_generated_at": "2026-12-18T21:29:01"
 }

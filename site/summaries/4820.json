@@ -1,53 +1,53 @@
 {
  "code": "4820",
  "name": "イーエムシステムズ",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T21:54:47",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T21:36:22",
  "jp_sector": "サービス業",
  "industry": "Health Information Services",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 52,
-  "rank": 19,
+  "dev": 46,
+  "rank": 28,
   "n": 40,
   "basis": "業種",
   "name": "サービス業"
  },
  "price": 532.0,
  "price_date": "2026-12-17",
- "mcap": 36851904512,
- "sel_score": 96.7,
- "tim_score": 101.8,
+ "mcap": 36921176064,
+ "sel_score": 92.5,
+ "tim_score": 103.0,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "選定・買い時とも上位水準。",
  "cov_sel": [
-  14,
+  16,
   16,
   "高"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
-  "業績": 103.1,
+  "業績": 103.3,
   "財務": 109.3,
   "キャッシュフロー": 73.3,
-  "配当の持続力": 91.0,
+  "配当の持続力": 76.8,
   "配当利回りセオリー": 103.6,
   "利回り水準とChowder": 107.7,
-  "株価バリュエーション": 91.5,
+  "株価バリュエーション": 96.3,
   "金利スプレッド": null
  },
  "div_yield": 4.323308270676692,
  "streak_up": 14,
  "streak_flat": 5,
- "payout_ni": null,
+ "payout_ni": 110.04514672686231,
  "payout_state": null,
- "payout_fy": null,
+ "payout_fy": "2025年12月期",
  "roe": 8.841000000000001,
  "div_policy": null,
  "dgr5": 32.63807197299777,
@@ -55,9 +55,9 @@
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 473.8437001594896,
- "per_vs_sector": 1.04272835,
- "pbr_vs_sector": 1.0219269444444443,
- "per_band_pos": null,
+ "per_vs_sector": 1.0446883,
+ "pbr_vs_sector": 1.0238477777777777,
+ "per_band_pos": 0.8568974353199269,
  "yield_band_pos": 0.7428780087010652,
  "next_earn": null,
  "earn_disc_date": null,
@@ -66,7 +66,8 @@
  "total_payout": 121.16639477977162,
  "interest_coverage": 725.8,
  "warnings": [
-  "⚠ FCF配当性向が100%超（474%：フリーCFで配当を賄えていない）"
+  "⚠ FCF配当性向が100%超（474%：フリーCFで配当を賄えていない）",
+  "⚠ 配当性向が100%超（110%：純利益を上回る配当）"
  ],
  "roa": 8.91,
  "leverage": 1.35,
@@ -74,9 +75,13 @@
   {
    "k": "fcf_payout",
    "t": "FCF配当性向が100%超（474%：フリーCFで配当を賄えていない）"
+  },
+  {
+   "k": "payout",
+   "t": "配当性向が100%超（110%：純利益を上回る配当）"
   }
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-17T21:54:50"
+ "_generated_at": "2026-12-18T21:36:23"
 }

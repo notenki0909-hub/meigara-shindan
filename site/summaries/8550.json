@@ -1,31 +1,31 @@
 {
  "code": "8550",
  "name": "栃木銀行",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T22:20:46",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T21:55:34",
  "jp_sector": "銀行業",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
  "sel_dev": {
-  "dev": 32,
-  "rank": 37,
+  "dev": 38,
+  "rank": 36,
   "n": 38,
   "basis": "業種",
   "name": "銀行業"
  },
- "price": 755.0,
- "price_date": "2026-12-17",
- "mcap": 78644215808,
- "sel_score": 56.4,
- "tim_score": 106.4,
+ "price": 744.0,
+ "price_date": "2026-12-18",
+ "mcap": 77498400768,
+ "sel_score": 63.1,
+ "tim_score": 106.8,
  "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
  "cov_sel": [
-  4,
   5,
-  "中"
+  5,
+  "高"
  ],
  "cov_tim": [
   5,
@@ -36,49 +36,49 @@
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "配当の持続力": 66.9,
-  "配当利回りセオリー": 104.4,
-  "利回り水準とChowder": 106.6,
+  "配当の持続力": 73.5,
+  "配当利回りセオリー": 105.0,
+  "利回り水準とChowder": 106.8,
   "株価バリュエーション": 110.0,
   "金利スプレッド": null,
-  "金融品質": 51.9
+  "金融品質": 58.6
  },
- "div_yield": 3.9735099337748347,
+ "div_yield": 4.032258064516129,
  "streak_up": 2,
  "streak_flat": 6,
- "payout_ni": null,
+ "payout_ni": 32.61824112407478,
  "payout_state": null,
- "payout_fy": null,
+ "payout_fy": "2026年3月期",
  "roe": 4.6899999999999995,
  "div_policy": null,
  "dgr5": 39.05950167030172,
- "chowder": 43.033011604076556,
+ "chowder": 43.09175973481785,
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 0.6306259880239521,
- "pbr_vs_sector": 0.4766345,
+ "per_vs_sector": 0.6214380838323353,
+ "pbr_vs_sector": 0.46969017,
  "per_band_pos": null,
- "yield_band_pos": 0.7778813624364384,
+ "yield_band_pos": 0.8010161657288581,
  "next_earn": null,
  "earn_disc_date": "2016-01-27",
  "buyback_yen": 0.0,
- "total_yield": 3.9735099337748347,
+ "total_yield": 4.032258064516129,
  "total_payout": 19.64048739293039,
  "interest_coverage": null,
  "warnings": [
   "銀行・保険・証券は自己資本比率・D/E・ROA・営業CFが構造的に別水準のため財務・CF・業績は参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。買い時は通常どおりの判定です。",
-  "⚠ バリュートラップ注意：買い時が高い（106）のに質が低め（選定56）。安さの理由を確認"
+  "⚠ バリュートラップ注意：買い時が高い（107）のに質が低め（選定63）。安さの理由を確認"
  ],
  "roa": 0.24,
  "leverage": 20.95,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（106）のに質が低め（選定56）。安さの理由を確認"
+   "t": "バリュートラップ注意：買い時が高い（107）のに質が低め（選定63）。安さの理由を確認"
   }
  ],
  "review": [],
  "kind": "fin",
- "_generated_at": "2026-12-17T22:20:49"
+ "_generated_at": "2026-12-18T21:55:35"
 }

@@ -1,53 +1,53 @@
 {
  "code": "4523",
  "name": "エーザイ",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T21:52:17",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T21:34:33",
  "jp_sector": "医薬品",
  "industry": "Drug Manufacturers - Specialty & Generic",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 38,
-  "rank": 23,
+  "dev": 34,
+  "rank": 25,
   "n": 27,
   "basis": "業種",
   "name": "医薬品"
  },
  "price": 5218.0,
  "price_date": "2026-12-17",
- "mcap": 1470903615488,
- "sel_score": 79.6,
- "tim_score": 73.2,
+ "mcap": 1475131998208,
+ "sel_score": 75.6,
+ "tim_score": 76.9,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  14,
+  16,
   16,
   "高"
  ],
  "cov_tim": [
-  6,
+  7,
   7,
   "高"
  ],
  "groups": {
-  "業績": 78.5,
+  "業績": 71.6,
   "財務": 105.8,
   "キャッシュフロー": 73.3,
-  "配当の持続力": 60.2,
+  "配当の持続力": 53.2,
   "配当利回りセオリー": 102.1,
   "利回り水準とChowder": 54.2,
-  "株価バリュエーション": 41.5,
+  "株価バリュエーション": 60.1,
   "金利スプレッド": 72.4
  },
  "div_yield": 3.0663089306247606,
  "streak_up": 0,
  "streak_flat": 26,
- "payout_ni": null,
+ "payout_ni": 116.97616610615586,
  "payout_state": null,
- "payout_fy": null,
+ "payout_fy": "2026年3月期",
  "roe": 5.092,
  "div_policy": null,
  "dgr5": 0.0,
@@ -55,18 +55,19 @@
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 223.94324270688628,
- "per_vs_sector": 1.793414973262032,
- "pbr_vs_sector": 1.36948175,
- "per_band_pos": null,
+ "per_vs_sector": 1.7985703743315509,
+ "pbr_vs_sector": 1.3734185833333332,
+ "per_band_pos": 0.5775861276244003,
  "yield_band_pos": 0.6846860334746336,
  "next_earn": "2027-02-04",
  "earn_disc_date": "2026-11-10",
  "buyback_yen": 9000000.0,
- "total_yield": 3.0669207994042806,
+ "total_yield": 3.066919045516915,
  "total_payout": 117.08854193682245,
  "interest_coverage": 10.559325210871602,
  "warnings": [
-  "⚠ FCF配当性向が100%超（224%：フリーCFで配当を賄えていない）"
+  "⚠ FCF配当性向が100%超（224%：フリーCFで配当を賄えていない）",
+  "⚠ 配当性向が100%超（117%：純利益を上回る配当）"
  ],
  "roa": 2.66,
  "leverage": 1.61,
@@ -74,9 +75,13 @@
   {
    "k": "fcf_payout",
    "t": "FCF配当性向が100%超（224%：フリーCFで配当を賄えていない）"
+  },
+  {
+   "k": "payout",
+   "t": "配当性向が100%超（117%：純利益を上回る配当）"
   }
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-17T21:52:20"
+ "_generated_at": "2026-12-18T21:34:35"
 }

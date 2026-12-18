@@ -1,84 +1,84 @@
 {
  "code": "8388",
  "name": "阿波銀行",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T22:19:49",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T21:54:51",
  "jp_sector": "銀行業",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
  "sel_dev": {
-  "dev": 40,
-  "rank": 33,
+  "dev": 42,
+  "rank": 32,
   "n": 38,
   "basis": "業種",
   "name": "銀行業"
  },
- "price": 1538.0,
- "price_date": "2026-12-17",
- "mcap": 299007967232,
- "sel_score": 64.7,
- "tim_score": 94.5,
+ "price": 1508.0,
+ "price_date": "2026-12-18",
+ "mcap": 293175558144,
+ "sel_score": 66.4,
+ "tim_score": 91.4,
  "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
  "cov_sel": [
-  4,
   5,
-  "中"
+  5,
+  "高"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "配当の持続力": 73.3,
-  "配当利回りセオリー": 91.9,
-  "利回り水準とChowder": 94.7,
-  "株価バリュエーション": 99.2,
+  "配当の持続力": 78.6,
+  "配当利回りセオリー": 94.5,
+  "利回り水準とChowder": 95.5,
+  "株価バリュエーション": 80.6,
   "金利スプレッド": null,
-  "金融品質": 61.0
+  "金融品質": 61.1
  },
- "div_yield": 2.7308192457737324,
+ "div_yield": 2.7851458885941645,
  "streak_up": 6,
  "streak_flat": 5,
- "payout_ni": null,
+ "payout_ni": 35.90867856062897,
  "payout_state": null,
- "payout_fy": null,
+ "payout_fy": "2026年3月期",
  "roe": 4.599,
  "div_policy": null,
  "dgr5": 28.929106993209295,
- "chowder": 31.659926238983026,
+ "chowder": 31.71425288180346,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 41.905581039755354,
- "per_vs_sector": 1.0045354491017966,
- "pbr_vs_sector": 0.7179719,
- "per_band_pos": null,
- "yield_band_pos": 0.5189838572888584,
+ "per_vs_sector": 0.9849411377245508,
+ "pbr_vs_sector": 0.7039673,
+ "per_band_pos": 0.0,
+ "yield_band_pos": 0.5448484025360333,
  "next_earn": null,
  "earn_disc_date": "2016-01-28",
  "buyback_yen": 2502000000.0,
- "total_yield": 3.567586246720801,
+ "total_yield": 3.6385594595751,
  "total_payout": 44.35499452566497,
  "interest_coverage": null,
  "warnings": [
   "銀行・保険・証券は自己資本比率・D/E・ROA・営業CFが構造的に別水準のため財務・CF・業績は参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。買い時は通常どおりの判定です。",
-  "⚠ バリュートラップ注意：買い時が高い（95）のに質が低め（選定65）。安さの理由を確認"
+  "⚠ バリュートラップ注意：買い時が高い（91）のに質が低め（選定66）。安さの理由を確認"
  ],
  "roa": 0.37,
  "leverage": 10.44,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（95）のに質が低め（選定65）。安さの理由を確認"
+   "t": "バリュートラップ注意：買い時が高い（91）のに質が低め（選定66）。安さの理由を確認"
   }
  ],
  "review": [],
  "kind": "fin",
- "_generated_at": "2026-12-17T22:19:52"
+ "_generated_at": "2026-12-18T21:54:53"
 }

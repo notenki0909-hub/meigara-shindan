@@ -1,8 +1,8 @@
 {
  "code": "4182",
  "name": "三菱瓦斯化学",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T21:49:33",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T21:32:30",
  "jp_sector": "化学",
  "industry": "Specialty Chemicals",
  "is_simple": false,
@@ -16,9 +16,9 @@
  },
  "price": 3102.0,
  "price_date": "2026-12-17",
- "mcap": 604967993344,
+ "mcap": 606138204160,
  "sel_score": 90.1,
- "tim_score": 69.6,
+ "tim_score": 67.1,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア中位（妥当水準）",
  "comment": "選定は上位水準、買い時は中位（妥当水準）。",
@@ -28,9 +28,9 @@
   "高"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
   "業績": 84.4,
@@ -39,15 +39,15 @@
   "配当の持続力": 75.5,
   "配当利回りセオリー": 53.2,
   "利回り水準とChowder": 94.9,
-  "株価バリュエーション": 70.6,
+  "株価バリュエーション": 60.3,
   "金利スプレッド": null
  },
  "div_yield": 3.546099290780142,
  "streak_up": 2,
  "streak_flat": 16,
  "payout_ni": null,
- "payout_state": null,
- "payout_fy": null,
+ "payout_state": "赤字",
+ "payout_fy": "2026年3月期",
  "roe": 4.437,
  "div_policy": null,
  "dgr5": 7.394092378577932,
@@ -55,22 +55,27 @@
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 26.05786473248936,
- "per_vs_sector": 1.3662790104166667,
- "pbr_vs_sector": 0.6859588461538462,
- "per_band_pos": null,
+ "per_vs_sector": 1.3689217708333332,
+ "pbr_vs_sector": 0.6872856923076923,
+ "per_band_pos": 0.0,
  "yield_band_pos": 0.1318528788527714,
  "next_earn": "2027-02-10",
  "earn_disc_date": "2026-11-10",
  "buyback_yen": 7000000.0,
- "total_yield": 3.547256376787504,
+ "total_yield": 3.547254142916496,
  "total_payout": null,
  "interest_coverage": -4.943396226415095,
  "warnings": [
+  "⚠ 直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）",
   "⚠ バリュートラップ注意：PBR 0.89倍（1倍割れ）かつROE -6.2%（5%未満）"
  ],
  "roa": -3.62,
  "leverage": 1.72,
  "insight_flags": [
+  {
+   "k": "payout_loss",
+   "t": "直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）"
+  },
   {
    "k": "trap",
    "t": "バリュートラップ注意：PBR 0.89倍（1倍割れ）かつROE -6.2%（5%未満）"
@@ -78,5 +83,5 @@
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-17T21:49:36"
+ "_generated_at": "2026-12-18T21:32:32"
 }

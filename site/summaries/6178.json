@@ -1,54 +1,54 @@
 {
  "code": "6178",
  "name": "日本郵政",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T22:01:06",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T21:41:00",
  "jp_sector": "銀行業",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
  "sel_dev": {
   "dev": 18,
-  "rank": 38,
+  "rank": 39,
   "n": 38,
   "basis": "業種",
   "name": "銀行業"
  },
  "price": 2186.0,
  "price_date": "2026-12-17",
- "mcap": 5977582600192,
- "sel_score": 41.4,
- "tim_score": 59.3,
+ "mcap": 6015865061376,
+ "sel_score": 41.0,
+ "tim_score": 57.7,
  "sel_label": "選定スコア基準未達",
  "tim_label": "買い時スコア中位（妥当水準）",
  "comment": "選定スコアが基準を大きく下回る水準。",
  "cov_sel": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "配当の持続力": 61.6,
+  "配当の持続力": 68.0,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 49.9,
-  "株価バリュエーション": 107.1,
+  "株価バリュエーション": 100.6,
   "金利スプレッド": null,
-  "金融品質": 32.7
+  "金融品質": 29.5
  },
  "div_yield": 2.7447392497712717,
  "streak_up": 0,
  "streak_flat": 7,
- "payout_ni": null,
+ "payout_ni": 38.71767074492799,
  "payout_state": null,
- "payout_fy": null,
+ "payout_fy": "2026年3月期",
  "roe": 5.390000000000001,
  "div_policy": 106.0,
  "dgr5": 0.0,
@@ -56,29 +56,29 @@
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 0.8448315568862276,
- "pbr_vs_sector": 0.6041493,
- "per_band_pos": null,
+ "per_vs_sector": 0.8502421556886228,
+ "pbr_vs_sector": 0.60801846,
+ "per_band_pos": 0.47886669622506184,
  "yield_band_pos": 0.0,
  "next_earn": "2027-02-12",
  "earn_disc_date": "2026-11-12",
  "buyback_yen": 341499000000.0,
- "total_yield": 8.457734332248778,
+ "total_yield": 8.421379209542733,
  "total_payout": 130.16371383718322,
  "interest_coverage": null,
  "warnings": [
   "銀行・保険・証券は自己資本比率・D/E・ROA・営業CFが構造的に別水準のため財務・CF・業績は参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。買い時は通常どおりの判定です。",
-  "⚠ バリュートラップ注意：PBR 0.60倍（1倍割れ）かつROE 3.9%（5%未満）"
+  "⚠ バリュートラップ注意：PBR 0.61倍（1倍割れ）かつROE 3.9%（5%未満）"
  ],
  "roa": 0.13,
  "leverage": 29.84,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：PBR 0.60倍（1倍割れ）かつROE 3.9%（5%未満）"
+   "t": "バリュートラップ注意：PBR 0.61倍（1倍割れ）かつROE 3.9%（5%未満）"
   }
  ],
  "review": [],
  "kind": "fin",
- "_generated_at": "2026-12-17T22:01:09"
+ "_generated_at": "2026-12-18T21:41:02"
 }

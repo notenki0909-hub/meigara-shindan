@@ -1,8 +1,8 @@
 {
  "code": "4027",
  "name": "テイカ",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T21:48:05",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T21:31:25",
  "jp_sector": "化学",
  "industry": "Specialty Chemicals",
  "is_simple": false,
@@ -16,9 +16,9 @@
  },
  "price": 2446.0,
  "price_date": "2026-12-17",
- "mcap": 54174171136,
+ "mcap": 54129872896,
  "sel_score": 72.5,
- "tim_score": 98.0,
+ "tim_score": 96.1,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
@@ -28,9 +28,9 @@
   "中"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
   "業績": 64.7,
@@ -39,15 +39,15 @@
   "配当の持続力": 55.8,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 107.4,
-  "株価バリュエーション": 64.1,
+  "株価バリュエーション": 56.1,
   "金利スプレッド": null
  },
  "div_yield": 4.497138184791496,
  "streak_up": 1,
  "streak_flat": 5,
  "payout_ni": null,
- "payout_state": null,
- "payout_fy": null,
+ "payout_state": "赤字",
+ "payout_fy": "2026年3月期",
  "roe": 0.992,
  "div_policy": null,
  "dgr5": 10.756634324829006,
@@ -55,9 +55,9 @@
  "ocf_positive": 1,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 5.2795625,
- "pbr_vs_sector": 0.6722135384615384,
- "per_band_pos": null,
+ "per_vs_sector": 5.277432291666667,
+ "pbr_vs_sector": 0.6716638769230769,
+ "per_band_pos": 0.0,
  "yield_band_pos": 1.0,
  "next_earn": null,
  "earn_disc_date": null,
@@ -66,11 +66,16 @@
  "total_payout": null,
  "interest_coverage": -5.838028169014085,
  "warnings": [
+  "⚠ 直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）",
   "⚠ バリュートラップ注意：PBR 0.87倍（1倍割れ）かつROE -1.4%（5%未満）"
  ],
  "roa": -0.99,
  "leverage": 1.45,
  "insight_flags": [
+  {
+   "k": "payout_loss",
+   "t": "直近の決算期（2026年3月期）は純損失（赤字）のため、配当性向は算出していません（配当は利益で賄えていません）"
+  },
   {
    "k": "trap",
    "t": "バリュートラップ注意：PBR 0.87倍（1倍割れ）かつROE -1.4%（5%未満）"
@@ -78,5 +83,5 @@
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-17T21:48:08"
+ "_generated_at": "2026-12-18T21:31:26"
 }

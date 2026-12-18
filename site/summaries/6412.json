@@ -1,82 +1,82 @@
 {
  "code": "6412",
  "name": "平和",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T22:03:26",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T21:42:42",
  "jp_sector": "その他製品",
  "industry": "Leisure",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 24,
-  "rank": 35,
+  "dev": 19,
+  "rank": 36,
   "n": 35,
   "basis": "業種",
   "name": "その他製品"
  },
- "price": 1928.0,
- "price_date": "2026-12-17",
- "mcap": 190152720384,
- "sel_score": 71.3,
- "tim_score": 87.6,
- "sel_label": "選定スコア中位（一部に弱点）",
+ "price": 1953.0,
+ "price_date": "2026-12-18",
+ "mcap": 192618397696,
+ "sel_score": 67.2,
+ "tim_score": 80.0,
+ "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
+ "comment": "買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
  "cov_sel": [
-  14,
+  16,
   16,
   "高"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
-  "業績": 106.1,
+  "業績": 87.4,
   "財務": 38.0,
   "キャッシュフロー": 95.0,
-  "配当の持続力": 56.8,
-  "配当利回りセオリー": 94.8,
-  "利回り水準とChowder": 62.9,
-  "株価バリュエーション": 103.6,
+  "配当の持続力": 60.7,
+  "配当利回りセオリー": 90.1,
+  "利回り水準とChowder": 62.5,
+  "株価バリュエーション": 81.8,
   "金利スプレッド": null
  },
- "div_yield": 4.149377593360995,
+ "div_yield": 4.09626216077829,
  "streak_up": 0,
  "streak_flat": 20,
- "payout_ni": null,
+ "payout_ni": 67.60753824051382,
  "payout_state": null,
- "payout_fy": null,
+ "payout_fy": "2026年3月期",
  "roe": 4.204,
  "div_policy": null,
  "dgr5": 0.0,
- "chowder": 4.149377593360995,
+ "chowder": 4.09626216077829,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 81.30475110790478,
- "per_vs_sector": 0.9670296774193547,
- "pbr_vs_sector": 0.5001096666666667,
- "per_band_pos": null,
- "yield_band_pos": 0.547963767530682,
+ "per_vs_sector": 0.9795689247311828,
+ "pbr_vs_sector": 0.5065944666666666,
+ "per_band_pos": 0.0,
+ "yield_band_pos": 0.500588913287174,
  "next_earn": "2027-02-09",
  "earn_disc_date": "2024-02-08",
  "buyback_yen": 0.0,
- "total_yield": 4.149377593360995,
+ "total_yield": 4.09626216077829,
  "total_payout": 67.43887844075911,
  "interest_coverage": 4.286839255832267,
  "warnings": [
-  "⚠ バリュートラップ注意：PBR 0.75倍（1倍割れ）かつROE 4.7%（5%未満）"
+  "⚠ バリュートラップ注意：買い時が高い（80）のに質が低め（選定67）。安さの理由を確認"
  ],
  "roa": 1.09,
  "leverage": 4.33,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：PBR 0.75倍（1倍割れ）かつROE 4.7%（5%未満）"
+   "t": "バリュートラップ注意：買い時が高い（80）のに質が低め（選定67）。安さの理由を確認"
   }
  ],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-17T22:03:29"
+ "_generated_at": "2026-12-18T21:42:44"
 }

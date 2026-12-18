@@ -1,29 +1,29 @@
 {
  "code": "3193",
  "name": "エターナルホスピタリティグループ",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T22:31:17",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T22:03:25",
  "jp_sector": "サービス業",
  "industry": "Restaurants",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 48,
-  "rank": 28,
+  "dev": 51,
+  "rank": 20,
   "n": 40,
   "basis": "業種",
   "name": "サービス業"
  },
  "price": 1122.0,
- "price_date": "2026-12-17",
- "mcap": 25887420416,
- "sel_score": 93.5,
- "tim_score": 91.4,
+ "price_date": "2026-12-18",
+ "mcap": 12943710208,
+ "sel_score": 95.8,
+ "tim_score": 80.9,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "選定・買い時とも上位水準。",
  "cov_sel": [
-  14,
+  16,
   16,
   "高"
  ],
@@ -33,21 +33,21 @@
   "中"
  ],
  "groups": {
-  "業績": 109.8,
+  "業績": 109.9,
   "財務": 107.6,
   "キャッシュフロー": 103.3,
-  "配当の持続力": 60.6,
+  "配当の持続力": 68.5,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 85.7,
-  "株価バリュエーション": 62.8,
+  "株価バリュエーション": 20.0,
   "金利スプレッド": null
  },
  "div_yield": 2.049910873440285,
  "streak_up": 0,
  "streak_flat": 4,
- "payout_ni": null,
+ "payout_ni": 40.25905828811482,
  "payout_state": null,
- "payout_fy": null,
+ "payout_fy": "2026年7月期",
  "roe": 6.043,
  "div_policy": null,
  "dgr5": 41.88404747480776,
@@ -55,14 +55,14 @@
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 26.949415569720607,
- "per_vs_sector": null,
- "pbr_vs_sector": 1.3716636666666666,
+ "per_vs_sector": 2.0602278,
+ "pbr_vs_sector": null,
  "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": null,
  "earn_disc_date": null,
  "buyback_yen": 32000.0,
- "total_yield": 2.0500344856020445,
+ "total_yield": 2.0501580977638043,
  "total_payout": 40.56813767737707,
  "interest_coverage": 66.43475755114872,
  "warnings": [],
@@ -71,19 +71,16 @@
  "insight_flags": [],
  "review": [
   {
-   "k": "per",
-   "where": "PER（Yahoo表示 41.2倍）",
-   "why": "直近4四半期の純利益（13.2億円）から求めたPERは19.6倍で、Yahoo表示と2.1倍ずれています。Yahooの1株利益に誤りがある可能性があるため、PER（業種比・過去レンジ内の位置・益回り）を採点から外しています",
-   "how": "IR BANK（irbank.net/3193/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認し、Yahooの値が誤りならそのまま「―」、Yahooが正しければ報告（基準の見直し）",
+   "k": "pbr",
+   "where": "PBR（Yahoo表示 2.47倍）",
+   "why": "株価÷（純資産÷発行済株式数）で求めたPBRは1.22倍で、Yahoo表示と0.49倍ずれています。どちらが正しいか機械では決められないため、PBR（業種比）を採点から外しています",
+   "how": "IR BANK（irbank.net/3193/results）の1株純資産（BPS）で、株価÷BPSを計算して確認",
    "keys": [
-    "per_vs_sector",
-    "per_band_pos"
+    "pbr_vs_sector"
    ],
-   "names": [
-    "益回り（1÷PER）"
-   ]
+   "names": []
   }
  ],
  "kind": "gen",
- "_generated_at": "2026-12-17T22:31:20"
+ "_generated_at": "2026-12-18T22:03:27"
 }
