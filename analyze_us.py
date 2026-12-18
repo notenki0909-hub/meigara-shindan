@@ -300,7 +300,7 @@ def raw_reit_quality_us(yd, info):
     da = analyze.row(isr, "Reconciled Depreciation",
                      "Depreciation And Amortization In Income Statement") or []
     gain = analyze.row(isr, "Gain On Sale Of Business", "Gain On Sale Of Security") or []
-    rev = analyze.row(isr, "Total Revenue") or []
+    rev = analyze.row(isr, "Total Revenue", "Operating Revenue") or []     # Yahooが「Total Revenue」の行を返さなくなった（2026-12）ため、無いときは同じ値の「Operating Revenue」で代用
     ie = analyze.row(isr, "Interest Expense", "Interest Expense Non Operating") or []
 
     n = max(len(ni), len(da), len(gain))
@@ -615,7 +615,7 @@ def build_metrics_us(yd, sec_avg, is_simple, gics_sector, rate_sensitive, ust_10
         c = cagr(xs[-1], xs[0], len(xs) - 1)
         M["業績"].append({"name": "EPS（推移／年率）", "v": c,
                           "disp": " ← ".join(f"${fmt_num(x, 2)}" for x in eps if x is not None)[:120],
-                          "ref": f"年率 {fmt_pct(c)}（直近{len(xs)}期のデータから算出）", "key": "eps_cagr",
+                          "ref": f"年率 {fmt_pct(c)}（直近{len(xs)}期のデータから算出）" + ("。Yahoo Financeに1株利益の行が無いため、純利益÷株式数で求めた概算（決算書の値と数%ずれることがあります）" if yd.get("eps_filled") else ""), "key": "eps_cagr",
                           "series": spairs(eps, is_years), "series_kind": "eps_usd"})
     else:
         M["業績"].append({"name": "EPS（推移／年率）", "v": None, "disp": "―", "ref": "データ不足", "key": "eps_cagr"})
@@ -1804,6 +1804,10 @@ def generate_us(ticker, cfg=None, log=None):
         res["error"] = f"fetch failed: {e}"
         return res
     analyze.apply_split_day_fix(yd)
+    try:
+        analyze.fill_missing_eps(yd)      # Yahooが1株利益の行を返さないとき、純利益÷株式数で補う（2026-12〜）
+    except Exception:
+        pass
     info = yd.get("info") or {}
     if not info and yd.get("price") is None:
         res["error"] = "データなし（ティッカーを確認。米国上場銘柄のみ対応）"

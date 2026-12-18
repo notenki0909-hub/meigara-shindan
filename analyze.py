@@ -1527,7 +1527,7 @@ def build_metrics(yd, irbank, sec_avg, is_simple, jp_sector, rate_sensitive, jgb
         c = cagr(xs[-1], xs[0], len(xs) - 1)
         M["業績"].append({"name": "EPS（推移／年率）", "v": c,
                           "disp": " ← ".join(fmt_num(x, 1) + "円" for x in eps if x is not None)[:120],
-                          "ref": f"年率 {fmt_pct(c)}（直近{len(xs)}期のデータから算出）", "key": "eps_cagr",
+                          "ref": f"年率 {fmt_pct(c)}（直近{len(xs)}期のデータから算出）" + ("。Yahoo Financeに1株利益の行が無いため、純利益÷株式数で求めた概算（決算短信の値と数%ずれることがあります）" if yd.get("eps_filled") else ""), "key": "eps_cagr",
                           "series": series_pairs(eps, is_years), "series_kind": "eps"})
     else:
         M["業績"].append({"name": "EPS（推移／年率）", "v": None, "disp": "―", "ref": "データ不足", "key": "eps_cagr"})
@@ -1988,6 +1988,8 @@ def build_metrics(yd, irbank, sec_avg, is_simple, jp_sector, rate_sensitive, jgb
         else:
             p_disp = "―"
             p_ref = pn_txt + f"／{payout_why or '決算期ごとの1株配当と1株利益から算出できなかったため'}、算出せず採点から外しています"
+        if yd.get("eps_filled") and is_num(payout_ni) and payout_src != "calc":
+            p_ref += "（Yahoo Financeに1株利益の行が無いため、1株利益は純利益÷株式数で求めた概算。決算短信の値と数%ずれることがあり、ラインの近くでは判定が変わりうる）"
     else:
         p_disp = fmt_pct(payout_ni)
         p_ref = pn_txt + "／80%超は警戒。推移＝各期の1株配当÷EPS（行の値は予想/直近12ヶ月ベース）"
@@ -4322,6 +4324,60 @@ def load_config(force=False):
     return _CFG_CACHE
 
 
+def fill_missing_eps(yd):
+    """Yahooの年次の1株利益（Basic EPS・Diluted EPS）の行が丸ごと欠けているとき、純利益÷平均株式数で補う（yd を直接書き換え、補ったら True）。
+    【背景 2026-12】Yahooは12月上旬から、年次の損益計算書の1株利益・平均株式数の行を、日米の多くの銘柄で返さなくなった。
+    そのままだと「EPS（推移／年率）」が不採点になり、日本株では配当性向（年間配当÷EPS）も算出できず、カバレッジが下がる。
+    補い方：1株利益(年) ＝ 純利益（親会社帰属）÷ 株式数。株式数は貸借対照表の期末の発行済株式数（自己株式を除く Ordinary Shares Number）の
+    「その年末と前年末の平均」（前年末が無ければその年末）。Yahooの株式数は株式分割を反映済みなので分割の補正はしない。
+    決算短信のEPSとの差は数%（加重平均株式数と期末株式数の違い）。補ったのは「Basic EPS」の行だけ（平均株式数の行は足さない
+    ＝1株利益の整合チェックなど、平均株式数を使う他の処理には影響させない）。
+    期末の株式数が時価総額÷株価と大きくずれる銘柄（株式の種類が複数ある会社など）や、株式数がでたらめな年は補わない
+    （誤った値を入れるより欠損のままにする）。補った場合は yd["eps_filled"]=True を付ける（表示で「概算」と明記する用）。
+    10年保有側は analyze_long._fill_missing_eps で同じ考え方を独自に持つ（共有しない）。"""
+    isr = yd.get("is_rows") or {}
+    years = list(yd.get("is_years") or [])
+    if not years:
+        return False
+    for lb in ("Basic EPS", "Diluted EPS"):
+        cur = isr.get(lb)
+        if cur and len([x for x in cur if is_num(x)]) >= 2:
+            return False                           # Yahooに1株利益がある＝補わない
+    ni = row(isr, "Net Income Common Stockholders", "Net Income")
+    bsr, bsy = yd.get("bs_rows") or {}, list(yd.get("bs_years") or [])
+    sh = bsr.get("Ordinary Shares Number")
+    if not (ni and sh and len(ni) == len(years) and len(sh) == len(bsy)):
+        return False
+    shy = {y: v for y, v in zip(bsy, sh) if is_num(v) and v > 0}
+    info = yd.get("info") or {}
+    mc, pr = info.get("marketCap"), yd.get("price")
+    if is_num(mc) and mc > 0 and is_num(pr) and pr > 0 and years[0] in shy:
+        if not (0.7 <= shy[years[0]] / (mc / pr) <= 1.4):
+            return False
+    if years[0] not in shy:
+        return False
+    base = shy[years[0]]
+
+    def _okshare(v):
+        return is_num(v) and 0.4 <= v / base <= 2.5
+    eps = []
+    for y, n in zip(years, ni):
+        s1, s0 = shy.get(y), shy.get(y - 1)
+        if not (is_num(n) and _okshare(s1)):
+            eps.append(None)
+            continue
+        if not _okshare(s0):
+            s0 = None
+        eps.append(n / ((s1 + s0) / 2.0 if s0 else s1))
+    if len([x for x in eps if is_num(x)]) < 2:
+        return False
+    isr2 = dict(isr)
+    isr2["Basic EPS"] = eps
+    yd["is_rows"] = isr2
+    yd["eps_filled"] = True
+    return True
+
+
 def generate(code, name=None, cost=None, jgb=None, use_irbank=False, cfg=None, log=None):
     """証券コード1つを診断して {code,name,ok,error,html,md,summary} を返す。
     ファイル書き出し・print はしない。summary はランキング集計用のフラット辞書。
@@ -4345,6 +4401,10 @@ def generate(code, name=None, cost=None, jgb=None, use_irbank=False, cfg=None, l
         res["error"] = f"取得失敗: {e}"
         return res
     apply_split_day_fix(yd)
+    try:
+        fill_missing_eps(yd)          # Yahooが1株利益の行を返さないとき、純利益÷株式数で補う（2026-12〜）
+    except Exception:
+        pass
     info = yd.get("info") or {}
     if not info and yd.get("price") is None:
         res["error"] = "データ取得できず（コード確認。日本株のみ）"
