@@ -1,29 +1,29 @@
 {
  "code": "TMP",
  "name": "Tompkins Financial Corporation",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T02:28:22",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T01:37:19",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
  "price": 84.95999908447266,
  "price_date": "2026-12-16",
- "mcap": 1219214080,
- "sel_score": 64.5,
- "tim_score": 91.0,
- "sel_label": "選定スコア下位（質に不安）",
+ "mcap": 1218640128,
+ "sel_score": 73.3,
+ "tim_score": 90.8,
+ "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定スコアが基準未達の水準。",
+ "comment": "選定・買い時とも中位水準。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
   "業績": null,
@@ -32,12 +32,12 @@
   "配当の持続力": 92.6,
   "配当利回りセオリー": 85.8,
   "利回り水準とChowder": 83.5,
-  "株価バリュエーション": 110.0,
+  "株価バリュエーション": 108.9,
   "金利スプレッド": null,
-  "金融品質": 52.5
+  "金融品質": 65.0
  },
  "div_yield": 3.4839925045867512,
- "total_yield": 3.6193255873542993,
+ "total_yield": 3.619389326182306,
  "streak_up": 3,
  "streak_flat": 36,
  "payout_ni": 21.38,
@@ -48,26 +48,20 @@
  "fcf_positive": 1,
  "fcf_payout": 112.96754202009454,
  "interest_coverage": null,
- "per_vs_sector": 0.3957278439306358,
- "pbr_vs_sector": 0.51896644,
- "per_band_pos": null,
+ "per_vs_sector": 0.3901963583815029,
+ "pbr_vs_sector": 0.51872212,
+ "per_band_pos": 0.8727696071242254,
  "yield_band_pos": 0.4577976516776863,
  "next_earn": "2027-01-29",
  "earn_disc_date": "2026-10-23",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。",
-  "⚠ バリュートラップ注意：買い時が高い（91）のに質が低め（選定64）。安さの理由を確認"
+  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
  ],
  "roa": 1.86,
  "leverage": 9.24,
- "insight_flags": [
-  {
-   "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（91）のに質が低め（選定64）。安さの理由を確認"
-  }
- ],
+ "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-17T02:28:23"
+ "_generated_at": "2026-12-18T01:37:21"
 }

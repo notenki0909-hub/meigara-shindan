@@ -1,73 +1,67 @@
 {
  "code": "CFG",
  "name": "Citizens Financial Group, Inc.",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T02:05:37",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T01:14:48",
  "gics_sector": "Financials",
  "industry": "Banks - Regional",
  "is_simple": true,
  "is_reit": false,
- "price": 52.7599983215332,
- "price_date": "2026-12-15",
- "mcap": 22372438016,
- "sel_score": 67.6,
- "tim_score": 80.8,
- "sel_label": "選定スコア下位（質に不安）",
+ "price": 53.369998931884766,
+ "price_date": "2026-12-16",
+ "mcap": 22854514688,
+ "sel_score": 69.1,
+ "tim_score": 78.8,
+ "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア下位（やや割高水準）",
- "comment": "選定・買い時とも下位水準。",
+ "comment": "選定は中位、買い時は下位（やや割高水準）。",
  "cov_sel": [
   6,
   6,
   "高"
  ],
  "cov_tim": [
-  5,
   6,
-  "中"
+  6,
+  "高"
  ],
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
   "配当の持続力": 82.0,
-  "配当利回りセオリー": 64.1,
-  "利回り水準とChowder": 83.0,
-  "株価バリュエーション": 110.0,
+  "配当利回りセオリー": 61.8,
+  "利回り水準とChowder": 82.6,
+  "株価バリュエーション": 106.3,
   "金利スプレッド": null,
-  "金融品質": 61.4
+  "金融品質": 63.5
  },
- "div_yield": 3.9423807167770115,
- "total_yield": 8.412166259527579,
+ "div_yield": 3.8973206700915792,
+ "total_yield": 8.272823775939898,
  "streak_up": 2,
  "streak_flat": 12,
  "payout_ni": 37.169999999999995,
  "roe": 8.895999999999999,
- "chowder": 7.964524656120293,
+ "chowder": 7.91946460943486,
  "dgr5": 4.022143939343281,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 43.59351988217968,
  "interest_coverage": null,
- "per_vs_sector": 0.6232264739884392,
- "pbr_vs_sector": 0.391785504,
- "per_band_pos": null,
- "yield_band_pos": 0.2409613343550798,
+ "per_vs_sector": 0.6366556069364161,
+ "pbr_vs_sector": 0.4002276,
+ "per_band_pos": 0.5883967344098102,
+ "yield_band_pos": 0.21841369705419267,
  "next_earn": "2027-01-15",
  "earn_disc_date": "2026-10-16",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。",
-  "⚠ バリュートラップ注意：買い時が高い（81）のに質が低め（選定68）。安さの理由を確認"
+  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
  ],
  "roa": 0.81,
  "leverage": 8.6,
- "insight_flags": [
-  {
-   "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（81）のに質が低め（選定68）。安さの理由を確認"
-  }
- ],
+ "insight_flags": [],
  "kind": "fin",
- "_generated_at": "2026-12-17T02:05:39"
+ "_generated_at": "2026-12-18T01:14:49"
 }

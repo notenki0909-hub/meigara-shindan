@@ -1,20 +1,20 @@
 {
  "code": "KRG",
  "name": "Kite Realty Group Trust",
- "asof": "2026-12-17",
- "data_fetched_at": "2026-12-17T02:16:26",
+ "asof": "2026-12-18",
+ "data_fetched_at": "2026-12-18T01:25:32",
  "gics_sector": "Real Estate",
  "industry": "REIT - Retail",
  "is_simple": true,
  "is_reit": true,
- "price": 23.989999771118164,
- "price_date": "2026-12-15",
- "mcap": 4846063104,
- "sel_score": 69.0,
+ "price": 23.84000015258789,
+ "price_date": "2026-12-16",
+ "mcap": 4896881664,
+ "sel_score": 67.7,
  "tim_score": 109.0,
- "sel_label": "選定スコア中位（一部に弱点）",
+ "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
+ "comment": "買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
  "cov_sel": [
   6,
   6,
@@ -33,23 +33,23 @@
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 110.0,
   "株価バリュエーション": 110.0,
-  "金利スプレッド": 104.2,
-  "REIT品質": 59.9
+  "金利スプレッド": 104.4,
+  "REIT品質": 58.1
  },
- "div_yield": 4.835348107825067,
- "total_yield": 9.979771419073801,
+ "div_yield": 4.8657717809371706,
+ "total_yield": 9.956807609570173,
  "streak_up": 6,
  "streak_flat": 6,
  "payout_ni": 70.809996,
  "roe": 11.343,
- "chowder": 18.760684546559148,
+ "chowder": 18.79110821967125,
  "dgr5": 13.925336438734082,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 85.16967160566749,
  "interest_coverage": 3.308054941656547,
- "per_vs_sector": 0.3467787587822014,
- "pbr_vs_sector": 0.5736009,
+ "per_vs_sector": 0.3504152927400468,
+ "pbr_vs_sector": 0.579616,
  "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-02-16",
@@ -57,11 +57,17 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "REITは業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「REIT品質」スコア（FFO成長率・増収率・FFOの安定度・利払い余裕度）を銘柄選定に使用しています。NAV倍率・LTV・分配金の内訳等は本ツールでは評価できないため、あくまで参考程度にご利用ください。"
+  "REITは業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「REIT品質」スコア（FFO成長率・増収率・FFOの安定度・利払い余裕度）を銘柄選定に使用しています。NAV倍率・LTV・分配金の内訳等は本ツールでは評価できないため、あくまで参考程度にご利用ください。",
+  "⚠ バリュートラップ注意：買い時が高い（109）のに質が低め（選定68）。安さの理由を確認"
  ],
  "roa": 4.48,
  "leverage": 2.17,
- "insight_flags": [],
+ "insight_flags": [
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：買い時が高い（109）のに質が低め（選定68）。安さの理由を確認"
+  }
+ ],
  "kind": "fin",
- "_generated_at": "2026-12-17T02:16:28"
+ "_generated_at": "2026-12-18T01:25:33"
 }
