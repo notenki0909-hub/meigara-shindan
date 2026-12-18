@@ -5,15 +5,15 @@
  "gics_sector": null,
  "is_simple": true,
  "is_reit": false,
- "price": 2692.5,
- "price_date": "2026-12-17",
- "mcap": 372882341888,
- "q_score": 65.7,
+ "price": 2718.0,
+ "price_date": "2026-12-18",
+ "mcap": 376413814784,
+ "q_score": 72.1,
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "金融品質": 65.7,
+  "金融品質": 72.1,
   "REIT品質": null
  },
  "is_fin_simple": true,
@@ -21,39 +21,37 @@
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
- "q_cov": "中",
- "bt_score": 107.5,
+ "q_cov": "高",
+ "bt_score": 107.2,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 109.2,
-  "pbr_cheap": 105.8
+  "per_cheap": 108.9,
+  "pbr_cheap": 105.4
  },
  "ev_ebit": null,
  "fcf_yield": null,
  "per_band_pos": null,
- "pbr_band_pos": 0.8026047041660731,
+ "pbr_band_pos": 0.7749820573669003,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.7200550898203593,
- "pbr_vs_sector": 0.7370614,
+ "per_vs_sector": 0.7268745508982036,
+ "pbr_vs_sector": 0.7440419,
  "price_chg": {
-  "d": 1.0698198198198172,
-  "w": -6.16832200731835,
-  "m": -15.250236071765821,
-  "3m": -22.114550188024296,
-  "6m": -1.8946984878848605,
-  "9m": 4.400930593253194,
-  "y": 12.656903765690375
+  "d": 0.9470752089136392,
+  "w": -1.343012704174229,
+  "m": -13.878326996197721,
+  "3m": -23.30699774266366,
+  "6m": -2.5981006987994992,
+  "9m": 5.491946438967599,
+  "y": 12.686567164179108
  },
- "div_yield": 3.602599814298978,
- "implied_fcf_growth": -0.2088,
+ "div_yield": 3.568800588668138,
+ "implied_fcf_growth": -0.207,
  "insight": {
   "flags": {
    "cutoff": [],
-   "value_trap": [
-    "買い時スコアは高い（割安圏）が、品質スコアは低め。安い理由がある可能性（バリュートラップ）"
-   ]
+   "value_trap": []
   },
   "raw": {
    "roe": 5.355866658610121,
@@ -63,7 +61,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-17T22:50:39Z"
+  "fetched": "2026-12-18T22:22:32Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -94,5 +92,5 @@
   "fcf_positive": 1,
   "fcf_payout": 9.713469791483863
  },
- "_generated_at": "2026-12-17T22:50:41"
+ "_generated_at": "2026-12-18T22:22:34"
 }

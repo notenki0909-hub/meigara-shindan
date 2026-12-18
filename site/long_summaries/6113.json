@@ -7,10 +7,10 @@
  "is_reit": false,
  "price": 2474.5,
  "price_date": "2026-12-17",
- "mcap": 736611270656,
- "q_score": 103.9,
+ "mcap": 741969559552,
+ "q_score": 102.1,
  "groups": {
-  "業績": 100.63295570618907,
+  "業績": 96.21398838154433,
   "財務": 107.55315084887829,
   "キャッシュフロー": 103.24905890498265,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 88.3,
+ "bt_score": 81.0,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 75.92557936650249,
-  "fcf_yield": 101.93196598654534,
-  "per_cheap": 102.7,
-  "pbr_cheap": 72.5
+  "ev_ebit_vs_sector": 78.5135947997494,
+  "fcf_yield": 101.77357969117749,
+  "per_cheap": 71.2,
+  "pbr_cheap": 72.4
  },
- "ev_ebit": 14.817296992187151,
- "fcf_yield": 6.579589795963601,
- "per_band_pos": null,
+ "ev_ebit": 14.936906994776553,
+ "fcf_yield": 6.532073907353246,
+ "per_band_pos": 0.0,
  "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.0606511805431031,
- "per_vs_sector": 0.8823823376623376,
- "pbr_vs_sector": 0.8000856111111111,
+ "ev_ebit_vs_sector": 1.0380060455021927,
+ "per_vs_sector": 0.8888741558441559,
+ "pbr_vs_sector": 0.8059055555555555,
  "price_chg": {
   "d": 3.861490031479531,
   "w": 2.336641852770893,
@@ -47,7 +47,7 @@
   "y": 34.85013623978202
  },
  "div_yield": 2.5863810870883004,
- "implied_fcf_growth": 0.0396,
+ "implied_fcf_growth": 0.0406,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -63,13 +63,31 @@
    "shares_chg_pct": -10.678310565258542
   }
  },
+ "data_notice": [
+  {
+   "tier": "confirmed",
+   "k": "eps",
+   "where": "EPS（1株利益）の推移",
+   "why": "最新期の1株利益が、前の年と同じ値です（更新遅れの疑い）。EPSの成長率が、実際より低く（または高く）計算されている可能性があります",
+   "how": "IR BANK（irbank.net/6113/results）の最新期のEPSと、決算短信の1株当たり当期純利益を、Yahooの値と比べる",
+   "confirm": {
+    "status": "error",
+    "note": "Yahooの2026/03期のEPS 98.72円は、前の年（2025/03期）と同じ値で誤り（更新遅れ）。決算短信（2026年3月期）は、2026/03期 96.67円、2025/03期 98.72円。前の年の98.72円は短信と一致。最新期を96.67円に直す。（PERは、Yahooの直近12か月の1株利益121.39円が、短信で求めた124.69円［96.67−31.02＋59.04］とほぼ一致するため、問題なし）",
+    "date": "2026-11-24",
+    "replaced": "1株利益を、確認した値に置き換えて採点（最新期 96.67円）"
+   }
+  }
+ ],
+ "data_fix": {
+  "eps": "1株利益を、確認した値に置き換えて採点（最新期 96.67円）"
+ },
  "data_asof": {
-  "fetched": "2026-12-17T22:00:36Z"
+  "fetched": "2026-12-18T21:40:38Z"
  },
  "etf_top": null,
  "metric_scores": {
   "rev_cagr": 103.49832161604044,
-  "eps_cagr": null,
+  "eps_cagr": 82.9570864076101,
   "op_margin": 100.40423255260968,
   "earnings_stability": 97.99631294991705,
   "equity_ratio": 110.0,
@@ -83,7 +101,7 @@
  },
  "metric_raw": {
   "rev_cagr": 6.148489454436401,
-  "eps_cagr": null,
+  "eps_cagr": -0.538946917526717,
   "op_margin": 10.242539531565807,
   "earnings_stability": 0.8684787994620231,
   "equity_ratio": 69.35121854556805,
@@ -95,5 +113,5 @@
   "fcf_positive": 1,
   "fcf_payout": 40.75846985515619
  },
- "_generated_at": "2026-12-17T22:43:08"
+ "_generated_at": "2026-12-18T22:14:55"
 }

@@ -1,16 +1,16 @@
 {
  "code": "2914",
  "name": "日本たばこ産業",
- "jp_sector": "食料品",
+ "jp_sector": "サービス業",
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 5960.0,
- "price_date": "2026-12-17",
- "mcap": 10581561049088,
- "q_score": 90.4,
+ "price": 5950.0,
+ "price_date": "2026-12-18",
+ "mcap": null,
+ "q_score": 92.3,
  "groups": {
-  "業績": 80.94667340982424,
+  "業績": 85.57837239160513,
   "財務": 102.7432332172389,
   "キャッシュフロー": 86.0116333810422,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 74.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 101.62554043957874,
-  "fcf_yield": 64.31230242476805,
-  "per_cheap": 103.1,
-  "pbr_cheap": 30.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 13.387630708296875,
- "fcf_yield": 3.323422681857604,
+ "ev_ebit": null,
+ "fcf_yield": null,
  "per_band_pos": null,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 0.7931060846147439,
- "per_vs_sector": 0.87231425,
- "pbr_vs_sector": 2.1397920833333335,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.9656107064204722,
-  "w": -2.1346469622331665,
-  "m": 0.1680672268907557,
-  "3m": -10.951740624533091,
-  "6m": -3.513032216286227,
-  "9m": 3.7785129723141297,
-  "y": 2.5111799105607124
+  "d": -0.1677852348993314,
+  "w": -2.2185702547247277,
+  "m": -0.601403274306711,
+  "3m": -12.021292325890876,
+  "6m": -1.976935749588138,
+  "9m": 2.798894263994467,
+  "y": 3.1374588316865903
  },
- "div_yield": 4.4630872483221475,
- "implied_fcf_growth": 0.1326,
+ "div_yield": 4.470588235294118,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,12 +64,12 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-17T22:33:35Z"
+  "fetched": "2026-12-18T22:05:15Z"
  },
  "etf_top": null,
  "metric_scores": {
   "rev_cagr": 106.96741516487647,
-  "eps_cagr": null,
+  "eps_cagr": 99.47346933694777,
   "op_margin": 110.0,
   "earnings_stability": 25.872605064596257,
   "equity_ratio": 105.69518547200619,
@@ -83,7 +83,7 @@
  },
  "metric_raw": {
   "rev_cagr": 9.270673648388827,
-  "eps_cagr": null,
+  "eps_cagr": 4.828877534508025,
   "op_margin": 24.619002645865024,
   "earnings_stability": 0.4537674791214285,
   "equity_ratio": 48.542778208009274,
@@ -95,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 101.47382489265505
  },
- "_generated_at": "2026-12-17T22:36:24"
+ "_generated_at": "2026-12-18T22:08:13"
 }
