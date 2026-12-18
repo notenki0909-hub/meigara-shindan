@@ -7,13 +7,13 @@
  "is_reit": false,
  "price": 275.1499938964844,
  "price_date": "2026-12-16",
- "mcap": 70552584192,
- "q_score": 70.1,
+ "mcap": 70591045632,
+ "q_score": 86.9,
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "金融品質": 70.1,
+  "金融品質": 86.9,
   "REIT品質": null
  },
  "is_fin_simple": true,
@@ -21,22 +21,22 @@
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
- "q_cov": "低",
- "bt_score": 58.1,
+ "q_cov": "高",
+ "bt_score": 76.1,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 20.0,
+  "per_cheap": 55.9,
   "pbr_cheap": 96.3
  },
  "ev_ebit": null,
  "fcf_yield": null,
- "per_band_pos": null,
+ "per_band_pos": 0.5178939398093612,
  "pbr_band_pos": 1.0,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 2.4281868786127165,
- "pbr_vs_sector": 1.1739482799999998,
+ "per_vs_sector": 2.429510578034682,
+ "pbr_vs_sector": 1.1745882,
  "price_chg": {
   "d": -0.09803918309693183,
   "w": -3.0308391554240033,
@@ -47,7 +47,7 @@
   "y": 7.400753844566799
  },
  "div_yield": 1.0176267716194836,
- "implied_fcf_growth": 0.1698,
+ "implied_fcf_growth": 0.1699,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -61,7 +61,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-17T02:34:29Z"
+  "fetched": "2026-12-18T01:43:40Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -79,9 +79,9 @@
   "fcf_payout": null
  },
  "metric_raw": {
-  "rev_cagr": 17.884775341908686,
-  "eps_cagr": null,
-  "op_margin": 19.67970434246997,
+  "rev_cagr": 17.69991864204932,
+  "eps_cagr": 3.228011545636722,
+  "op_margin": 18.333094247597188,
   "earnings_stability": 1.1158437818705382,
   "equity_ratio": null,
   "de": 0.5782342095107413,
@@ -92,5 +92,5 @@
   "fcf_positive": 1,
   "fcf_payout": 37.36694677871149
  },
- "_generated_at": "2026-12-17T02:34:32"
+ "_generated_at": "2026-12-18T01:43:42"
 }

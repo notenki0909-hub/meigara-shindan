@@ -5,15 +5,15 @@
  "gics_sector": "Financials",
  "is_simple": true,
  "is_reit": false,
- "price": 111.5199966430664,
- "price_date": "2026-12-15",
- "mcap": 55583940608,
- "q_score": 70.1,
+ "price": 112.37999725341797,
+ "price_date": "2026-12-16",
+ "mcap": 56043925504,
+ "q_score": 63.5,
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "金融品質": 70.1,
+  "金融品質": 63.5,
   "REIT品質": null
  },
  "is_fin_simple": true,
@@ -21,33 +21,33 @@
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
- "q_cov": "低",
- "bt_score": 86.2,
+ "q_cov": "高",
+ "bt_score": 71.2,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 99.4,
-  "pbr_cheap": 73.0
+  "per_cheap": 69.5,
+  "pbr_cheap": 72.9
  },
  "ev_ebit": null,
  "fcf_yield": null,
- "per_band_pos": null,
+ "per_band_pos": 0.0,
  "pbr_band_pos": 0.0,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.9538845664739884,
- "pbr_vs_sector": 0.7608666000000001,
+ "per_vs_sector": 0.9561621387283237,
+ "pbr_vs_sector": 0.76716312,
  "price_chg": {
-  "d": -0.5972063319008902,
-  "w": -10.791140918838826,
-  "m": -12.608732771983044,
-  "3m": -4.528722734433577,
-  "6m": -5.016614287819666,
-  "9m": 1.826150530773063,
-  "y": 1.3357506138525377
+  "d": 0.771162693901517,
+  "w": -9.756686457061814,
+  "m": -12.257967171444905,
+  "3m": -3.6192120719793497,
+  "6m": -3.3207163466016154,
+  "9m": 4.132690103914438,
+  "y": 0.7892352048591622
  },
- "div_yield": 2.295552436388245,
- "implied_fcf_growth": 0.0886,
+ "div_yield": 2.2779854623302542,
+ "implied_fcf_growth": 0.0897,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -61,7 +61,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-17T02:01:17Z"
+  "fetched": "2026-12-18T01:10:30Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -79,9 +79,9 @@
   "fcf_payout": null
  },
  "metric_raw": {
-  "rev_cagr": -3.229187547440737,
-  "eps_cagr": null,
-  "op_margin": 27.38692019590896,
+  "rev_cagr": -3.567034105035005,
+  "eps_cagr": -0.5780475956310149,
+  "op_margin": 27.69168026101142,
   "earnings_stability": 0.7186271545207137,
   "equity_ratio": null,
   "de": 0.285147507629705,
@@ -92,5 +92,5 @@
   "fcf_positive": 1,
   "fcf_payout": 46.88845401174168
  },
- "_generated_at": "2026-12-17T02:34:25"
+ "_generated_at": "2026-12-18T01:43:36"
 }
