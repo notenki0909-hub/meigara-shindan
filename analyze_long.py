@@ -563,6 +563,71 @@ def _data_notices(yd, market, code, applied=None):
     return _apply_data_check(out, market, code, applied)
 
 
+def _fill_missing_eps(yd):
+    """Yahooの年次の1株利益（Basic EPS・Diluted EPS）の行が丸ごと欠けているとき、純利益÷平均株式数で補った取得データを返す。
+    返り値: (yd2, filled)。filled＝補ったか（補わなければ yd をそのまま返す）。元の yd は変えない。
+    【背景 2026-12】Yahooは12月上旬から、年次の損益計算書の1株利益・平均株式数の行を、日米の多くの銘柄で返さなくなった
+    （日本株504件中、12/1は1件・12/5〜14は446件・12/18は全件近く）。そのままだと「EPS（推移／年率）」が「データ不足」になり、
+    品質スコアのEPS成長率・PERの自社過去レンジ位置が欠損し、EPSの置き換え登録（data_check_long.json の eps）も効かない。
+    補い方：1株利益(年) ＝ 純利益（親会社帰属）÷ 平均株式数。平均株式数は貸借対照表の期末の発行済株式数（自己株式を除く
+    Ordinary Shares Number）の「その年末と前年末の平均」（前年末が無ければその年末）。Yahooの株式数は株式分割を反映済み
+    （7011・4626・7259で確認）なので分割の補正はしない。決算短信のEPSとの差は数%（4626の2026/03期：補った値216.0円・短信215.92円）。
+    補ったのは「Basic EPS」の行だけ（平均株式数の行は足さない＝1株利益の整合チェックなど他の処理に影響させない）。
+    株式の種類が複数ある会社などで、期末の株式数が時価総額÷株価と大きくずれるときは補わない（誤った値を入れるより欠損のままにする）。"""
+    isr = yd.get("is_rows") or {}
+    years = list(yd.get("is_years") or [])
+    if not years:
+        return yd, False
+    for lb in ("Basic EPS", "Diluted EPS"):
+        cur = isr.get(lb)
+        if cur and len([x for x in cur if LC.is_num(x)]) >= 2:
+            return yd, False                      # Yahooに1株利益がある＝補わない
+    ni = analyze.row(isr, "Net Income Common Stockholders", "Net Income")
+    bsr, bsy = yd.get("bs_rows") or {}, list(yd.get("bs_years") or [])
+    sh = bsr.get("Ordinary Shares Number")
+    if not (ni and sh and len(ni) == len(years) and len(sh) == len(bsy)):
+        return yd, False
+    shy = {y: v for y, v in zip(bsy, sh) if LC.is_num(v) and v > 0}
+    # 最新期末の株式数が、時価総額÷株価（全種類の株式の合計）と大きくずれるときは補わない
+    info = yd.get("info") or {}
+    mc, pr = info.get("marketCap"), yd.get("price")
+    if LC.is_num(mc) and mc > 0 and LC.is_num(pr) and pr > 0 and years[0] in shy:
+        if not (0.7 <= shy[years[0]] / (mc / pr) <= 1.4):
+            return yd, False
+    # Yahooの株式数にはでたらめな値が入る銘柄がある（8303：45株・57株など）。最新期末の株式数と比べて0.4〜2.5倍の外の年は、
+    # 誤った値を入れるより欠損にする（その年の1株利益は補わない。前年末の株式数も同じ条件で、外れていれば平均に使わない）
+    if years[0] not in shy:
+        return yd, False
+    base = shy[years[0]]
+    def _okshare(v):
+        return LC.is_num(v) and 0.4 <= v / base <= 2.5
+    eps = []
+    for y, n in zip(years, ni):
+        s1 = shy.get(y)
+        s0 = shy.get(y - 1)
+        if not (LC.is_num(n) and _okshare(s1)):
+            eps.append(None)
+            continue
+        if not _okshare(s0):
+            s0 = None
+        avg = (s1 + s0) / 2.0 if s0 else s1
+        eps.append(n / avg)
+    if len([x for x in eps if LC.is_num(x)]) < 2:
+        return yd, False
+    isr2 = dict(isr)
+    isr2["Basic EPS"] = eps
+    yd2 = dict(yd)
+    yd2["is_rows"] = isr2
+    return yd2, True
+
+
+def _mark_eps_filled(M):
+    """補った1株利益で計算した「EPS（推移／年率）」の行に、その旨を添える（表示のみ）。"""
+    for r in (M.get("業績") or []):
+        if r.get("name") == "EPS（推移／年率）" and r.get("v") is not None:
+            r["ref"] = (r.get("ref") or "") + "。Yahoo Financeに1株利益の行が無いため、純利益÷平均株式数で求めた概算（決算短信の値と数%ずれることがあります）"
+
+
 def _apply_data_fix(yd, market, code):
     """確認してYahooの誤りが分かった値を、IR BANK・SECの値に置き換えた取得データを返す（採点の入口で使う）。
     元の yd は変えない。data_check_long.json の status=error かつ fix のある項目だけが対象。
@@ -706,7 +771,9 @@ def _raw_financial_quality(yd, info, bank=False):
     bank=True（日本株の銀行業）のときは、経費率（営業経費÷総収益）と貸出金の成長率（Net Loan のCAGR）も足す
     （配当株ツールの raw_financial_quality_jp(bank=True) のコピー）。"""
     isr = yd.get("is_rows") or {}
-    rev = analyze.row(isr, "Total Revenue") or []
+    # 銀行などは、Yahooが「Total Revenue」の行を返さなくなったことがある（2026-12）。その年の「Operating Revenue」は2026-12-01時点の
+    # 「Total Revenue」と同じ値（横浜FGで増収率12.1%が一致）なので、無いときだけ代わりに使う
+    rev = analyze.row(isr, "Total Revenue") or analyze.row(isr, "Operating Revenue") or []
     ni = analyze.row(isr, "Net Income") or []
     eps = analyze.row(isr, "Diluted EPS", "Basic EPS") or []
     roe = info.get("returnOnEquity")
@@ -1861,6 +1928,12 @@ def generate_long(code, cfg=None, market="jp", name=None):
         return res
     # 確認してYahooの誤りが分かった値は、IR BANK・SECの値に置き換えて採点する（data_check_long.json の fix）。
     # 「データの確認が必要な銘柄」の検出は、置き換え前のYahooのデータ（yd_raw）で行う。
+    # Yahooが年次の1株利益の行を返さないときは、純利益÷平均株式数で補う（2026-12。_fill_missing_eps の説明を参照）
+    eps_filled = False
+    try:
+        yd, eps_filled = _fill_missing_eps(yd)
+    except Exception:
+        eps_filled = False
     yd_raw = yd
     try:
         yd, fix_applied = _apply_data_fix(yd_raw, market, code)
@@ -1902,6 +1975,8 @@ def generate_long(code, cfg=None, market="jp", name=None):
             M, _flags, ctx = analyze_us.build_metrics_us(
                 yd, sec_avg_all.get(gics_sector, {}), is_simple, gics_sector,
                 rate_sensitive, ust_10y)
+        if eps_filled:
+            _mark_eps_filled(M)
         _dom_scores, detail, groups, _sel_score, _tim_score, _coverage = analyze.score_all(
             M, seckey, rules, is_simple)
     except Exception as e:
