@@ -1,44 +1,4 @@
 {
- "BF-B": {
-  "ticker": "BF-B",
-  "name": "Brown–Forman",
-  "target_date": "2026-12-03",
-  "detected_at": "2026-12-03T11:45:16",
-  "status": "resolved",
-  "attempts": 1,
-  "next_retry_at": "2026-12-03T17:45:16",
-  "resolved_at": "2026-12-04T08:19:46"
- },
- "DG": {
-  "ticker": "DG",
-  "name": "Dollar General",
-  "target_date": "2026-12-03",
-  "detected_at": "2026-12-03T11:45:16",
-  "status": "resolved",
-  "attempts": 1,
-  "next_retry_at": "2026-12-03T17:45:16",
-  "resolved_at": "2026-12-04T08:19:46"
- },
- "HRL": {
-  "ticker": "HRL",
-  "name": "Hormel Foods",
-  "target_date": "2026-12-03",
-  "detected_at": "2026-12-03T11:45:16",
-  "status": "resolved",
-  "attempts": 1,
-  "next_retry_at": "2026-12-03T17:45:16",
-  "resolved_at": "2026-12-04T08:19:46"
- },
- "KR": {
-  "ticker": "KR",
-  "name": "Kroger",
-  "target_date": "2026-12-03",
-  "detected_at": "2026-12-03T11:45:16",
-  "status": "resolved",
-  "attempts": 1,
-  "next_retry_at": "2026-12-03T17:45:16",
-  "resolved_at": "2026-12-04T08:19:46"
- },
  "KFY": {
   "ticker": "KFY",
   "name": "Korn/Ferry International",
@@ -164,17 +124,39 @@
   "name": "Nike, Inc.",
   "target_date": "2026-12-17",
   "detected_at": "2026-12-17T15:53:28",
-  "status": "pending",
+  "status": "resolved",
   "attempts": 1,
-  "next_retry_at": "2026-12-17T21:53:28"
+  "next_retry_at": "2026-12-17T21:53:28",
+  "resolved_at": "2026-12-18T15:51:04"
  },
  "SCHL": {
   "ticker": "SCHL",
   "name": "Scholastic Corporation",
   "target_date": "2026-12-17",
   "detected_at": "2026-12-17T15:53:28",
-  "status": "pending",
+  "status": "resolved",
   "attempts": 1,
-  "next_retry_at": "2026-12-17T21:53:28"
+  "next_retry_at": "2026-12-17T21:53:28",
+  "resolved_at": "2026-12-18T15:51:04"
+ },
+ "DRI": {
+  "ticker": "DRI",
+  "name": "Darden Restaurants",
+  "target_date": "2026-12-18",
+  "detected_at": "2026-12-18T15:51:04",
+  "status": "resolved",
+  "attempts": 0,
+  "next_retry_at": "2026-12-18T15:51:04",
+  "resolved_at": "2026-12-18T15:51:04"
+ },
+ "WGO": {
+  "ticker": "WGO",
+  "name": "Winnebago Industries, Inc.",
+  "target_date": "2026-12-18",
+  "detected_at": "2026-12-18T15:51:04",
+  "status": "resolved",
+  "attempts": 0,
+  "next_retry_at": "2026-12-18T15:51:04",
+  "resolved_at": "2026-12-18T15:51:04"
  }
 }
