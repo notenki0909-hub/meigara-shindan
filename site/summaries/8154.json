@@ -1,45 +1,45 @@
 {
  "code": "8154",
  "name": "加賀電子",
- "asof": "2026-12-18",
- "data_fetched_at": "2026-12-18T22:04:47",
- "jp_sector": "サービス業",
- "industry": "",
+ "asof": "2026-12-19",
+ "data_fetched_at": "2026-12-19T21:42:39",
+ "jp_sector": "電気機器",
+ "industry": "Electronic Components",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
-  "dev": 27,
-  "rank": 40,
-  "n": 40,
+  "dev": 45,
+  "rank": 23,
+  "n": 30,
   "basis": "業種",
-  "name": "サービス業"
+  "name": "電気機器"
  },
  "price": 5270.0,
  "price_date": "2026-12-18",
- "mcap": null,
- "sel_score": 79.5,
- "tim_score": 64.7,
+ "mcap": 251247394816,
+ "sel_score": 80.9,
+ "tim_score": 75.2,
  "sel_label": "選定スコア中位（一部に弱点）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも中位水準。",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  13,
+  14,
   16,
-  "中"
+  "高"
  ],
  "cov_tim": [
-  3,
   6,
-  "低"
+  6,
+  "高"
  ],
  "groups": {
-  "業績": 88.1,
+  "業績": 86.2,
   "財務": 106.4,
   "キャッシュフロー": 20.0,
-  "配当の持続力": 76.8,
+  "配当の持続力": 83.5,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 103.9,
-  "株価バリュエーション": null,
+  "株価バリュエーション": 107.6,
   "金利スプレッド": null
  },
  "div_yield": 3.415559772296015,
@@ -48,30 +48,30 @@
  "payout_ni": 22.30329292189068,
  "payout_state": null,
  "payout_fy": "2026年3月期",
- "roe": null,
+ "roe": 18.242,
  "div_policy": null,
  "dgr5": 28.473515712343932,
  "chowder": 31.889075484639946,
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
- "per_band_pos": null,
+ "per_vs_sector": 0.25065610204081634,
+ "pbr_vs_sector": 0.4783368076923077,
+ "per_band_pos": 0.7178569261035542,
  "yield_band_pos": 0.0,
  "next_earn": "2027-02-18",
  "earn_disc_date": "2017-02-01",
  "buyback_yen": 14448000000.0,
- "total_yield": null,
+ "total_yield": 9.16606715987746,
  "total_payout": 64.91848612495579,
  "interest_coverage": 45.36923076923077,
  "warnings": [
-  "買い時スコアは取得できた指標が少なく（3/6・カバレッジ低）、点数は目安です。"
+  "yfinance の業種『Electronic Components』が対応表に無く、sector（industry未対応） で 電気機器 に割り当てました。業種平均との比較は目安です。"
  ],
  "roa": 7.7,
  "leverage": 2.2,
  "insight_flags": [],
  "review": [],
  "kind": "gen",
- "_generated_at": "2026-12-18T22:04:50"
+ "_generated_at": "2026-12-19T21:42:42"
 }

@@ -1,8 +1,8 @@
 {
  "code": "9699",
  "name": "ニシオホールディングス",
- "asof": "2026-12-18",
- "data_fetched_at": "2026-12-18T22:01:23",
+ "asof": "2026-12-19",
+ "data_fetched_at": "2026-12-19T21:37:50",
  "jp_sector": "その他金融業",
  "industry": "Rental & Leasing Services",
  "is_simple": false,
@@ -11,8 +11,8 @@
   "キャッシュフロー"
  ],
  "sel_dev": {
-  "dev": 53,
-  "rank": 10,
+  "dev": 59,
+  "rank": 4,
   "n": 25,
   "basis": "業種",
   "name": "その他金融業"
@@ -20,15 +20,15 @@
  "price": 4275.0,
  "price_date": "2026-12-18",
  "mcap": 116829495296,
- "sel_score": 97.2,
- "tim_score": 88.2,
+ "sel_score": 103.2,
+ "tim_score": 88.1,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "選定・買い時とも上位水準。",
  "cov_sel": [
+  10,
   13,
-  15,
-  "高"
+  "中"
  ],
  "cov_tim": [
   6,
@@ -36,22 +36,21 @@
   "高"
  ],
  "groups": {
-  "業績": 103.1,
+  "業績": 104.2,
   "財務": 110.0,
   "キャッシュフロー": null,
   "配当の持続力": 96.0,
   "配当利回りセオリー": 81.6,
   "利回り水準とChowder": 101.7,
-  "株価バリュエーション": 84.5,
-  "金利スプレッド": null,
-  "リース・信販品質": 65.9
+  "株価バリュエーション": 84.4,
+  "金利スプレッド": null
  },
  "div_yield": 3.251461988304093,
  "streak_up": 7,
  "streak_flat": 15,
- "payout_ni": 30.032783878585022,
+ "payout_ni": 30.08716428476616,
  "payout_state": null,
- "payout_fy": "2025年9月期",
+ "payout_fy": "2026年9月期",
  "roe": 8.712,
  "div_policy": null,
  "dgr5": 11.196158593857874,
@@ -59,7 +58,7 @@
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 12.841881126326223,
- "per_vs_sector": 0.7448089208633093,
+ "per_vs_sector": 0.7490354316546762,
  "pbr_vs_sector": 0.791545,
  "per_band_pos": 0.0,
  "yield_band_pos": 0.41556321536654345,
@@ -67,15 +66,15 @@
  "earn_disc_date": null,
  "buyback_yen": null,
  "total_yield": null,
- "total_payout": 28.887604261293255,
- "interest_coverage": 10.866666666666667,
+ "total_payout": null,
+ "interest_coverage": null,
  "warnings": [
   "その他金融業（リース・信販など）は、リース資産・貸付債権の積み増しが営業CFに含まれ、成長するほど営業CFが赤字になる構造のため、キャッシュフロー（営業CF・FCF・FCF配当性向）は採点せず参考表示のみです。代わりに「リース・信販品質」スコア（ROA・総資産成長率・利払い余力）を銘柄選定に使い、業績・財務・配当の持続力は通常どおり採点しています。貸倒費用・延滞率・調達構成はYahoo Financeで取れないため、決算短信で確認してください。"
  ],
- "roa": 4.07,
+ "roa": null,
  "leverage": 2.15,
  "insight_flags": [],
  "review": [],
  "kind": "fin",
- "_generated_at": "2026-12-18T22:01:25"
+ "_generated_at": "2026-12-19T21:37:53"
 }
