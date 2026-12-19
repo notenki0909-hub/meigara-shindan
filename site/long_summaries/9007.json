@@ -1,17 +1,17 @@
 {
  "code": "9007",
  "name": "小田急電鉄",
- "jp_sector": "サービス業",
+ "jp_sector": "陸運業",
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
  "price": 1765.0,
  "price_date": "2026-12-18",
- "mcap": null,
- "q_score": 77.5,
+ "mcap": 594854346752,
+ "q_score": 86.6,
  "groups": {
   "業績": 96.61411262872056,
-  "財務": 67.27327445236249,
+  "財務": 90.97715498480056,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 65.0,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 60.35055516298047,
+  "fcf_yield": 20.0,
+  "per_cheap": 78.5,
+  "pbr_cheap": 101.3
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 23.148677302544627,
+ "fcf_yield": -4.152781287534055,
+ "per_band_pos": 0.2804309676913202,
+ "pbr_band_pos": 0.9515737951655142,
+ "ev_ebit_vs_sector": 1.1969326423239208,
+ "per_vs_sector": 1.0195699315068494,
+ "pbr_vs_sector": 1.0612185454545455,
  "price_chg": {
   "d": 0.68454078722191,
   "w": -0.4512126339537459,
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-18T22:05:00Z"
+  "fetched": "2026-12-19T21:42:55Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -72,10 +72,10 @@
   "eps_cagr": 81.0427324118644,
   "op_margin": 104.29343828510838,
   "earnings_stability": 105.78604804121734,
-  "equity_ratio": 90.46761883507078,
-  "de": 87.66709679961386,
-  "net_de": 70.95838217476532,
-  "debt_to_ocf": 20.0,
+  "equity_ratio": 105.35446421929295,
+  "de": 104.61118279993565,
+  "net_de": 104.78299628640944,
+  "debt_to_ocf": 49.15997663356421,
   "interest_coverage": null,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
@@ -95,5 +95,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-18T22:23:38"
+ "_generated_at": "2026-12-19T22:01:15"
 }

@@ -1,13 +1,13 @@
 {
  "code": "7966",
  "name": "リンテック",
- "jp_sector": "サービス業",
+ "jp_sector": "化学",
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
  "price": 5500.0,
  "price_date": "2026-12-18",
- "mcap": null,
+ "mcap": 329760407552,
  "q_score": 101.8,
  "groups": {
   "業績": 94.1390164848541,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 91.7,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 103.6719090647417,
+  "fcf_yield": 93.66560522026705,
+  "per_cheap": 102.5,
+  "pbr_cheap": 66.9
  },
- "ev_ebit": null,
- "fcf_yield": null,
+ "ev_ebit": 11.009833368521463,
+ "fcf_yield": 5.524920391520029,
  "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "pbr_band_pos": 0.0,
+ "ev_ebit_vs_sector": 0.7214831827340408,
+ "per_vs_sector": 0.8882704166666666,
+ "pbr_vs_sector": 1.0628318461538462,
  "price_chg": {
   "d": 0.36496350364962904,
   "w": 4.961832061068705,
@@ -46,8 +46,8 @@
   "9m": 9.78043912175648,
   "y": 30.33175355450237
  },
- "div_yield": 2.6363636363636362,
- "implied_fcf_growth": null,
+ "div_yield": 3.272727272727273,
+ "implied_fcf_growth": 0.0635,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-18T22:04:36Z"
+  "fetched": "2026-12-19T21:42:24Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -95,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 38.2512761402931
  },
- "_generated_at": "2026-12-18T22:21:39"
+ "_generated_at": "2026-12-19T21:59:16"
 }

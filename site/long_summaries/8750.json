@@ -1,42 +1,42 @@
 {
  "code": "8750",
  "name": "第一ライフグループ",
- "jp_sector": "サービス業",
+ "jp_sector": "保険業",
  "gics_sector": null,
- "is_simple": false,
+ "is_simple": true,
  "is_reit": false,
  "price": 1716.5,
  "price_date": "2026-12-18",
- "mcap": null,
- "q_score": 94.7,
+ "mcap": 6185565028352,
+ "q_score": 102.8,
  "groups": {
-  "業績": 100.0338794901524,
-  "財務": 84.41436926977728,
-  "キャッシュフロー": 103.33333333333333,
-  "金融品質": null,
+  "業績": null,
+  "財務": null,
+  "キャッシュフロー": null,
+  "金融品質": 102.8,
   "REIT品質": null
  },
- "is_fin_simple": false,
+ "is_fin_simple": true,
  "is_reit_us": false,
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 87.3,
+ "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "per_cheap": 103.1,
+  "pbr_cheap": 71.6
  },
  "ev_ebit": null,
  "fcf_yield": null,
  "per_band_pos": null,
- "pbr_band_pos": null,
+ "pbr_band_pos": 0.0,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "per_vs_sector": 0.8735177697841726,
+ "pbr_vs_sector": 0.8717268749999999,
  "price_chg": {
   "d": 0.2628504672897103,
   "w": -0.9521061742642778,
@@ -46,43 +46,37 @@
   "9m": 16.570458404074696,
   "y": 40.75440754407544
  },
- "div_yield": 3.874162540052432,
- "implied_fcf_growth": null,
+ "div_yield": 4.194581998252257,
+ "implied_fcf_growth": -0.0304,
  "insight": {
   "flags": {
-   "lev_roe": true,
-   "cutoff": [
-    "自己資本比率が10%未満（5.7%）"
-   ],
+   "cutoff": [],
    "value_trap": []
   },
   "raw": {
    "roe": 10.262702061557361,
    "roa": 0.5887302078223823,
    "leverage": 17.431927095294522,
-   "ocf_ni": 1.8143917617390866,
-   "accrual": -0.4953371796434851,
-   "capex_da": 0.8227851579135357,
    "shares_chg_pct": -8.436954047593993
   }
  },
  "data_asof": {
-  "fetched": "2026-12-18T22:05:19Z"
+  "fetched": "2026-12-19T21:43:22Z"
  },
  "etf_top": null,
  "metric_scores": {
-  "rev_cagr": 105.25928404737158,
-  "eps_cagr": 110.0,
-  "op_margin": 76.96745290305176,
-  "earnings_stability": 107.90878101018629,
-  "equity_ratio": 20.0,
-  "de": 106.83805293155417,
-  "net_de": 106.47973854611348,
-  "debt_to_ocf": 104.33968560144146,
+  "rev_cagr": null,
+  "eps_cagr": null,
+  "op_margin": null,
+  "earnings_stability": null,
+  "equity_ratio": null,
+  "de": null,
+  "net_de": null,
+  "debt_to_ocf": null,
   "interest_coverage": null,
-  "ocf_positive": 100.0,
-  "fcf_positive": 100.0,
-  "fcf_payout": 110.0
+  "ocf_positive": null,
+  "fcf_positive": null,
+  "fcf_payout": null
  },
  "metric_raw": {
   "rev_cagr": 7.733355642634421,
@@ -98,5 +92,5 @@
   "fcf_positive": 1,
   "fcf_payout": 23.317449269154576
  },
- "_generated_at": "2026-12-18T22:23:24"
+ "_generated_at": "2026-12-19T22:01:01"
 }

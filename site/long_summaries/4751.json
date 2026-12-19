@@ -8,9 +8,9 @@
  "price": 1226.0,
  "price_date": "2026-12-18",
  "mcap": 616006221824,
- "q_score": 92.5,
+ "q_score": 92.7,
  "groups": {
-  "業績": 78.9829488907267,
+  "業績": 79.42887245221249,
   "財務": 100.57114667615541,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,19 +22,19 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 100.2,
+ "bt_score": 87.3,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 110.0,
+  "ev_ebit_vs_sector": null,
   "fcf_yield": 107.9980938324478,
-  "per_cheap": 108.7,
+  "per_cheap": 107.4,
   "pbr_cheap": 74.0
  },
- "ev_ebit": 6.687794229226521,
+ "ev_ebit": null,
  "fcf_yield": 8.399428149734337,
- "per_band_pos": 1.0,
+ "per_band_pos": null,
  "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.44824358104735396,
+ "ev_ebit_vs_sector": null,
  "per_vs_sector": 0.76605855,
  "pbr_vs_sector": 1.619445111111111,
  "price_chg": {
@@ -54,23 +54,22 @@
    "value_trap": []
   },
   "raw": {
-   "roe": 17.233553920501546,
-   "roa": 5.683625229286994,
+   "roe": null,
+   "roa": null,
    "leverage": 3.0321411467630286,
-   "ocf_ni": 2.5110683045441626,
-   "accrual": -8.912062042300214,
+   "ocf_ni": 1.6809612530394418,
    "capex_da": 3.047394404827208,
    "shares_chg_pct": 0.16909628674004473
   }
  },
  "data_asof": {
-  "fetched": "2026-12-18T22:11:58Z"
+  "fetched": "2026-12-19T21:49:49Z"
  },
  "etf_top": null,
  "metric_scores": {
-  "rev_cagr": 104.60561844242768,
-  "eps_cagr": 103.30211997522476,
-  "op_margin": 88.02405714525436,
+  "rev_cagr": 108.28661735663746,
+  "eps_cagr": 110.0,
+  "op_margin": null,
   "earnings_stability": 20.0,
   "equity_ratio": 81.27998679019747,
   "de": 104.91864034132962,
@@ -82,9 +81,9 @@
   "fcf_payout": 110.0
  },
  "metric_raw": {
-  "rev_cagr": 7.145056598184918,
-  "eps_cagr": 9.292755967792177,
-  "op_margin": 8.203608571788154,
+  "rev_cagr": 10.457955620973713,
+  "eps_cagr": 100.45007850468437,
+  "op_margin": null,
   "earnings_stability": 0.3553115143096912,
   "equity_ratio": 32.97999504632405,
   "de": 0.5081359658670381,
@@ -95,5 +94,5 @@
   "fcf_positive": 1,
   "fcf_payout": 15.641367580835313
  },
- "_generated_at": "2026-12-18T22:12:00"
+ "_generated_at": "2026-12-19T21:49:51"
 }

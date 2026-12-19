@@ -1,13 +1,13 @@
 {
  "code": "2914",
  "name": "日本たばこ産業",
- "jp_sector": "サービス業",
+ "jp_sector": "食料品",
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
  "price": 5950.0,
  "price_date": "2026-12-18",
- "mcap": null,
+ "mcap": 10563806560256,
  "q_score": 92.3,
  "groups": {
   "業績": 85.57837239160513,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 66.9,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 101.64733038618061,
+  "fcf_yield": 64.38677768839894,
+  "per_cheap": 71.6,
+  "pbr_cheap": 30.0
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 13.36683377347966,
+ "fcf_yield": 3.3290083266299204,
+ "per_band_pos": 0.0,
+ "pbr_band_pos": 0.0,
+ "ev_ebit_vs_sector": 0.7923434364836787,
+ "per_vs_sector": 0.8708506500000001,
+ "pbr_vs_sector": 2.136201666666667,
  "price_chg": {
   "d": -0.1677852348993314,
   "w": -2.2185702547247277,
@@ -47,7 +47,7 @@
   "y": 3.1374588316865903
  },
  "div_yield": 4.470588235294118,
- "implied_fcf_growth": null,
+ "implied_fcf_growth": 0.1324,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-18T22:05:15Z"
+  "fetched": "2026-12-19T21:43:16Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -95,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 101.47382489265505
  },
- "_generated_at": "2026-12-18T22:08:13"
+ "_generated_at": "2026-12-19T21:46:06"
 }
