@@ -2,52 +2,56 @@
  "code": "ERIE",
  "name": "Erie Indemnity",
  "jp_sector": null,
- "gics_sector": "Financials",
- "is_simple": true,
+ "gics_sector": "Industrials",
+ "is_simple": false,
  "is_reit": false,
- "price": 255.0399932861328,
- "price_date": "2026-12-18",
- "mcap": 13336007680,
- "q_score": 105.2,
+ "price": 256.54998779296875,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 95.9,
  "groups": {
-  "業績": null,
+  "業績": 92.25378558703993,
   "財務": null,
-  "キャッシュフロー": null,
-  "金融品質": 105.2,
+  "キャッシュフロー": 102.82952739854652,
+  "金融品質": null,
   "REIT品質": null
  },
- "is_fin_simple": true,
+ "is_fin_simple": false,
  "is_reit_us": false,
  "current_pfo": null,
- "quarter_decel_factor": null,
- "quarter_decel_detail": null,
- "q_cov": "高",
- "bt_score": 69.8,
- "bt_cov": "高",
+ "quarter_decel_factor": 0.851624996798315,
+ "quarter_decel_detail": {
+  "rev_yoy_q": 0.29791729748327445,
+  "profit_yoy_q": -0.4725107053206723,
+  "gap": -12.418750160084247
+ },
+ "q_cov": "中",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 74.7,
-  "pbr_cheap": 65.0
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
- "per_band_pos": 1.0,
- "pbr_band_pos": 1.0,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 1.328125780346821,
- "pbr_vs_sector": 2.08972092,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.8581477481895972,
-  "w": -4.793195222725455,
-  "m": -7.654428253412815,
-  "3m": 8.090695734180574,
-  "6m": 20.500827139579325,
-  "9m": 6.103090430148428,
-  "y": -11.692809998936992
+  "d": 0.5920618517041287,
+  "w": -2.3447923042404395,
+  "m": -4.6069809384853055,
+  "3m": 9.458990719469007,
+  "6m": 16.022970992290553,
+  "9m": 4.339508174014228,
+  "y": -11.243729933411394
  },
- "div_yield": 2.4584379568131505,
- "implied_fcf_growth": 0.0982,
+ "div_yield": 2.2810369434601028,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -57,26 +61,29 @@
    "roe": 24.495987078770277,
    "roa": 16.669294208490527,
    "leverage": 1.469527550020277,
+   "ocf_ni": 1.2276310261292427,
+   "accrual": -4.078157042774013,
+   "capex_da": 1.506739773126864,
    "shares_chg_pct": 0.0
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T01:05:18Z"
+  "fetched": "2026-12-22T03:08:50Z"
  },
  "etf_top": [],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
+  "rev_cagr": 110.0,
+  "eps_cagr": 110.0,
   "op_margin": null,
-  "earnings_stability": null,
+  "earnings_stability": 104.98031152397397,
   "equity_ratio": null,
   "de": null,
   "net_de": null,
   "debt_to_ocf": null,
   "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 108.48858219563954
  },
  "metric_raw": {
   "rev_cagr": 12.716667457567521,
@@ -92,5 +99,5 @@
   "fcf_positive": 1,
   "fcf_payout": 44.534253413081366
  },
- "_generated_at": "2026-12-21T01:45:06"
+ "_generated_at": "2026-12-22T03:40:42"
 }

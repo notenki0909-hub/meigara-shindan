@@ -2,16 +2,16 @@
  "code": "ED",
  "name": "Consolidated Edison",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 114.95999908447266,
- "price_date": "2026-12-18",
- "mcap": 42671312896,
- "q_score": 94.4,
+ "price": 114.75,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 84.6,
  "groups": {
-  "業績": 100.90460241245898,
-  "財務": 99.26276251190467,
+  "業績": 101.97603098388755,
+  "財務": 72.8654043973412,
   "キャッシュフロー": 73.33333333333333,
   "金融品質": null,
   "REIT品質": null
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.5,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 78.9261759652596,
-  "fcf_yield": 21.124877505339178,
-  "per_cheap": 81.5,
-  "pbr_cheap": 97.1
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 23.139437632,
- "fcf_yield": 0.08436581290043839,
- "per_band_pos": 0.20066256363060353,
- "pbr_band_pos": 0.4602749112785337,
- "ev_ebit_vs_sector": 1.0343959603039785,
- "per_vs_sector": 0.8745330805687204,
- "pbr_vs_sector": 0.6758282083333333,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.9660973724086697,
-  "w": -1.3726823160894353,
-  "m": -3.613647757106986,
-  "3m": 10.687462361727329,
-  "6m": 7.519641838024782,
-  "9m": 5.034264312347214,
-  "y": 14.71909004566141
+  "d": -0.18267143888749393,
+  "w": -0.8981785191331526,
+  "m": -3.6442996652522153,
+  "3m": 10.506552433427219,
+  "6m": 5.517241379310356,
+  "9m": 5.1690948199970554,
+  "y": 14.761478599429623
  },
- "div_yield": 3.0880306439385565,
- "implied_fcf_growth": 0.6866,
+ "div_yield": 3.095424836601307,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T01:04:03Z"
+  "fetched": "2026-12-22T03:07:50Z"
  },
  "etf_top": [
   {
@@ -76,13 +76,13 @@
  "metric_scores": {
   "rev_cagr": 98.1655065343246,
   "eps_cagr": 101.18665977020328,
-  "op_margin": 103.90370357860604,
+  "op_margin": 108.18941786432033,
   "earnings_stability": 100.36253976670201,
   "equity_ratio": null,
-  "de": 103.55794405401682,
-  "net_de": 103.77240783193656,
-  "debt_to_ocf": 100.22083333333333,
-  "interest_coverage": 89.49986482833198,
+  "de": 93.07813145928068,
+  "net_de": 76.59859446052087,
+  "debt_to_ocf": 61.17777777777777,
+  "interest_coverage": 60.607113891785424,
   "ocf_positive": 100.0,
   "fcf_positive": 100.0,
   "fcf_payout": 20.0
@@ -101,5 +101,5 @@
   "fcf_positive": 1,
   "fcf_payout": 3238.8888888888887
  },
- "_generated_at": "2026-12-21T01:44:44"
+ "_generated_at": "2026-12-22T03:40:19"
 }

@@ -2,16 +2,16 @@
  "code": "AWK",
  "name": "American Water Works",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 153.86000061035156,
- "price_date": "2026-12-18",
- "mcap": 30634242048,
- "q_score": 92.4,
+ "price": 151.5,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 79.2,
  "groups": {
   "業績": 107.54116698103908,
-  "財務": 94.80069127518462,
+  "財務": 60.45778348913035,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,31 +22,31 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 55.9,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 70.83668856963203,
-  "fcf_yield": 20.0,
-  "per_cheap": 77.0,
-  "pbr_cheap": 101.1
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 24.72285367110165,
- "fcf_yield": -4.0542866967426265,
- "per_band_pos": 0.7420977867681832,
- "pbr_band_pos": 0.9692959489945568,
- "ev_ebit_vs_sector": 1.1051789750157197,
- "per_vs_sector": 1.2594029383886256,
- "pbr_vs_sector": 1.0698451666666666,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.1823146086460392,
-  "w": -2.552409142362111,
-  "m": 2.4845104950543373,
-  "3m": 14.84660685856194,
-  "6m": 23.166829063083227,
-  "9m": 13.307318814091218,
-  "y": 14.812332599941325
+  "d": -1.5338623430323772,
+  "w": -4.241202470841598,
+  "m": 2.1715681462176395,
+  "3m": 13.211770817607427,
+  "6m": 19.668247887829814,
+  "9m": 11.6186581955821,
+  "y": 13.89264406403643
  },
- "div_yield": 2.3267905796167927,
+ "div_yield": 2.3188118811881187,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T00:56:45Z"
+  "fetched": "2026-12-22T03:02:04Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -73,10 +73,10 @@
   "op_margin": 110.0,
   "earnings_stability": 109.29189654299742,
   "equity_ratio": null,
-  "de": 101.09286087785672,
-  "net_de": 100.42740778645549,
-  "debt_to_ocf": 82.69062651772705,
-  "interest_coverage": 94.9918699186992,
+  "de": 81.24573221371227,
+  "net_de": 61.88059426040417,
+  "debt_to_ocf": 36.920835356969405,
+  "interest_coverage": 61.78397212543554,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -95,5 +95,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-21T01:40:01"
+ "_generated_at": "2026-12-22T03:35:36"
 }

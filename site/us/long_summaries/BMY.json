@@ -2,12 +2,12 @@
  "code": "BMY",
  "name": "Bristol Myers Squibb",
  "jp_sector": null,
- "gics_sector": "Health Care",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 54.97999954223633,
- "price_date": "2026-12-18",
- "mcap": 112383844352,
+ "price": 55.75,
+ "price_date": "2026-12-21",
+ "mcap": null,
  "q_score": 84.2,
  "groups": {
   "業績": 93.81063716650999,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 110.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 110.0,
-  "fcf_yield": 110.0,
-  "per_cheap": 110.0,
-  "pbr_cheap": 102.7
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 10.879761319731857,
- "fcf_yield": 11.429578756683108,
- "per_band_pos": 1.0,
- "pbr_band_pos": 0.7392778042449414,
- "ev_ebit_vs_sector": 0.4663421054321414,
- "per_vs_sector": 0.5064480508474576,
- "pbr_vs_sector": 0.9234128846153845,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 1.9469668665285988,
-  "w": -8.213692584827337,
-  "m": -7.68972754441295,
-  "3m": -12.20057412961455,
-  "6m": 0.5118807593995189,
-  "9m": -4.349338935124725,
-  "y": 2.670402101866176
+  "d": 1.4005101203613979,
+  "w": 1.6037927560517362,
+  "m": -4.43949287935167,
+  "3m": -10.441767068273089,
+  "6m": 0.3961844508182155,
+  "9m": -2.1929824561403466,
+  "y": 4.53778002223153
  },
- "div_yield": 4.619861806380592,
- "implied_fcf_growth": -0.0376,
+ "div_yield": 4.52017937219731,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T00:58:29Z"
+  "fetched": "2026-12-22T03:03:26Z"
  },
  "etf_top": [
   {
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 39.275982872713115
  },
- "_generated_at": "2026-12-21T01:40:41"
+ "_generated_at": "2026-12-22T03:36:16"
 }

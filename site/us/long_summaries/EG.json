@@ -2,54 +2,59 @@
  "code": "EG",
  "name": "Everest Group",
  "jp_sector": null,
- "gics_sector": "Financials",
- "is_simple": true,
+ "gics_sector": "Industrials",
+ "is_simple": false,
  "is_reit": false,
- "price": 389.6099853515625,
- "price_date": "2026-12-18",
- "mcap": 14432321536,
- "q_score": 91.2,
+ "price": 391.1700134277344,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 86.3,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "金融品質": 91.2,
+  "業績": 58.463582817850124,
+  "財務": 105.57636278849952,
+  "キャッシュフロー": 103.33333333333333,
+  "金融品質": null,
   "REIT品質": null
  },
- "is_fin_simple": true,
+ "is_fin_simple": false,
  "is_reit_us": false,
  "current_pfo": null,
- "quarter_decel_factor": null,
- "quarter_decel_detail": null,
+ "quarter_decel_factor": 0.6,
+ "quarter_decel_detail": {
+  "rev_yoy_q": -14.031025700393606,
+  "profit_yoy_q": -0.9771986970684043,
+  "gap": -27.235559554290088
+ },
  "q_cov": "高",
- "bt_score": 105.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 108.1,
-  "pbr_cheap": 103.1
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
- "per_band_pos": 0.8455893832188748,
- "pbr_band_pos": 0.5615755103802429,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.469672774566474,
- "pbr_vs_sector": 0.40896420000000006,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.7629394458990912,
-  "w": 0.3373673962854262,
-  "m": -7.244553512598307,
-  "3m": 5.465316222716687,
-  "6m": 14.82758602080807,
-  "9m": 23.28650050510157,
-  "y": 18.555816438762207
+  "d": 0.400407621679455,
+  "w": 0.7235627207133888,
+  "m": -7.296895120593838,
+  "3m": 5.448032790108481,
+  "6m": 13.857846142585561,
+  "9m": 20.61980516553552,
+  "y": 17.638044734703474
  },
- "div_yield": 2.053335463869398,
- "implied_fcf_growth": -0.1308,
+ "div_yield": 2.0451465412437444,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
+   "lev_roe": true,
    "cutoff": [],
    "value_trap": []
   },
@@ -57,26 +62,29 @@
    "roe": 10.291073738680465,
    "roa": 2.545029913299421,
    "leverage": 4.043596377749029,
-   "shares_chg_pct": 4.092071611253201
+   "ocf_ni": 1.9283469516027656,
+   "accrual": -2.4853813470194774,
+   "shares_chg_pct": 4.092071611253201,
+   "sbc_rev_pct": 0.34865112025605854
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T01:04:13Z"
+  "fetched": "2026-12-22T03:07:59Z"
  },
  "etf_top": [],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
-  "op_margin": null,
-  "earnings_stability": null,
+  "rev_cagr": 110.0,
+  "eps_cagr": 110.0,
+  "op_margin": 97.9907244104775,
+  "earnings_stability": 71.76649437519004,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
-  "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "de": 107.67852522639069,
+  "net_de": 103.53104786545924,
+  "debt_to_ocf": 106.10060843111691,
+  "interest_coverage": 104.99526963103122,
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 110.0
  },
  "metric_raw": {
   "rev_cagr": 13.204533853896482,
@@ -92,5 +100,5 @@
   "fcf_positive": 1,
   "fcf_payout": 10.91916558018253
  },
- "_generated_at": "2026-12-21T01:44:44"
+ "_generated_at": "2026-12-22T03:40:20"
 }

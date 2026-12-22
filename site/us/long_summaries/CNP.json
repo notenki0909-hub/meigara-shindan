@@ -2,16 +2,16 @@
  "code": "CNP",
  "name": "CenterPoint Energy",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 39.77000045776367,
- "price_date": "2026-12-18",
- "mcap": 26362722304,
- "q_score": 81.0,
+ "price": 39.880001068115234,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 68.5,
  "groups": {
   "業績": 97.58309791510736,
-  "財務": 75.52947129352223,
+  "財務": 42.941074394430956,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,31 +22,31 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 54.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 77.76273341224662,
-  "fcf_yield": 20.0,
-  "per_cheap": 66.7,
-  "pbr_cheap": 70.8
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 23.36716696872038,
- "fcf_yield": -9.043072155102424,
- "per_band_pos": 0.12768021925417203,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.044576082642842,
- "per_vs_sector": 1.0709285308056873,
- "pbr_vs_sector": 0.9354652916666667,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.9903488549273032,
-  "w": 0.5816882572352355,
-  "m": -0.2758290055300705,
-  "3m": 4.685440117539663,
-  "6m": -7.769013351352294,
-  "9m": -5.3545929925954745,
-  "y": 3.811012874279185
+  "d": 0.2765919262897265,
+  "w": 0.17583444463578068,
+  "m": 1.9427458000542686,
+  "3m": 5.363283159395893,
+  "6m": -8.32183662502245,
+  "9m": -4.5019093126940195,
+  "y": 4.288701144518869
  },
- "div_yield": 2.514458105329958,
+ "div_yield": 2.3570711505109423,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T01:01:01Z"
+  "fetched": "2026-12-22T03:05:26Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -73,10 +73,10 @@
   "op_margin": 110.0,
   "earnings_stability": 107.8391959798995,
   "equity_ratio": null,
-  "de": 84.65226097612002,
-  "net_de": 79.74454488396927,
-  "debt_to_ocf": 67.56234915526952,
-  "interest_coverage": 70.15873015873015,
+  "de": 57.582713171344025,
+  "net_de": 37.718999372366184,
+  "debt_to_ocf": 20.0,
+  "interest_coverage": 56.46258503401361,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -95,5 +95,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-21T01:42:08"
+ "_generated_at": "2026-12-22T03:37:42"
 }

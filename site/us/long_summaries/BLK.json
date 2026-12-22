@@ -2,12 +2,12 @@
  "code": "BLK",
  "name": "BlackRock",
  "jp_sector": null,
- "gics_sector": "Financials",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 1106.31005859375,
- "price_date": "2026-12-18",
- "mcap": 170840195072,
+ "price": 1117.800048828125,
+ "price_date": "2026-12-21",
+ "mcap": null,
  "q_score": 99.5,
  "groups": {
   "業績": 102.97405204623136,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 62.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 90.37865950856856,
-  "fcf_yield": 47.7218133472865,
-  "per_cheap": 51.9,
-  "pbr_cheap": 61.2
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 22.046806811480593,
- "fcf_yield": 2.079136001046488,
- "per_band_pos": 0.42077234583163503,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 0.9341867293000251,
- "per_vs_sector": 1.4386627167630057,
- "pbr_vs_sector": 1.1769444,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 1.2140469751347416,
-  "w": 1.765220358631514,
-  "m": -5.379692651037238,
-  "3m": 1.471198764999171,
-  "6m": 5.188551245181272,
-  "9m": 15.492070195497165,
-  "y": 3.8788787411971892
+  "d": 1.0385867998868425,
+  "w": 4.24710785143001,
+  "m": -1.585653307906365,
+  "3m": 4.794406184700328,
+  "6m": 10.092288222895519,
+  "9m": 14.695564163725127,
+  "y": 4.95873755415559
  },
- "div_yield": 2.071751930840619,
- "implied_fcf_growth": 0.1967,
+ "div_yield": 2.050456163786071,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T00:58:24Z"
+  "fetched": "2026-12-22T03:03:22Z"
  },
  "etf_top": [
   {
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 94.2286036036036
  },
- "_generated_at": "2026-12-21T01:40:41"
+ "_generated_at": "2026-12-22T03:36:15"
 }

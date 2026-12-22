@@ -2,30 +2,33 @@
  "code": "DLR",
  "name": "Digital Realty",
  "jp_sector": null,
- "gics_sector": "Real Estate",
- "is_simple": true,
- "is_reit": true,
- "price": 172.85000610351562,
- "price_date": "2026-12-18",
- "mcap": 66545676288,
- "q_score": 96.9,
+ "gics_sector": "Industrials",
+ "is_simple": false,
+ "is_reit": false,
+ "price": 172.4199981689453,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 92.3,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
+  "業績": 107.07302760488614,
+  "財務": 73.20445982386487,
+  "キャッシュフロー": 99.26352411306827,
   "金融品質": null,
-  "REIT品質": 96.9
+  "REIT品質": null
  },
  "is_fin_simple": false,
- "is_reit_us": true,
- "current_pfo": 20.774586951587853,
+ "is_reit_us": false,
+ "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 71.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ffo_cheap": 71.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
@@ -35,16 +38,16 @@
  "per_vs_sector": null,
  "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.4124588802048468,
-  "w": 6.271142077953518,
-  "m": -3.062078139103752,
-  "3m": -7.234474102437549,
-  "6m": -11.603757779317824,
-  "9m": -0.25966355471315206,
-  "y": 16.483595130719774
+  "d": -0.24877519200826592,
+  "w": 7.1730438437882516,
+  "m": -0.9194380325439622,
+  "3m": -7.12631088741964,
+  "6m": -11.579488118489579,
+  "9m": -2.295009363485334,
+  "y": 16.555131958154632
  },
- "div_yield": 2.82325705969457,
- "implied_fcf_growth": 0.1208,
+ "div_yield": 2.830298139325082,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -54,7 +57,10 @@
    "roe": 5.707965784893549,
    "roa": 2.6484043826502512,
    "leverage": 2.155247069626732,
-   "shares_chg_pct": 18.000958275516243
+   "ocf_ni": 1.843310619300636,
+   "accrual": -2.3307622892260094,
+   "shares_chg_pct": 18.000958275516243,
+   "sbc_rev_pct": 1.5339559068246853
   }
  },
  "data_notice": [
@@ -76,7 +82,7 @@
   "eps": "1株利益を、確認した値に置き換えて採点（最新期 3.73ドル、4年分）"
  },
  "data_asof": {
-  "fetched": "2026-12-21T01:03:17Z"
+  "fetched": "2026-12-22T03:07:14Z"
  },
  "etf_top": [
   {
@@ -86,18 +92,18 @@
   }
  ],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
-  "op_margin": null,
-  "earnings_stability": null,
+  "rev_cagr": 106.90956110097308,
+  "eps_cagr": 110.0,
+  "op_margin": 104.40797045136344,
+  "earnings_stability": 106.97457886720804,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
-  "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "de": 101.42648480874904,
+  "net_de": 93.91484294260104,
+  "debt_to_ocf": 31.35299170527697,
+  "interest_coverage": 66.12351983883242,
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 97.79057233920477
  },
  "metric_raw": {
   "rev_cagr": 9.218604990875768,
@@ -113,5 +119,5 @@
   "fcf_positive": 1,
   "fcf_payout": 71.65707074559643
  },
- "_generated_at": "2026-12-21T01:44:01"
+ "_generated_at": "2026-12-22T03:39:35"
 }

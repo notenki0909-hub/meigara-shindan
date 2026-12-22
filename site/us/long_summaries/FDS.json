@@ -2,12 +2,12 @@
  "code": "FDS",
  "name": "FactSet",
  "jp_sector": null,
- "gics_sector": "Financials",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 303.489990234375,
- "price_date": "2026-12-18",
- "mcap": 10699740160,
+ "price": 302.79998779296875,
+ "price_date": "2026-12-21",
+ "mcap": null,
  "q_score": 103.1,
  "groups": {
   "業績": 104.11069103324846,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 90.5,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 103.51512817420009,
-  "fcf_yield": 102.04041062121145,
-  "per_cheap": 91.5,
-  "pbr_cheap": 65.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 17.156504128110726,
- "fcf_yield": 6.612123186363434,
- "per_band_pos": 1.0,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.7269705139029968,
- "per_vs_sector": 1.1187993063583814,
- "pbr_vs_sector": 2.0664556000000003,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 2.7699680821534844,
-  "w": -1.5090621772598345,
-  "m": -4.162068599642488,
-  "3m": 6.8250558656427485,
-  "6m": 38.820783557192186,
-  "9m": 45.02316817428049,
-  "y": 2.485389940298366
+  "d": -0.227355914069316,
+  "w": 0.9434231959026596,
+  "m": -1.6883156516335207,
+  "3m": 9.54343863821967,
+  "6m": 38.803573809244355,
+  "9m": 45.248710135709324,
+  "y": 10.757515479250635
  },
- "div_yield": 1.52888073719225,
- "implied_fcf_growth": 0.0389,
+ "div_yield": 1.512549598625298,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T01:06:39Z"
+  "fetched": "2026-12-22T03:09:55Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 23.206875106010063
  },
- "_generated_at": "2026-12-21T01:45:38"
+ "_generated_at": "2026-12-22T03:41:14"
 }

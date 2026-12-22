@@ -2,12 +2,12 @@
  "code": "DPZ",
  "name": "Domino's",
  "jp_sector": null,
- "gics_sector": "Consumer Discretionary",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 368.2799987792969,
- "price_date": "2026-12-18",
- "mcap": 12114959360,
+ "price": 365.7900085449219,
+ "price_date": "2026-12-21",
+ "mcap": null,
  "q_score": 97.8,
  "groups": {
   "業績": 105.76265307460524,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 94.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 80.61364759501197,
-  "fcf_yield": 93.90356336008928,
-  "per_cheap": 110.0,
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
   "pbr_cheap": null
  },
- "ev_ebit": 17.93530196453272,
- "fcf_yield": 5.542767252006696,
- "per_band_pos": 1.0,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 1.0196305835436452,
- "per_vs_sector": 0.6855036824324324,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
  "pbr_vs_sector": null,
  "price_chg": {
-  "d": 1.8924292529019393,
-  "w": -0.1139173891587908,
-  "m": 4.1692566267226505,
-  "3m": 24.444142644154155,
-  "6m": 24.794150337057363,
-  "9m": -1.3579770299543048,
-  "y": -15.998360590351746
+  "d": -0.6761133492528382,
+  "w": -0.0846756496655443,
+  "m": 3.835020385045773,
+  "3m": 23.111878889419792,
+  "6m": 29.24072010831622,
+  "9m": -0.275348768173056,
+  "y": -15.202723257200567
  },
- "div_yield": 2.16139894275667,
- "implied_fcf_growth": 0.0631,
+ "div_yield": 2.176111925982924,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [
@@ -69,7 +69,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T01:03:32Z"
+  "fetched": "2026-12-22T03:07:26Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -100,5 +100,5 @@
   "fcf_positive": 1,
   "fcf_payout": 35.27320760561366
  },
- "_generated_at": "2026-12-21T01:44:19"
+ "_generated_at": "2026-12-22T03:39:53"
 }

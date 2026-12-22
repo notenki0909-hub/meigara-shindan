@@ -2,16 +2,16 @@
  "code": "ETR",
  "name": "Entergy",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 103.16000366210938,
- "price_date": "2026-12-18",
- "mcap": 49292648448,
- "q_score": 88.0,
+ "price": 103.6500015258789,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 75.8,
  "groups": {
   "業績": 100.31854711211459,
-  "財務": 90.86492200470202,
+  "財務": 59.20369684418212,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,31 +22,31 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 50.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 72.72305810159156,
-  "fcf_yield": 20.0,
-  "per_cheap": 59.2,
-  "pbr_cheap": 68.3
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 24.353620414839725,
- "fcf_yield": -5.66149332175563,
- "per_band_pos": 0.06278119599785932,
- "pbr_band_pos": 0.002832998321257052,
- "ev_ebit_vs_sector": 1.0886732416110738,
- "per_vs_sector": 1.1239310426540283,
- "pbr_vs_sector": 1.0372427083333333,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -0.43431806349900626,
-  "w": 2.7080855780443613,
-  "m": -4.4814780906394684,
-  "3m": 1.555426070657595,
-  "6m": -8.05703523352408,
-  "9m": 3.26326535178878,
-  "y": 12.338017646889732
+  "d": 0.47498821866511776,
+  "w": 3.1959368841565583,
+  "m": -2.3827451233992436,
+  "3m": 2.4614450114953668,
+  "6m": -8.92715600620595,
+  "9m": 2.2794605007545155,
+  "y": 12.40646627805102
  },
- "div_yield": 2.636680790463228,
+ "div_yield": 2.5084418347556348,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -65,7 +65,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T01:05:39Z"
+  "fetched": "2026-12-22T03:09:06Z"
  },
  "etf_top": [
   {
@@ -80,10 +80,10 @@
   "op_margin": 110.0,
   "earnings_stability": 106.81180151816875,
   "equity_ratio": null,
-  "de": 92.52664158363248,
-  "net_de": 92.347105671872,
-  "debt_to_ocf": 99.93975712972983,
-  "interest_coverage": 78.64618363357377,
+  "de": 67.03196990035897,
+  "net_de": 51.581816239059194,
+  "debt_to_ocf": 59.91967617297309,
+  "interest_coverage": 58.28132506433723,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -102,5 +102,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-21T01:45:11"
+ "_generated_at": "2026-12-22T03:40:47"
 }

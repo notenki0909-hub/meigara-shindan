@@ -2,16 +2,16 @@
  "code": "CMCSA",
  "name": "Comcast",
  "jp_sector": null,
- "gics_sector": "Communication Services",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 26.6200008392334,
- "price_date": "2026-12-18",
- "mcap": 94527791104,
- "q_score": 99.1,
+ "price": 26.229999542236328,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 96.5,
  "groups": {
   "業績": 98.13809486900662,
-  "財務": 97.78503720889762,
+  "財務": 91.09930651829868,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
   "REIT品質": null
@@ -26,32 +26,32 @@
   "gap": -6.712147406739533
  },
  "q_cov": "高",
- "bt_score": 106.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 108.15924294061784,
-  "fcf_yield": 110.0,
-  "per_cheap": 99.9,
-  "pbr_cheap": 110.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 8.901005858925979,
- "fcf_yield": 20.348513146612667,
- "per_band_pos": 0.49747206297252455,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.5644264970783753,
- "per_vs_sector": 0.39087855072463773,
- "pbr_vs_sector": 0.1730606779661017,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 4.228660473733403,
-  "w": 0.9097865280592421,
-  "m": 5.467516167311359,
-  "3m": 16.092457413638606,
-  "6m": 19.265238365600457,
-  "9m": -8.270157066411087,
-  "y": -6.320777278859479
+  "d": -1.4650686878351804,
+  "w": 0.4595899237060497,
+  "m": 5.510856388773799,
+  "3m": 16.99375313549143,
+  "6m": 15.04386149101462,
+  "9m": -9.582904738752084,
+  "y": -7.540771899968424
  },
- "div_yield": 4.958677529621045,
- "implied_fcf_growth": -0.1239,
+ "div_yield": 5.032405730219311,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -70,7 +70,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T01:00:40Z"
+  "fetched": "2026-12-22T03:05:10Z"
  },
  "etf_top": [
   {
@@ -85,8 +85,8 @@
   "op_margin": 106.72690885952868,
   "earnings_stability": 100.31307035125239,
   "equity_ratio": null,
-  "de": 104.79009937772824,
-  "net_de": 104.18722273246901,
+  "de": 99.16039751091297,
+  "net_de": 83.07400183688844,
   "debt_to_ocf": 100.19736646553518,
   "interest_coverage": 81.96546025985808,
   "ocf_positive": 100.0,
@@ -107,5 +107,5 @@
   "fcf_positive": 1,
   "fcf_payout": 25.443202495451
  },
- "_generated_at": "2026-12-21T01:42:00"
+ "_generated_at": "2026-12-22T03:37:34"
 }

@@ -2,12 +2,12 @@
  "code": "ARES",
  "name": "Ares Management",
  "jp_sector": null,
- "gics_sector": "Financials",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 128.2899932861328,
- "price_date": "2026-12-18",
- "mcap": 42586660864,
+ "price": 131.75999450683594,
+ "price_date": "2026-12-21",
+ "mcap": null,
  "q_score": 64.9,
  "groups": {
   "業績": 64.25835523797396,
@@ -26,32 +26,32 @@
   "gap": -35.916250421832345
  },
  "q_cov": "高",
- "bt_score": 43.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 105.00611643164116,
-  "per_cheap": 20.0,
-  "pbr_cheap": 30.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 62.01405919015678,
- "fcf_yield": 7.5018349294923485,
+ "ev_ebit": null,
+ "fcf_yield": null,
  "per_band_pos": null,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 2.62771437246427,
- "per_vs_sector": 5.932485317919075,
- "pbr_vs_sector": 4.927124,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 2.0848214811504118,
-  "w": -1.1176292166163448,
-  "m": 0.24221747231454316,
-  "3m": 1.2789098765335405,
-  "6m": 1.8983254418488915,
-  "9m": 21.17690559923462,
-  "y": -23.868021204565125
+  "d": 2.7048105092372765,
+  "w": 5.712447971801593,
+  "m": 5.899370234617685,
+  "3m": 5.644638564166549,
+  "6m": 9.090905645398273,
+  "9m": 23.002232196115322,
+  "y": -20.940842666744796
  },
- "div_yield": 4.209213720945529,
- "implied_fcf_growth": 0.0216,
+ "div_yield": 4.098360826601157,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "lev_roe": true,
@@ -71,7 +71,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T00:55:55Z"
+  "fetched": "2026-12-22T03:01:22Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -102,5 +102,5 @@
   "fcf_positive": 1,
   "fcf_payout": 54.986179021347624
  },
- "_generated_at": "2026-12-21T01:39:57"
+ "_generated_at": "2026-12-22T03:35:31"
 }

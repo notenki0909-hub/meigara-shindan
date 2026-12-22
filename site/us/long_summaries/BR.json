@@ -2,15 +2,15 @@
  "code": "BR",
  "name": "Broadridge Financial Solutions",
  "jp_sector": null,
- "gics_sector": "Information Technology",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 191.50999450683594,
- "price_date": "2026-12-18",
- "mcap": 21660975104,
- "q_score": 99.8,
+ "price": 192.25999450683594,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 101.7,
  "groups": {
-  "業績": 103.3164938413606,
+  "業績": 107.84818807265893,
   "財務": 94.30345964187649,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 102.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 102.523653877128,
-  "fcf_yield": 95.89686023397962,
-  "per_cheap": 110.0,
-  "pbr_cheap": 109.8
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 19.049419578656003,
- "fcf_yield": 5.692264517548471,
- "per_band_pos": 1.0,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.7616721143005198,
- "per_vs_sector": 0.5398297193877551,
- "pbr_vs_sector": 0.6172759701492536,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.2775153372885253,
-  "w": -2.7719991267854516,
-  "m": 3.5749058023507363,
-  "3m": 16.33458886358632,
-  "6m": 40.58874819458573,
-  "9m": 9.835968018152318,
-  "y": -16.287104545947816
+  "d": 0.39162446948597385,
+  "w": -0.8099919049617488,
+  "m": 5.672195189044937,
+  "3m": 17.93644305486901,
+  "6m": 41.025447021626114,
+  "9m": 12.53804649268455,
+  "y": -15.158203967608353
  },
- "div_yield": 2.2766435826117526,
- "implied_fcf_growth": 0.0594,
+ "div_yield": 2.1481327982942156,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,13 +66,13 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T00:58:50Z"
+  "fetched": "2026-12-22T03:03:42Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 104.72100965188547,
   "eps_cagr": 110.0,
-  "op_margin": 89.580569227477,
+  "op_margin": 107.70734615267035,
   "earnings_stability": 108.96439648607989,
   "equity_ratio": null,
   "de": 90.46680278814335,
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 35.969180859691804
  },
- "_generated_at": "2026-12-21T01:40:42"
+ "_generated_at": "2026-12-22T03:36:16"
 }

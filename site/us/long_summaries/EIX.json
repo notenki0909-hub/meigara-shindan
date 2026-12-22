@@ -2,16 +2,16 @@
  "code": "EIX",
  "name": "Edison International",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 63.70000076293945,
- "price_date": "2026-12-18",
- "mcap": 24510947328,
- "q_score": 77.1,
+ "price": 63.650001525878906,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 62.2,
  "groups": {
   "業績": 77.72994714554711,
-  "財務": 85.88193490999305,
+  "財務": 47.30532605205093,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -26,31 +26,31 @@
   "gap": -18.930863067838654
  },
  "q_cov": "高",
- "bt_score": 79.2,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 108.22248227173701,
-  "fcf_yield": 20.0,
-  "per_cheap": 109.3,
-  "pbr_cheap": 107.1
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 12.576707505343512,
- "fcf_yield": -2.9170639161025904,
- "per_band_pos": 0.9440842813165415,
- "pbr_band_pos": 0.7692594992313919,
- "ev_ebit_vs_sector": 0.5622131204892048,
- "per_vs_sector": 0.3215077014218009,
- "pbr_vs_sector": 0.5735638333333334,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.5842395723780536,
-  "w": 5.080834518845023,
-  "m": 1.0950681793153505,
-  "3m": 15.923566657894138,
-  "6m": -11.772848399697445,
-  "9m": -8.673834031628026,
-  "y": 6.986899199605534
+  "d": -0.07849173698853962,
+  "w": 1.2245554145738025,
+  "m": 0.9996843280530632,
+  "3m": 15.622166045424212,
+  "6m": -12.73649657880137,
+  "9m": -9.933489210349544,
+  "y": 5.783618851312644
  },
- "div_yield": 5.8398743413583905,
+ "div_yield": 5.517674651699869,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -68,7 +68,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T01:04:28Z"
+  "fetched": "2026-12-22T03:08:10Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -77,10 +77,10 @@
   "op_margin": 110.0,
   "earnings_stability": 110.0,
   "equity_ratio": null,
-  "de": 74.54804027532852,
-  "net_de": 71.32632428155495,
-  "debt_to_ocf": 88.36379310344827,
-  "interest_coverage": 109.28958197964046,
+  "de": 45.45764833039422,
+  "net_de": 28.458956709710446,
+  "debt_to_ocf": 44.48505747126437,
+  "interest_coverage": 70.81964169683468,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -99,5 +99,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-21T01:44:44"
+ "_generated_at": "2026-12-22T03:40:20"
 }

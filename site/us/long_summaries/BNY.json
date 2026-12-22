@@ -2,81 +2,87 @@
  "code": "BNY",
  "name": "BNY Mellon",
  "jp_sector": null,
- "gics_sector": "Financials",
- "is_simple": true,
+ "gics_sector": "Industrials",
+ "is_simple": false,
  "is_reit": false,
- "price": 140.61000061035156,
- "price_date": "2026-12-18",
- "mcap": 94616256512,
- "q_score": 105.2,
+ "price": 140.0500030517578,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 101.5,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "金融品質": 105.2,
+  "業績": 107.05664161203669,
+  "財務": 94.76986286496549,
+  "キャッシュフロー": 103.33333333333333,
+  "金融品質": null,
   "REIT品質": null
  },
- "is_fin_simple": true,
+ "is_fin_simple": false,
  "is_reit_us": false,
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 72.2,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 73.9,
-  "pbr_cheap": 70.5
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
- "per_band_pos": 0.05854056785725502,
- "pbr_band_pos": 0.0,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.9000826011560693,
- "pbr_vs_sector": 0.9626206399999999,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.9259210582230226,
-  "w": 1.72912702108301,
-  "m": -4.8646835540919415,
-  "3m": -8.629539821929566,
-  "6m": -3.9811538745278208,
-  "9m": 22.33338926717987,
-  "y": 23.820010244189007
+  "d": -0.3982629657655501,
+  "w": 2.781453616403695,
+  "m": -3.30042029887756,
+  "3m": -6.739025931000031,
+  "6m": -4.915466470495544,
+  "9m": 20.359231967294058,
+  "y": 22.36785215039607
  },
- "div_yield": 1.6499537656848597,
- "implied_fcf_growth": 0.0648,
+ "div_yield": 1.7293823257575436,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
-   "cutoff": [],
+   "lev_roe": true,
+   "cutoff": [
+    "自己資本比率が10%未満（9.4%）"
+   ],
    "value_trap": []
   },
   "raw": {
    "roe": 12.522284656872701,
    "roa": 1.174888841837815,
    "leverage": 10.658271838963735,
+   "ocf_ni": 1.2128311407460803,
+   "accrual": -0.26588200332296225,
+   "capex_da": 0.8385529157667386,
    "shares_chg_pct": -14.869078598583007
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T00:58:40Z"
+  "fetched": "2026-12-22T03:03:34Z"
  },
  "etf_top": [],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
+  "rev_cagr": 104.11328322407337,
+  "eps_cagr": 110.0,
   "op_margin": null,
   "earnings_stability": null,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
+  "de": 102.26005912486178,
+  "net_de": 110.0,
+  "debt_to_ocf": 72.04952947003467,
   "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 110.0
  },
  "metric_raw": {
   "rev_cagr": 6.70195490166603,
@@ -92,5 +98,5 @@
   "fcf_positive": 1,
   "fcf_payout": 32.54780761058528
  },
- "_generated_at": "2026-12-21T01:40:41"
+ "_generated_at": "2026-12-22T03:36:16"
 }

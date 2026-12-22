@@ -2,16 +2,16 @@
  "code": "ATO",
  "name": "Atmos Energy",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 162.99000549316406,
- "price_date": "2026-12-18",
- "mcap": 27742640128,
- "q_score": 96.8,
+ "price": 163.47999572753906,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 91.3,
  "groups": {
   "業績": 106.9456436342647,
-  "財務": 106.69797827119143,
+  "財務": 92.37296027665712,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,31 +22,31 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 71.4,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 91.08504598148073,
-  "fcf_yield": 20.0,
-  "per_cheap": 103.0,
-  "pbr_cheap": 107.2
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 20.759490812199914,
- "fcf_yield": -7.56321312722613,
- "per_band_pos": 0.7730324110077579,
- "pbr_band_pos": 0.9221859022134604,
- "ev_ebit_vs_sector": 0.9280058476620435,
- "per_vs_sector": 0.9098522274881516,
- "pbr_vs_sector": 0.7480669166666667,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.165931827947019,
-  "w": -0.9420127970184988,
-  "m": -5.0506804054432415,
-  "3m": 2.982246220564755,
-  "6m": -3.891733585262158,
-  "9m": -9.69582772862334,
-  "y": -3.6531256976248594
+  "d": 0.3006259389294552,
+  "w": -1.4230587689734286,
+  "m": -3.0885094780153666,
+  "3m": 3.9023767208324234,
+  "6m": -4.44795182257316,
+  "9m": -9.694527520355312,
+  "y": -3.5060810445074475
  },
- "div_yield": 2.509356317661783,
+ "div_yield": 2.5018351522448796,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T00:56:15Z"
+  "fetched": "2026-12-22T03:01:40Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -75,10 +75,10 @@
   "op_margin": 110.0,
   "earnings_stability": 110.0,
   "equity_ratio": null,
-  "de": 107.45635975377363,
-  "net_de": 107.44378022770002,
-  "debt_to_ocf": 101.89177310329211,
-  "interest_coverage": 110.0,
+  "de": 102.94763170452833,
+  "net_de": 92.75263300188006,
+  "debt_to_ocf": 70.08945655089124,
+  "interest_coverage": 103.70211984932887,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -97,5 +97,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-21T01:39:57"
+ "_generated_at": "2026-12-22T03:35:31"
 }

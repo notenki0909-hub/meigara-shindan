@@ -2,54 +2,55 @@
  "code": "FITB",
  "name": "Fifth Third Bancorp",
  "jp_sector": null,
- "gics_sector": "Financials",
- "is_simple": true,
+ "gics_sector": "Industrials",
+ "is_simple": false,
  "is_reit": false,
- "price": 46.529998779296875,
- "price_date": "2026-12-18",
- "mcap": 42046636032,
- "q_score": 84.5,
+ "price": 46.689998626708984,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "q_score": 98.9,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "金融品質": 84.5,
+  "業績": 94.71312230171347,
+  "財務": 100.8425710136819,
+  "キャッシュフロー": 103.33333333333333,
+  "金融品質": null,
   "REIT品質": null
  },
- "is_fin_simple": true,
+ "is_fin_simple": false,
  "is_reit_us": false,
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 90.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 71.2,
-  "pbr_cheap": 109.9
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.9907547480387305,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.8905945086705201,
- "pbr_vs_sector": 0.54278212,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 1.2181804301139465,
-  "w": 0.4533659021075609,
-  "m": -10.467581900381283,
-  "3m": -12.718068691311279,
-  "6m": -13.206494591398322,
-  "9m": 5.295316192143007,
-  "y": -2.554976378435869
+  "d": 0.34386385473816894,
+  "w": 2.2334147113175273,
+  "m": -8.18092423253315,
+  "3m": -11.504927763325645,
+  "6m": -14.59667058626184,
+  "9m": 2.909410901256515,
+  "y": -2.035252253060582
  },
- "div_yield": 3.610573918062301,
- "implied_fcf_growth": -0.0045,
+ "div_yield": 3.469693826620248,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
+   "lev_roe": true,
    "cutoff": [],
    "value_trap": []
   },
@@ -57,26 +58,31 @@
    "roe": 11.609280058921009,
    "roa": 1.1764376609321938,
    "leverage": 9.86816424231265,
-   "shares_chg_pct": -3.2467883298964217
+   "ocf_ni": 1.7898493259318002,
+   "accrual": -0.9323594732543418,
+   "capex_da": 1.279783393501805,
+   "shares_chg_pct": -3.2467883298964217,
+   "sbc_rev_pct": 1.8478630540755017,
+   "fcf_less_sbc_pct": 41.28783584627593
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T01:07:24Z"
+  "fetched": "2026-12-22T03:10:32Z"
  },
  "etf_top": [],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
+  "rev_cagr": 99.44305425762144,
+  "eps_cagr": 89.98319034580548,
   "op_margin": null,
   "earnings_stability": null,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
+  "de": 103.57438777389063,
+  "net_de": 100.18504879396059,
+  "debt_to_ocf": 98.7682764731945,
   "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 110.0
  },
  "metric_raw": {
   "rev_cagr": 2.874687207964821,
@@ -92,5 +98,5 @@
   "fcf_positive": 1,
   "fcf_payout": 30.565045992115635
  },
- "_generated_at": "2026-12-21T01:46:03"
+ "_generated_at": "2026-12-22T03:41:40"
 }

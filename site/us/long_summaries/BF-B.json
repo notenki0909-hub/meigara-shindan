@@ -2,12 +2,12 @@
  "code": "BF-B",
  "name": "Brown–Forman",
  "jp_sector": null,
- "gics_sector": "Consumer Staples",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 27.360000610351562,
- "price_date": "2026-12-18",
- "mcap": 12554526720,
+ "price": 27.280000686645508,
+ "price_date": "2026-12-21",
+ "mcap": null,
  "q_score": 97.4,
  "groups": {
   "業績": 91.77064938501937,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 106.4,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 106.7923200716601,
-  "fcf_yield": 103.7099074545334,
-  "per_cheap": 108.6,
-  "pbr_cheap": 106.9
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 12.802540555555556,
- "fcf_yield": 7.112972236360019,
- "per_band_pos": 0.9510896517340562,
- "pbr_band_pos": 0.7552202661512208,
- "ev_ebit_vs_sector": 0.6122687974918964,
- "per_vs_sector": 0.740019493670886,
- "pbr_vs_sector": 0.4594828787878788,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.8106161593615768,
-  "w": -5.131759828037041,
-  "m": -11.053314672403259,
-  "3m": 4.627154911940656,
-  "6m": 0.3668392539622145,
-  "9m": 20.000006692451567,
-  "y": -5.131759828037041
+  "d": -0.29239737544372035,
+  "w": -4.51522233797016,
+  "m": -9.428951107094896,
+  "3m": 2.7108480240233934,
+  "6m": 0.14684624032101912,
+  "9m": 18.97078204786522,
+  "y": -5.474705094563781
  },
- "div_yield": 3.435672437976314,
- "implied_fcf_growth": 0.0289,
+ "div_yield": 3.405425134225811,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T00:57:50Z"
+  "fetched": "2026-12-22T03:02:55Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 47.816349384098544
  },
- "_generated_at": "2026-12-21T01:40:32"
+ "_generated_at": "2026-12-22T03:36:07"
 }

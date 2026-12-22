@@ -5,9 +5,9 @@
  "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 60.86000061035156,
- "price_date": "2026-12-18",
- "mcap": 8175260672,
+ "price": 60.45000076293945,
+ "price_date": "2026-12-21",
+ "mcap": null,
  "q_score": 105.1,
  "groups": {
   "業績": 103.13611140423882,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 101.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 109.92480125756971,
-  "fcf_yield": 102.26228707585362,
-  "per_cheap": 110.0,
-  "pbr_cheap": 84.4
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 11.253929494505494,
- "fcf_yield": 6.678686122756086,
- "per_band_pos": 1.0,
- "pbr_band_pos": 0.20602096512360624,
- "ev_ebit_vs_sector": 0.50263195598506,
- "per_vs_sector": 0.5131188392857142,
- "pbr_vs_sector": 0.6692884179104477,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.5617980006876744,
-  "w": -5.320470183404568,
-  "m": -5.716502350042518,
-  "3m": 6.846912901271529,
-  "6m": 3.697396548677112,
-  "9m": -5.03978142003646,
-  "y": -10.60517189558846
+  "d": -0.6736770346702503,
+  "w": -4.577739196578367,
+  "m": -5.116933555768533,
+  "3m": 3.937415614744433,
+  "6m": 5.2402545407284284,
+  "9m": -7.100044496007962,
+  "y": -11.350639978518206
  },
- "div_yield": 2.4975353019327216,
- "implied_fcf_growth": 0.0376,
+ "div_yield": 2.4152191589302565,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-21T00:55:30Z"
+  "fetched": "2026-12-22T03:01:02Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 35.84249084249084
  },
- "_generated_at": "2026-12-21T01:39:35"
+ "_generated_at": "2026-12-22T03:35:10"
 }
