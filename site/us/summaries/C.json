@@ -1,67 +1,78 @@
 {
  "code": "C",
- "name": "Citigroup Inc.",
- "asof": "2026-12-21",
- "data_fetched_at": "2026-12-21T00:59:00",
- "gics_sector": "Financials",
- "industry": "Banks - Diversified",
- "is_simple": true,
+ "name": "C",
+ "asof": "2026-12-22",
+ "data_fetched_at": "2026-12-22T03:03:50",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
  "is_reit": false,
- "price": 110.44000244140625,
- "price_date": "2026-12-18",
- "mcap": 182800793600,
- "sel_score": 72.4,
- "tim_score": 62.0,
+ "price": 110.6500015258789,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "sel_score": 79.9,
+ "tim_score": 49.5,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア最下位（割高水準）",
- "comment": "選定は中位、買い時は最下位（割高水準）。",
+ "comment": "※データ不足（銘柄選定 と 買い時のカバレッジ低）。点数は目安、参考程度に。　選定は中位、買い時は最下位（割高水準）。",
  "cov_sel": [
-  6,
-  6,
-  "高"
+  11,
+  17,
+  "低"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 87.2,
+  "業績": 93.5,
+  "財務": 95.0,
+  "キャッシュフロー": 20.0,
+  "配当の持続力": 83.6,
   "配当利回りセオリー": 40.0,
-  "利回り水準とChowder": 66.9,
-  "株価バリュエーション": 97.9,
-  "金利スプレッド": null,
-  "金融品質": 66.0
+  "利回り水準とChowder": 64.5,
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
- "div_yield": 2.4266569546862056,
- "total_yield": 12.410202233999478,
+ "div_yield": 2.295526403048393,
+ "total_yield": null,
  "streak_up": 4,
  "streak_flat": 15,
- "payout_ni": 24.069999,
- "roe": 9.353,
- "chowder": 6.9084723203655365,
+ "payout_ni": 35.72433192686357,
+ "roe": null,
+ "chowder": 6.777341768727725,
  "dgr5": 4.481815365679331,
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
  "interest_coverage": null,
- "per_vs_sector": 0.6222041907514451,
- "pbr_vs_sector": 0.38211227999999997,
- "per_band_pos": 0.33842910381769403,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-01-14",
  "earn_disc_date": "2026-10-13",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
+  "銘柄選定スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ 営業キャッシュフローが2期連続マイナス",
+  "⚠ 自己資本比率が10%未満（8.0%）"
  ],
  "roa": 0.54,
  "leverage": 12.52,
- "insight_flags": [],
- "kind": "fin",
- "_generated_at": "2026-12-21T00:59:03"
+ "insight_flags": [
+  {
+   "k": "ocf_neg",
+   "t": "営業キャッシュフローが2期連続マイナス"
+  },
+  {
+   "k": "low_equity",
+   "t": "自己資本比率が10%未満（8.0%）"
+  }
+ ],
+ "kind": "gen",
+ "_generated_at": "2026-12-22T03:03:52"
 }

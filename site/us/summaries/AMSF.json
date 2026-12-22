@@ -1,67 +1,83 @@
 {
  "code": "AMSF",
- "name": "AMERISAFE, Inc.",
- "asof": "2026-12-21",
- "data_fetched_at": "2026-12-21T00:55:20",
- "gics_sector": "Financials",
- "industry": "Insurance - Specialty",
- "is_simple": true,
+ "name": "AMSF",
+ "asof": "2026-12-22",
+ "data_fetched_at": "2026-12-22T03:00:54",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
  "is_reit": false,
- "price": 17.020000457763672,
- "price_date": "2026-12-18",
- "mcap": 315432000,
- "sel_score": 71.4,
- "tim_score": 95.1,
- "sel_label": "選定スコア中位（一部に弱点）",
+ "price": 19.3799991607666,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "sel_score": 61.6,
+ "tim_score": 86.5,
+ "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定・買い時とも中位水準。",
+ "comment": "※データ不足（銘柄選定 と 買い時のカバレッジ低）。点数は目安、参考程度に。　選定スコアが基準未達の水準。",
  "cov_sel": [
-  6,
-  6,
-  "高"
+  9,
+  17,
+  "低"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": null,
+  "業績": 83.3,
   "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 57.5,
-  "配当利回りセオリー": 106.2,
+  "キャッシュフロー": 73.3,
+  "配当の持続力": 35.5,
+  "配当利回りセオリー": 100.0,
   "利回り水準とChowder": 65.0,
-  "株価バリュエーション": 110.0,
-  "金利スプレッド": null,
-  "金融品質": 77.4
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
- "div_yield": 9.635722420042086,
- "total_yield": 13.472682525548185,
+ "div_yield": 8.462332667795263,
+ "total_yield": null,
  "streak_up": 0,
  "streak_flat": 0,
- "payout_ni": 75.35,
- "roe": 15.764,
- "chowder": -8.201720404044561,
+ "payout_ni": 66.12903225806451,
+ "roe": null,
+ "chowder": -9.375110156291385,
  "dgr5": -17.837442824086647,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 544.7993723380408,
  "interest_coverage": null,
- "per_vs_sector": 0.4471886705202312,
- "pbr_vs_sector": 0.5313354,
- "per_band_pos": 1.0,
- "yield_band_pos": 0.8498688525243219,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
+ "yield_band_pos": 0.6010217613004947,
  "next_earn": "2027-02-24",
  "earn_disc_date": "2026-10-28",
- "quarter_decel_factor": null,
- "quarter_decel_detail": null,
+ "quarter_decel_factor": 0.9975216896473637,
+ "quarter_decel_detail": {
+  "rev_yoy_q": -2.6397970137601257,
+  "profit_yoy_q": -47.922998986828766,
+  "gap": -5.123915517631817
+ },
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
+  "銘柄選定スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "直近四半期の増収率が年次トレンドから大きく下振れ（年率+2.5%に対し直近四半期は-2.6%）、かつ営業利益/純利益も前年同期比マイナス（-47.9%）だったため、業績スコアを0%減点しています。年次決算にはまだ反映されていない直近の変化のため、最新の決算内容もあわせてご確認ください。",
+  "⚠ FCF配当性向が100%超（545%：フリーCFで配当を賄えていない）",
+  "⚠ バリュートラップ注意：買い時が高い（86）のに質が低め（選定62）。安さの理由を確認"
  ],
  "roa": 4.17,
  "leverage": 4.49,
- "insight_flags": [],
- "kind": "fin",
- "_generated_at": "2026-12-21T00:55:23"
+ "insight_flags": [
+  {
+   "k": "fcf_payout",
+   "t": "FCF配当性向が100%超（545%：フリーCFで配当を賄えていない）"
+  },
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：買い時が高い（86）のに質が低め（選定62）。安さの理由を確認"
+  }
+ ],
+ "kind": "gen",
+ "_generated_at": "2026-12-22T03:00:56"
 }

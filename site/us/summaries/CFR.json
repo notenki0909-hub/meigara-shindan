@@ -1,67 +1,82 @@
 {
  "code": "CFR",
- "name": "Cullen/Frost Bankers, Inc.",
- "asof": "2026-12-21",
- "data_fetched_at": "2026-12-21T00:59:59",
- "gics_sector": "Financials",
- "industry": "Banks - Regional",
- "is_simple": true,
+ "name": "CFR",
+ "asof": "2026-12-22",
+ "data_fetched_at": "2026-12-22T03:04:37",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
  "is_reit": false,
- "price": 129.89999389648438,
- "price_date": "2026-12-18",
- "mcap": 8077249536,
- "sel_score": 100.8,
- "tim_score": 101.3,
+ "price": 129.72000122070312,
+ "price_date": "2026-12-21",
+ "mcap": null,
+ "sel_score": 100.7,
+ "tim_score": 99.1,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "選定・買い時とも上位水準。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも上位水準。",
  "cov_sel": [
-  6,
-  6,
-  "高"
+  12,
+  17,
+  "中"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 106.1,
-  "配当利回りセオリー": 105.0,
-  "利回り水準とChowder": 90.6,
-  "株価バリュエーション": 106.9,
-  "金利スプレッド": null,
-  "金融品質": 98.5
+  "業績": 102.0,
+  "財務": 108.9,
+  "キャッシュフロー": 73.3,
+  "配当の持続力": 105.6,
+  "配当利回りセオリー": 104.6,
+  "利回り水準とChowder": 90.4,
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
- "div_yield": 3.171670664806324,
- "total_yield": 5.1257021615002,
+ "div_yield": 3.1529447745235153,
+ "total_yield": null,
  "streak_up": 33,
  "streak_flat": 33,
- "payout_ni": 37.769999999999996,
- "roe": 16.349000999999998,
- "chowder": 9.997234937186294,
+ "payout_ni": 41.229838709677416,
+ "roe": null,
+ "chowder": 9.978509046903485,
  "dgr5": 6.825564272379969,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 205.79374366787877,
  "interest_coverage": null,
- "per_vs_sector": 0.7017448554913295,
- "pbr_vs_sector": 0.8421666,
- "per_band_pos": 0.8734087787257173,
- "yield_band_pos": 0.8015752777775812,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
+ "yield_band_pos": 0.7821337774307454,
  "next_earn": "2027-01-28",
  "earn_disc_date": "2026-10-29",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ ROEは高いがROAが低い（借入に頼って高く見えている可能性）",
+  "⚠ 自己資本比率が10%未満（8.6%）",
+  "⚠ FCF配当性向が100%超（206%：フリーCFで配当を賄えていない）"
  ],
  "roa": 1.22,
  "leverage": 11.6,
- "insight_flags": [],
- "kind": "fin",
- "_generated_at": "2026-12-21T01:00:02"
+ "insight_flags": [
+  {
+   "k": "lev_roe",
+   "t": "ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
+  },
+  {
+   "k": "low_equity",
+   "t": "自己資本比率が10%未満（8.6%）"
+  },
+  {
+   "k": "fcf_payout",
+   "t": "FCF配当性向が100%超（206%：フリーCFで配当を賄えていない）"
+  }
+ ],
+ "kind": "gen",
+ "_generated_at": "2026-12-22T03:04:39"
 }
