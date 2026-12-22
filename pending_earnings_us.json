@@ -158,5 +158,24 @@
   "attempts": 0,
   "next_retry_at": "2026-12-18T15:51:04",
   "resolved_at": "2026-12-18T15:51:04"
+ },
+ "KBH": {
+  "ticker": "KBH",
+  "name": "KB Home",
+  "target_date": "2026-12-22",
+  "detected_at": "2026-12-22T16:57:19",
+  "status": "pending",
+  "attempts": 1,
+  "next_retry_at": "2026-12-22T22:57:19"
+ },
+ "PAYX": {
+  "ticker": "PAYX",
+  "name": "Paychex",
+  "target_date": "2026-12-22",
+  "detected_at": "2026-12-22T16:57:19",
+  "status": "resolved",
+  "attempts": 0,
+  "next_retry_at": "2026-12-22T16:57:19",
+  "resolved_at": "2026-12-22T16:57:19"
  }
 }
