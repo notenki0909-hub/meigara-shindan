@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 4270.0,
+ "price": 4203.0,
  "price_date": "2026-12-22",
- "mcap": 757448900608,
+ "mcap": 745563815936,
  "q_score": 102.6,
  "groups": {
   "業績": 98.62029163723469,
@@ -22,47 +22,49 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 43.1,
+ "bt_score": 44.7,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 53.537901633245276,
-  "fcf_yield": 58.67367595334779,
+  "ev_ebit_vs_sector": 59.3951368158801,
+  "fcf_yield": 59.2901757129371,
   "per_cheap": 30.0,
   "pbr_cheap": 30.0
  },
- "ev_ebit": 21.662807538624946,
- "fcf_yield": 2.9005256965010844,
+ "ev_ebit": 21.321625260111958,
+ "fcf_yield": 2.9467631784702824,
  "per_band_pos": 0.0,
  "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.2565433607091037,
- "per_vs_sector": 1.6840003314917125,
- "pbr_vs_sector": 2.2280524,
+ "ev_ebit_vs_sector": 1.205292552861049,
+ "per_vs_sector": 1.657576906077348,
+ "pbr_vs_sector": 2.19309235,
  "price_chg": {
-  "d": -0.7899628252788116,
-  "w": 2.422643319740936,
-  "m": 8.762098828323994,
-  "3m": 25.66215420835787,
-  "6m": 44.42753255538643,
-  "9m": 82.98692950503535,
-  "y": 50.883392226148416
+  "d": -2.346654275092941,
+  "w": 0.8155432957543729,
+  "m": 7.055527254202754,
+  "3m": 23.690406121247797,
+  "6m": 42.1613394216134,
+  "9m": 80.11570602099849,
+  "y": 48.51590106007067
  },
- "div_yield": 1.0070257611241218,
- "implied_fcf_growth": 0.1511,
+ "div_yield": 1.023078753271473,
+ "implied_fcf_growth": 0.149,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": []
   },
   "raw": {
-   "roe": null,
-   "roa": null,
+   "roe": 15.308182548874417,
+   "roa": 6.971951356601995,
    "leverage": 2.195681203997291,
+   "ocf_ni": 2.0861584256656194,
+   "accrual": -7.968842891981412,
    "capex_da": 0.8719471139132031,
    "shares_chg_pct": -1.9015022357651734
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T00:59:55Z"
+  "fetched": "2026-12-22T23:30:41Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -93,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 29.827036868456986
  },
- "_generated_at": "2026-12-22T00:59:58"
+ "_generated_at": "2026-12-22T23:30:43"
 }

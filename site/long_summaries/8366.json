@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": true,
  "is_reit": false,
- "price": 1825.0,
+ "price": 1806.5,
  "price_date": "2026-12-22",
- "mcap": 419516710912,
+ "mcap": 415264079872,
  "q_score": 78.2,
  "groups": {
   "業績": null,
@@ -22,37 +22,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 69.7,
+ "bt_score": 70.2,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 65.8,
-  "pbr_cheap": 73.6
+  "per_cheap": 66.6,
+  "pbr_cheap": 73.7
  },
  "ev_ebit": null,
  "fcf_yield": null,
  "per_band_pos": 0.0,
  "pbr_band_pos": 0.0,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 1.0030420958083834,
- "pbr_vs_sector": 0.7119201,
+ "per_vs_sector": 0.9928743113772456,
+ "pbr_vs_sector": 0.70470333,
  "price_chg": {
-  "d": 0.6618863761720828,
-  "w": 3.8998007401081614,
-  "m": -5.2686218531014735,
-  "3m": -37.11233631977946,
-  "6m": -18.816725978647685,
-  "9m": 6.4760793465577615,
-  "y": 29.432624113475182
+  "d": -0.35852178709321336,
+  "w": 2.8465698832906394,
+  "m": -6.228912535686481,
+  "3m": -37.74982770503102,
+  "6m": -19.639679715302492,
+  "9m": 5.396732788798131,
+  "y": 28.12056737588653
  },
- "div_yield": 2.328767123287671,
+ "div_yield": 2.352615554940493,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.71倍（1倍割れ）かつROE 4.2%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.70倍（1倍割れ）かつROE 4.2%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -63,7 +63,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T01:15:38Z"
+  "fetched": "2026-12-22T23:43:45Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -94,5 +94,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-22T01:15:41"
+ "_generated_at": "2026-12-22T23:43:47"
 }

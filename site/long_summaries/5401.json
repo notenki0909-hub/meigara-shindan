@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 690.4000244140625,
+ "price": 695.0,
  "price_date": "2026-12-22",
- "mcap": 3608218173440,
+ "mcap": 3632258875392,
  "q_score": 71.7,
  "groups": {
   "業績": 69.01291929247392,
@@ -22,37 +22,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 54.7,
+ "bt_score": 54.6,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
   "fcf_yield": 20.0,
   "per_cheap": 72.8,
-  "pbr_cheap": 106.1
+  "pbr_cheap": 105.8
  },
- "ev_ebit": 19.409607230520905,
- "fcf_yield": -4.786739373781718,
+ "ev_ebit": 19.46568328541972,
+ "fcf_yield": -4.755057553031932,
  "per_band_pos": 0.0,
- "pbr_band_pos": 0.8699107827021758,
- "ev_ebit_vs_sector": 1.6603598999590168,
- "per_vs_sector": 0.8106788709677418,
- "pbr_vs_sector": 0.7789406249999999,
+ "pbr_band_pos": 0.8473044285227567,
+ "ev_ebit_vs_sector": 1.6440610882955844,
+ "per_vs_sector": 0.8124132258064516,
+ "pbr_vs_sector": 0.7841305375,
  "price_chg": {
-  "d": 0.9061695551614735,
-  "w": 1.410111162342309,
-  "m": 3.508249537340702,
-  "3m": 1.1278763833823202,
-  "6m": 23.838569401625563,
-  "9m": 16.38570637336867,
-  "y": 9.953813914615338
+  "d": 1.5784840105645515,
+  "w": 2.0857832640486906,
+  "m": 4.197901049475261,
+  "3m": 1.8016680200730217,
+  "6m": 24.663677130044846,
+  "9m": 17.161157400219306,
+  "y": 10.686410730522455
  },
- "div_yield": 3.476245531765244,
+ "div_yield": 3.4532374100719423,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.62倍（1倍割れ）かつROE 0.3%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.63倍（1倍割れ）かつROE 0.3%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T01:04:36Z"
+  "fetched": "2026-12-22T23:34:36Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-22T01:04:39"
+ "_generated_at": "2026-12-22T23:34:38"
 }
