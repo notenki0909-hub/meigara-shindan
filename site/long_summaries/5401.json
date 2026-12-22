@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 673.7000122070312,
- "price_date": "2026-12-18",
- "mcap": 3520939425792,
+ "price": 690.4000244140625,
+ "price_date": "2026-12-22",
+ "mcap": 3608218173440,
  "q_score": 71.7,
  "groups": {
   "業績": 69.01291929247392,
@@ -22,37 +22,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 55.2,
+ "bt_score": 54.7,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
   "fcf_yield": 20.0,
-  "per_cheap": 73.2,
-  "pbr_cheap": 107.4
+  "per_cheap": 72.8,
+  "pbr_cheap": 106.1
  },
- "ev_ebit": 19.20602549424794,
- "fcf_yield": -4.905395382118773,
+ "ev_ebit": 19.409607230520905,
+ "fcf_yield": -4.786739373781718,
  "per_band_pos": 0.0,
- "pbr_band_pos": 0.9519819435439739,
- "ev_ebit_vs_sector": 1.6429448669159914,
- "per_vs_sector": 0.7875147580645161,
- "pbr_vs_sector": 0.7600989249999999,
+ "pbr_band_pos": 0.8699107827021758,
+ "ev_ebit_vs_sector": 1.6603598999590168,
+ "per_vs_sector": 0.8106788709677418,
+ "pbr_vs_sector": 0.7789406249999999,
  "price_chg": {
-  "d": 0.9590925417562124,
-  "w": 0.5522406279151015,
-  "m": -2.4330177831960564,
-  "3m": -1.5202402792075187,
-  "6m": 17.328456615240317,
-  "9m": 10.207758164588054,
-  "y": 7.6198102567142545
+  "d": 0.9061695551614735,
+  "w": 1.410111162342309,
+  "m": 3.508249537340702,
+  "3m": 1.1278763833823202,
+  "6m": 23.838569401625563,
+  "9m": 16.38570637336867,
+  "y": 9.953813914615338
  },
- "div_yield": 3.56241644131434,
+ "div_yield": 3.476245531765244,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.61倍（1倍割れ）かつROE 0.3%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.62倍（1倍割れ）かつROE 0.3%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-20T21:42:52Z"
+  "fetched": "2026-12-22T01:04:36Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-20T21:42:54"
+ "_generated_at": "2026-12-22T01:04:39"
 }

@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 3851.0,
- "price_date": "2026-12-18",
- "mcap": 420650057728,
+ "price": 3880.0,
+ "price_date": "2026-12-22",
+ "mcap": 423817773056,
  "q_score": 99.8,
  "groups": {
   "業績": 97.58812435579311,
@@ -22,37 +22,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 97.1,
+ "bt_score": 97.0,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": 110.0,
   "per_cheap": 110.0,
-  "pbr_cheap": 108.5
+  "pbr_cheap": 108.0
  },
- "ev_ebit": 10.24376920032163,
- "fcf_yield": 27.14964562630514,
+ "ev_ebit": 10.286220491235593,
+ "fcf_yield": 26.946722686146018,
  "per_band_pos": null,
- "pbr_band_pos": 0.8770556736956359,
+ "pbr_band_pos": 0.8374657366202546,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.5204549074074074,
- "pbr_vs_sector": 0.34928647058823525,
+ "per_vs_sector": 0.5243742129629629,
+ "pbr_vs_sector": 0.35191679411764704,
  "price_chg": {
-  "d": 1.0761154855642996,
-  "w": -0.20730759264058207,
-  "m": -0.43950361944157246,
-  "3m": -5.705190989226249,
-  "6m": -12.616292262309958,
-  "9m": -0.5423553719008267,
-  "y": 2.1756434067391917
+  "d": 0.0,
+  "w": -0.74187771808647,
+  "m": 5.664488017429203,
+  "3m": -7.132599329822886,
+  "6m": -12.316384180790962,
+  "9m": 4.6668465066091125,
+  "y": 5.092091007583965
  },
- "div_yield": 3.116073747078681,
- "implied_fcf_growth": -0.1711,
+ "div_yield": 3.0927835051546393,
+ "implied_fcf_growth": -0.1698,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.59倍（1倍割れ）かつROE 3.7%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.60倍（1倍割れ）かつROE 3.7%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -65,7 +65,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-20T21:07:27Z"
+  "fetched": "2026-12-22T00:16:09Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -96,5 +96,5 @@
   "fcf_positive": 1,
   "fcf_payout": 8.790333172803292
  },
- "_generated_at": "2026-12-20T21:42:25"
+ "_generated_at": "2026-12-22T01:04:05"
 }

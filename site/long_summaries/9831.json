@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 829.0,
- "price_date": "2026-12-18",
- "mcap": 551301283840,
+ "price": 838.5999755859375,
+ "price_date": "2026-12-22",
+ "mcap": 557685473280,
  "q_score": 68.6,
  "groups": {
   "業績": 43.20454294157305,
@@ -22,37 +22,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 47.6,
+ "bt_score": 47.4,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 32.177249591317285,
-  "per_cheap": 63.4,
+  "fcf_yield": 32.037848670952805,
+  "per_cheap": 62.5,
   "pbr_cheap": 75.0
  },
- "ev_ebit": 50.892198678708404,
- "fcf_yield": 0.9132937193487962,
+ "ev_ebit": 51.287113279722874,
+ "fcf_yield": 0.9028386503214603,
  "per_band_pos": 0.0,
  "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 3.650803348544362,
- "per_vs_sector": 1.032216563876652,
- "pbr_vs_sector": 0.427882015,
+ "ev_ebit_vs_sector": 3.679132946895472,
+ "per_vs_sector": 1.0441698678414097,
+ "pbr_vs_sector": 0.43283698,
  "price_chg": {
-  "d": -0.5756761649366449,
-  "w": -0.8847470346795561,
-  "m": 3.289312885262574,
-  "3m": 15.01110072689249,
-  "6m": 23.05180124373285,
-  "9m": 49.96382386145637,
-  "y": 74.34279705573081
+  "d": 1.2068549715957388,
+  "w": 0.431134800711086,
+  "m": 3.7101163623287414,
+  "3m": 16.731618469794984,
+  "6m": 26.314195623966086,
+  "9m": 55.87360141002555,
+  "y": 77.85789514017762
  },
- "div_yield": 2.0506634499396865,
- "implied_fcf_growth": 0.312,
+ "div_yield": 2.0271882297780826,
+ "implied_fcf_growth": 0.3136,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.86倍（1倍割れ）かつROE 2.3%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.87倍（1倍割れ）かつROE 2.3%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-20T21:55:19Z"
+  "fetched": "2026-12-22T01:19:40Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 178.987090367428
  },
- "_generated_at": "2026-12-20T21:55:21"
+ "_generated_at": "2026-12-22T01:19:43"
 }
