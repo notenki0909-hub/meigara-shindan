@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 3917.0,
- "price_date": "2026-12-22",
- "mcap": 427859345408,
+ "price": 3946.0,
+ "price_date": "2026-12-23",
+ "mcap": 431027027968,
  "q_score": 99.8,
  "groups": {
   "業績": 97.58812435579311,
@@ -22,37 +22,37 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 96.8,
+ "bt_score": 96.7,
  "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": 110.0,
   "per_cheap": 110.0,
-  "pbr_cheap": 107.3
+  "pbr_cheap": 106.8
  },
- "ev_ebit": 10.340382543661217,
- "fcf_yield": 26.69218312646552,
+ "ev_ebit": 10.382833395443582,
+ "fcf_yield": 26.49601825166257,
  "per_band_pos": null,
- "pbr_band_pos": 0.7869547123642565,
+ "pbr_band_pos": 0.7473652179758306,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.5254174537037036,
- "pbr_vs_sector": 0.355272705882353,
+ "per_vs_sector": 0.5332939814814814,
+ "pbr_vs_sector": 0.357903,
  "price_chg": {
-  "d": 0.953608247422677,
-  "w": 0.20465592223075646,
-  "m": 6.67211328976034,
-  "3m": -6.247008137865007,
-  "6m": -11.480225988700566,
-  "9m": 5.664958187213376,
-  "y": 6.094257854821228
+  "d": 0.7403625223385335,
+  "w": 3.7874802735402335,
+  "m": 5.564472980203328,
+  "3m": -7.82527446858211,
+  "6m": -9.826325411334548,
+  "9m": 7.549741073862082,
+  "y": 5.734190782422299
  },
- "div_yield": 3.0635690579525146,
- "implied_fcf_growth": -0.1682,
+ "div_yield": 3.0410542321338063,
+ "implied_fcf_growth": -0.167,
  "insight": {
   "flags": {
    "cutoff": [],
    "value_trap": [
-    "PBR 0.60倍（1倍割れ）かつROE 3.7%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+    "PBR 0.61倍（1倍割れ）かつROE 3.7%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
    ]
   },
   "raw": {
@@ -65,7 +65,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T22:54:21Z"
+  "fetched": "2026-12-23T22:38:04Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -96,5 +96,5 @@
   "fcf_positive": 1,
   "fcf_payout": 8.790333172803292
  },
- "_generated_at": "2026-12-22T23:34:10"
+ "_generated_at": "2026-12-23T23:13:10"
 }
