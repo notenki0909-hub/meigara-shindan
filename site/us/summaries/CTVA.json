@@ -1,66 +1,71 @@
 {
  "code": "CTVA",
- "name": "CTVA",
- "asof": "2026-12-22",
- "data_fetched_at": "2026-12-22T03:06:18",
- "gics_sector": "Industrials",
- "industry": "",
+ "name": "Corteva, Inc.",
+ "asof": "2026-12-23",
+ "data_fetched_at": "2026-12-23T02:02:42",
+ "gics_sector": "Materials",
+ "industry": "Agricultural Inputs",
  "is_simple": false,
  "is_reit": false,
  "price": 7.760000228881836,
  "price_date": "2026-12-21",
- "mcap": null,
- "sel_score": 96.1,
- "tim_score": 98.9,
+ "mcap": 5078328320,
+ "sel_score": 97.8,
+ "tim_score": 109.6,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも上位水準。",
+ "comment": "選定・買い時とも上位水準。",
  "cov_sel": [
-  15,
+  16,
   17,
   "高"
  ],
  "cov_tim": [
-  3,
   6,
-  "低"
+  6,
+  "高"
  ],
  "groups": {
-  "業績": 95.2,
+  "業績": 97.5,
   "財務": 105.7,
   "キャッシュフロー": 103.3,
-  "配当の持続力": 84.8,
+  "配当の持続力": 88.1,
   "配当利回りセオリー": 110.0,
-  "利回り水準とChowder": 81.4,
-  "株価バリュエーション": null,
+  "利回り水準とChowder": 110.0,
+  "株価バリュエーション": 108.3,
   "金利スプレッド": null
  },
- "div_yield": 1.6884148986536724,
- "total_yield": null,
+ "div_yield": 7.6030925592513166,
+ "total_yield": 28.6927097031858,
  "streak_up": 6,
  "streak_flat": 7,
- "payout_ni": 8.1888125,
+ "payout_ni": 55.379999999999995,
  "roe": null,
- "chowder": 11.780793596213861,
+ "chowder": 17.695471256811505,
  "dgr5": 10.09237869756019,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 16.873889875666073,
  "interest_coverage": 10.377777777777778,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
- "per_band_pos": null,
+ "per_vs_sector": 0.23684292490118575,
+ "pbr_vs_sector": 0.17197313103448278,
+ "per_band_pos": 0.7962416671169812,
  "yield_band_pos": 1.0,
  "next_earn": "2027-02-02",
  "earn_disc_date": "2026-11-12",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。"
+  "⚠ バリュートラップ注意：PBR 0.50倍（1倍割れ）かつROE 4.5%（5%未満）"
  ],
  "roa": 2.55,
  "leverage": 1.77,
- "insight_flags": [],
+ "insight_flags": [
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：PBR 0.50倍（1倍割れ）かつROE 4.5%（5%未満）"
+  }
+ ],
  "kind": "gen",
- "_generated_at": "2026-12-22T03:06:20"
+ "_generated_at": "2026-12-23T02:02:44"
 }

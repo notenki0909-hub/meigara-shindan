@@ -1,46 +1,47 @@
 {
  "code": "BANC",
- "name": "BANC",
- "asof": "2026-12-22",
- "data_fetched_at": "2026-12-22T03:02:19",
- "gics_sector": "Industrials",
- "industry": "",
- "is_simple": false,
+ "name": "Banc of California, Inc.",
+ "asof": "2026-12-23",
+ "data_fetched_at": "2026-12-23T01:59:01",
+ "gics_sector": "Financials",
+ "industry": "Banks - Regional",
+ "is_simple": true,
  "is_reit": false,
  "price": 14.579999923706055,
  "price_date": "2026-12-21",
- "mcap": null,
- "sel_score": 69.4,
- "tim_score": 108.4,
- "sel_label": "選定スコア中位（一部に弱点）",
+ "mcap": 2305587712,
+ "sel_score": 35.7,
+ "tim_score": 108.8,
+ "sel_label": "選定スコア基準未達",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
+ "comment": "買い時は上位（割安水準）だが、選定は最下位水準。低評価には理由があることが多い（バリュートラップの可能性）。",
  "cov_sel": [
-  12,
-  17,
-  "中"
+  6,
+  6,
+  "高"
  ],
  "cov_tim": [
-  3,
+  4,
   6,
-  "低"
+  "中"
  ],
  "groups": {
-  "業績": 39.3,
-  "財務": 74.8,
-  "キャッシュフロー": 102.9,
-  "配当の持続力": 75.8,
+  "業績": null,
+  "財務": null,
+  "キャッシュフロー": null,
+  "配当の持続力": 72.2,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 106.0,
-  "株価バリュエーション": null,
-  "金利スプレッド": null
+  "株価バリュエーション": 110.0,
+  "金利スプレッド": null,
+  "金融品質": 20.0
  },
  "div_yield": 3.29218108718611,
- "total_yield": null,
+ "total_yield": 11.43444342762662,
  "streak_up": 1,
  "streak_flat": 7,
- "payout_ni": 40.67796610169492,
- "roe": null,
+ "payout_ni": 32.06,
+ "roe": -0.263,
  "chowder": 18.16201658688962,
  "dgr5": 14.869835499703509,
  "ocf_positive": 1,
@@ -48,7 +49,7 @@
  "fcf_payout": 44.16346141559222,
  "interest_coverage": null,
  "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "pbr_vs_sector": 0.32354904,
  "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-01-20",
@@ -56,11 +57,17 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。"
+  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。",
+  "⚠ バリュートラップ注意：買い時が高い（109）のに質が低め（選定36）。安さの理由を確認"
  ],
  "roa": 0.66,
  "leverage": 9.83,
- "insight_flags": [],
- "kind": "gen",
- "_generated_at": "2026-12-22T03:02:21"
+ "insight_flags": [
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：買い時が高い（109）のに質が低め（選定36）。安さの理由を確認"
+  }
+ ],
+ "kind": "fin",
+ "_generated_at": "2026-12-23T01:59:02"
 }

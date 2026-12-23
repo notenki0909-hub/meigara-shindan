@@ -1,77 +1,64 @@
 {
  "code": "CME",
- "name": "CME",
- "asof": "2026-12-22",
- "data_fetched_at": "2026-12-22T03:05:14",
- "gics_sector": "Industrials",
- "industry": "",
+ "name": "CME Group Inc.",
+ "asof": "2026-12-23",
+ "data_fetched_at": "2026-12-23T02:01:43",
+ "gics_sector": "Financials",
+ "industry": "Financial Data & Stock Exchanges",
  "is_simple": false,
  "is_reit": false,
  "price": 313.80999755859375,
  "price_date": "2026-12-21",
- "mcap": null,
- "sel_score": 90.5,
- "tim_score": 83.6,
+ "mcap": 113554522112,
+ "sel_score": 95.7,
+ "tim_score": 73.3,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定は上位水準、買い時は中位（妥当水準）。",
+ "tim_label": "買い時スコア下位（やや割高水準）",
+ "comment": "選定は上位水準だが、買い時は下位（やや割高水準）。",
  "cov_sel": [
-  14,
+  16,
   17,
-  "中"
+  "高"
  ],
  "cov_tim": [
-  3,
   6,
-  "低"
+  6,
+  "高"
  ],
  "groups": {
   "業績": 108.2,
   "財務": 108.7,
   "キャッシュフロー": 89.4,
-  "配当の持続力": 58.2,
+  "配当の持続力": 75.4,
   "配当利回りセオリー": 97.2,
   "利回り水準とChowder": 62.1,
-  "株価バリュエーション": null,
+  "株価バリュエーション": 41.2,
   "金利スプレッド": null
  },
  "div_yield": 3.6168382423446404,
- "total_yield": null,
+ "total_yield": 3.8511750129556273,
  "streak_up": 13,
  "streak_flat": 13,
- "payout_ni": 101.52057245080502,
- "roe": null,
+ "payout_ni": 92.620003,
+ "roe": 16.131,
  "chowder": 0.36073993207075983,
  "dgr5": -3.2560983102738805,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 93.78576879053796,
  "interest_coverage": 31.741061130334487,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
- "per_band_pos": null,
+ "per_vs_sector": 1.4694030635838151,
+ "pbr_vs_sector": 1.70771104,
+ "per_band_pos": 0.34347965039676215,
  "yield_band_pos": 0.5722887619063352,
  "next_earn": "2027-02-03",
  "earn_disc_date": "2026-10-21",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
- "warnings": [
-  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
-  "⚠ ROEは高いがROAが低い（借入に頼って高く見えている可能性）",
-  "⚠ 配当性向が100%超（102%：純利益を上回る配当）"
- ],
+ "warnings": [],
  "roa": 2.05,
  "leverage": 6.91,
- "insight_flags": [
-  {
-   "k": "lev_roe",
-   "t": "ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
-  },
-  {
-   "k": "payout",
-   "t": "配当性向が100%超（102%：純利益を上回る配当）"
-  }
- ],
- "kind": "gen",
- "_generated_at": "2026-12-22T03:05:16"
+ "insight_flags": [],
+ "kind": "fin",
+ "_generated_at": "2026-12-23T02:01:44"
 }

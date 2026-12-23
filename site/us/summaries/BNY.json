@@ -1,77 +1,67 @@
 {
  "code": "BNY",
- "name": "BNY",
- "asof": "2026-12-22",
- "data_fetched_at": "2026-12-22T03:03:34",
- "gics_sector": "Industrials",
- "industry": "",
- "is_simple": false,
+ "name": "The Bank of New York Mellon Corporation",
+ "asof": "2026-12-23",
+ "data_fetched_at": "2026-12-23T02:00:11",
+ "gics_sector": "Financials",
+ "industry": "Banks - Diversified",
+ "is_simple": true,
  "is_reit": false,
  "price": 140.0500030517578,
  "price_date": "2026-12-21",
- "mcap": null,
- "sel_score": 98.5,
- "tim_score": 56.2,
+ "mcap": 94629715968,
+ "sel_score": 99.9,
+ "tim_score": 62.6,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア最下位（割高水準）",
- "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定は上位水準だが、買い時は最下位（割高水準）。",
+ "comment": "選定は上位水準だが、買い時は最下位（割高水準）。",
  "cov_sel": [
-  12,
-  17,
-  "中"
+  6,
+  6,
+  "高"
  ],
  "cov_tim": [
-  3,
   6,
-  "低"
+  6,
+  "高"
  ],
  "groups": {
-  "業績": 107.1,
-  "財務": 94.8,
-  "キャッシュフロー": 103.3,
-  "配当の持続力": 91.5,
+  "業績": null,
+  "財務": null,
+  "キャッシュフロー": null,
+  "配当の持続力": 97.0,
   "配当利回りセオリー": 40.0,
-  "利回り水準とChowder": 81.9,
-  "株価バリュエーション": null,
-  "金利スプレッド": null
+  "利回り水準とChowder": 80.5,
+  "株価バリュエーション": 84.0,
+  "金利スプレッド": null,
+  "金融品質": 101.1
  },
- "div_yield": 1.7293823257575436,
- "total_yield": null,
+ "div_yield": 1.6565511956059047,
+ "total_yield": 6.448914729206233,
  "streak_up": 6,
  "streak_flat": 17,
- "payout_ni": 32.42302543507363,
- "roe": null,
- "chowder": 11.762055019362226,
+ "payout_ni": 24.58,
+ "roe": 14.865999999999998,
+ "chowder": 11.689223889210588,
  "dgr5": 10.032672693604683,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 32.54780761058528,
  "interest_coverage": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
- "per_band_pos": null,
+ "per_vs_sector": 0.8923054335260114,
+ "pbr_vs_sector": 0.9627576,
+ "per_band_pos": 0.0874673892098069,
  "yield_band_pos": 0.0,
  "next_earn": "2027-01-15",
  "earn_disc_date": "2026-10-15",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
-  "⚠ ROEは高いがROAが低い（借入に頼って高く見えている可能性）",
-  "⚠ 自己資本比率が10%未満（9.4%）"
+  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
  ],
  "roa": 1.17,
  "leverage": 10.66,
- "insight_flags": [
-  {
-   "k": "lev_roe",
-   "t": "ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
-  },
-  {
-   "k": "low_equity",
-   "t": "自己資本比率が10%未満（9.4%）"
-  }
- ],
- "kind": "gen",
- "_generated_at": "2026-12-22T03:03:36"
+ "insight_flags": [],
+ "kind": "fin",
+ "_generated_at": "2026-12-23T02:00:13"
 }

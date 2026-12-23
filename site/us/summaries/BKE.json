@@ -1,64 +1,62 @@
 {
  "code": "BKE",
- "name": "BKE",
- "asof": "2026-12-22",
- "data_fetched_at": "2026-12-22T03:03:07",
- "gics_sector": "Industrials",
- "industry": "",
+ "name": "The Buckle, Inc.",
+ "asof": "2026-12-23",
+ "data_fetched_at": "2026-12-23T01:59:45",
+ "gics_sector": "Consumer Discretionary",
+ "industry": "Apparel Retail",
  "is_simple": false,
  "is_reit": false,
  "price": 38.599998474121094,
  "price_date": "2026-12-21",
- "mcap": null,
- "sel_score": 75.0,
- "tim_score": 86.7,
- "sel_label": "選定スコア中位（一部に弱点）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも中位水準。",
+ "mcap": 1988891648,
+ "sel_score": 89.7,
+ "tim_score": 104.8,
+ "sel_label": "選定スコア上位（質・持続力とも高水準）",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "選定・買い時とも上位水準。",
  "cov_sel": [
-  14,
+  15,
   17,
-  "中"
+  "高"
  ],
  "cov_tim": [
-  3,
   6,
-  "低"
+  6,
+  "高"
  ],
  "groups": {
   "業績": 86.3,
   "財務": 102.6,
   "キャッシュフロー": 82.5,
-  "配当の持続力": 36.0,
+  "配当の持続力": 84.8,
   "配当利回りセオリー": 100.3,
-  "利回り水準とChowder": 65.0,
-  "株価バリュエーション": null,
+  "利回り水準とChowder": 110.0,
+  "株価バリュエーション": 107.1,
   "金利スプレッド": null
  },
  "div_yield": 11.398964181177176,
  "total_yield": null,
  "streak_up": 0,
  "streak_flat": 14,
- "payout_ni": 105.51558752997603,
- "roe": null,
- "chowder": 2.557029653985346,
- "dgr5": -8.84193452719183,
+ "payout_ni": 32.41,
+ "roe": 42.615002000000004,
+ "chowder": 22.494310135439246,
+ "dgr5": 11.09534595426207,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 109.38433950986253,
  "interest_coverage": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
- "per_band_pos": null,
+ "per_vs_sector": 0.30194256756756754,
+ "pbr_vs_sector": 0.406463847826087,
+ "per_band_pos": 0.6563618561933242,
  "yield_band_pos": 0.6131937824770011,
  "next_earn": "2027-03-12",
  "earn_disc_date": "2026-11-20",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
-  "⚠ FCF配当性向が100%超（109%：フリーCFで配当を賄えていない）",
-  "⚠ 配当性向が100%超（106%：純利益を上回る配当）"
+  "⚠ FCF配当性向が100%超（109%：フリーCFで配当を賄えていない）"
  ],
  "roa": 21.16,
  "leverage": 2.33,
@@ -66,12 +64,8 @@
   {
    "k": "fcf_payout",
    "t": "FCF配当性向が100%超（109%：フリーCFで配当を賄えていない）"
-  },
-  {
-   "k": "payout",
-   "t": "配当性向が100%超（106%：純利益を上回る配当）"
   }
  ],
  "kind": "gen",
- "_generated_at": "2026-12-22T03:03:09"
+ "_generated_at": "2026-12-23T01:59:47"
 }

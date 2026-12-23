@@ -1,72 +1,67 @@
 {
  "code": "FFIN",
- "name": "FFIN",
- "asof": "2026-12-22",
- "data_fetched_at": "2026-12-22T03:10:12",
- "gics_sector": "Industrials",
- "industry": "",
- "is_simple": false,
+ "name": "First Financial Bankshares, Inc.",
+ "asof": "2026-12-23",
+ "data_fetched_at": "2026-12-23T02:06:14",
+ "gics_sector": "Financials",
+ "industry": "Banks - Regional",
+ "is_simple": true,
  "is_reit": false,
  "price": 25.110000610351562,
  "price_date": "2026-12-21",
- "mcap": null,
- "sel_score": 98.9,
- "tim_score": 105.3,
+ "mcap": 3576159232,
+ "sel_score": 89.7,
+ "tim_score": 106.4,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも上位水準。",
+ "comment": "選定・買い時とも上位水準。",
  "cov_sel": [
-  12,
-  17,
-  "中"
+  6,
+  6,
+  "高"
  ],
  "cov_tim": [
-  3,
   6,
-  "低"
+  6,
+  "高"
  ],
  "groups": {
-  "業績": 97.9,
-  "財務": 109.9,
-  "キャッシュフロー": 103.3,
-  "配当の持続力": 87.6,
+  "業績": null,
+  "財務": null,
+  "キャッシュフロー": null,
+  "配当の持続力": 91.4,
   "配当利回りセオリー": 110.0,
-  "利回り水準とChowder": 97.9,
-  "株価バリュエーション": null,
-  "金利スプレッド": null
+  "利回り水準とChowder": 98.9,
+  "株価バリュエーション": 108.3,
+  "金利スプレッド": null,
+  "金融品質": 88.9
  },
- "div_yield": 3.3851054533610356,
- "total_yield": null,
+ "div_yield": 3.50457976347966,
+ "total_yield": 3.50457976347966,
  "streak_up": 2,
  "streak_flat": 33,
- "payout_ni": 48.02259887005649,
- "roe": null,
- "chowder": 11.329025687997339,
+ "payout_ni": 40.589999999999996,
+ "roe": 15.892000000000001,
+ "chowder": 11.448499998115963,
  "dgr5": 7.943920234636304,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 37.0611106060712,
  "interest_coverage": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
- "per_band_pos": null,
+ "per_vs_sector": 0.7148171676300578,
+ "pbr_vs_sector": 0.77668088,
+ "per_band_pos": 1.0,
  "yield_band_pos": 1.0,
  "next_earn": "2027-01-21",
  "earn_disc_date": "2026-10-15",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
-  "⚠ ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
+  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
  ],
  "roa": 1.64,
  "leverage": 8.06,
- "insight_flags": [
-  {
-   "k": "lev_roe",
-   "t": "ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
-  }
- ],
- "kind": "gen",
- "_generated_at": "2026-12-22T03:10:14"
+ "insight_flags": [],
+ "kind": "fin",
+ "_generated_at": "2026-12-23T02:06:16"
 }
