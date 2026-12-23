@@ -2,12 +2,12 @@
  "code": "ABT",
  "name": "Abbott Laboratories",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Health Care",
  "is_simple": false,
  "is_reit": false,
  "price": 105.55000305175781,
  "price_date": "2026-12-21",
- "mcap": null,
+ "mcap": 183551180800,
  "q_score": 98.8,
  "groups": {
   "業績": 89.62257381416681,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 63.5,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 86.82773316957403,
+  "fcf_yield": 73.71798730482479,
+  "per_cheap": 30.0,
+  "pbr_cheap": 108.9
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 23.455753234819323,
+ "fcf_yield": 4.0288490478618595,
+ "per_band_pos": 0.0,
+ "pbr_band_pos": 1.0,
+ "ev_ebit_vs_sector": 0.9652573347662272,
+ "per_vs_sector": 1.6756261440677966,
+ "pbr_vs_sector": 0.6917646153846154,
  "price_chg": {
   "d": 0.5908727196977326,
   "w": 1.8134512549607296,
@@ -46,8 +46,8 @@
   "9m": 0.6676247857166029,
   "y": -15.640984067480623
  },
- "div_yield": 2.3874940096063146,
- "implied_fcf_growth": null,
+ "div_yield": 2.5390809308511604,
+ "implied_fcf_growth": 0.1065,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T02:59:12Z"
+  "fetched": "2026-12-23T01:56:11Z"
  },
  "etf_top": [
   {
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 55.659229208924955
  },
- "_generated_at": "2026-12-22T03:34:01"
+ "_generated_at": "2026-12-23T02:29:37"
 }

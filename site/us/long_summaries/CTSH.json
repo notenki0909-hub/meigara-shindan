@@ -2,15 +2,15 @@
  "code": "CTSH",
  "name": "Cognizant",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Information Technology",
  "is_simple": false,
  "is_reit": false,
  "price": 60.2400016784668,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 103.6,
+ "mcap": 26844176384,
+ "q_score": 101.4,
  "groups": {
-  "業績": 99.2603421964945,
+  "業績": 93.67863993059667,
   "財務": 108.34991396047587,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 110.0,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 110.0,
+  "fcf_yield": 110.0,
+  "per_cheap": 110.0,
+  "pbr_cheap": 110.0
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 7.843455480613165,
+ "fcf_yield": 9.666901166491753,
+ "per_band_pos": 1.0,
+ "pbr_band_pos": 1.0,
+ "ev_ebit_vs_sector": 0.3065047081130584,
+ "per_vs_sector": 0.2863341581632653,
+ "pbr_vs_sector": 0.13633121641791043,
  "price_chg": {
   "d": 0.8876278715803432,
   "w": -0.5940541331994065,
@@ -47,7 +47,7 @@
   "y": -28.080229056715933
  },
  "div_yield": 2.1912349987065873,
- "implied_fcf_growth": null,
+ "implied_fcf_growth": -0.0138,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,13 +66,13 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:06:14Z"
+  "fetched": "2026-12-23T02:02:39Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 99.12501444559896,
   "eps_cagr": 88.05741855770687,
-  "op_margin": 105.37399496467148,
+  "op_margin": 83.04718590108016,
   "earnings_stability": 104.48494081800071,
   "equity_ratio": null,
   "de": 109.23276723276723,
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 23.50674373795761
  },
- "_generated_at": "2026-12-22T03:38:47"
+ "_generated_at": "2026-12-23T02:33:38"
 }

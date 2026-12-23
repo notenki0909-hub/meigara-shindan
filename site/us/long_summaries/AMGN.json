@@ -2,12 +2,12 @@
  "code": "AMGN",
  "name": "Amgen",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Health Care",
  "is_simple": false,
  "is_reit": false,
  "price": 470.1300048828125,
  "price_date": "2026-12-21",
- "mcap": null,
+ "mcap": 252584017920,
  "q_score": 79.4,
  "groups": {
   "業績": 102.67602143290165,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 63.4,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 42.75892754456432,
+  "fcf_yield": 62.758049733062066,
+  "per_cheap": 84.6,
+  "pbr_cheap": 20.0
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
+ "ev_ebit": 32.825883030837005,
+ "fcf_yield": 3.206853729979655,
+ "per_band_pos": 0.6312420645372564,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit_vs_sector": 1.350859383985062,
+ "per_vs_sector": 1.1470400423728813,
+ "pbr_vs_sector": 3.384337115384615,
  "price_chg": {
   "d": -1.1376547850649121,
   "w": -0.9898241101792382,
@@ -46,8 +46,8 @@
   "9m": 34.411190110548894,
   "y": 44.91399587699465
  },
- "div_yield": 2.1440877832319174,
- "implied_fcf_growth": null,
+ "div_yield": 2.2461872014810567,
+ "implied_fcf_growth": 0.1375,
  "insight": {
   "flags": {
    "cutoff": [
@@ -68,7 +68,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:00:46Z"
+  "fetched": "2026-12-23T01:57:37Z"
  },
  "etf_top": [
   {
@@ -105,5 +105,5 @@
   "fcf_positive": 1,
   "fcf_payout": 63.25925925925926
  },
- "_generated_at": "2026-12-22T03:34:53"
+ "_generated_at": "2026-12-23T02:30:21"
 }

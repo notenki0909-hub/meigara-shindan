@@ -2,16 +2,16 @@
  "code": "DTE",
  "name": "DTE Energy",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Utilities",
  "is_simple": false,
  "is_reit": false,
  "price": 133.11000061035156,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 67.7,
+ "mcap": 28045811712,
+ "q_score": 79.9,
  "groups": {
-  "業績": 92.58215793259212,
-  "財務": 46.19317567588467,
+  "業績": 91.51072936116356,
+  "財務": 78.93640122274259,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 66.0,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 98.19389787279474,
+  "fcf_yield": 20.0,
+  "per_cheap": 79.9,
+  "pbr_cheap": 100.5
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 21.411317924050632,
+ "fcf_yield": -3.6369066813764963,
+ "per_band_pos": 0.2524678117707879,
+ "pbr_band_pos": 0.5905765250302863,
+ "ev_ebit_vs_sector": 0.8658033936130461,
+ "per_vs_sector": 0.983868720379147,
+ "pbr_vs_sector": 0.9226009166666668,
  "price_chg": {
   "d": -1.1583853715039893,
   "w": -0.4859404329978223,
@@ -46,7 +46,7 @@
   "9m": -6.451608060252756,
   "y": 2.4711369243213266
  },
- "div_yield": 3.5609645994031984,
+ "div_yield": 3.5008639310588405,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -65,19 +65,19 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:07:34Z"
+  "fetched": "2026-12-23T02:03:52Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 58.63114045257399,
   "eps_cagr": 102.60000561869943,
-  "op_margin": 105.69405047968347,
+  "op_margin": 101.40833619396918,
   "earnings_stability": 103.4034351794116,
   "equity_ratio": null,
-  "de": 54.52491262293749,
-  "net_de": 36.114768755588074,
-  "debt_to_ocf": 37.174146866138656,
-  "interest_coverage": 56.958874458874455,
+  "de": 82.10409385244792,
+  "net_de": 78.28615341417098,
+  "debt_to_ocf": 82.880610149604,
+  "interest_coverage": 72.47474747474747,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -96,5 +96,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-22T03:39:53"
+ "_generated_at": "2026-12-23T02:34:33"
 }

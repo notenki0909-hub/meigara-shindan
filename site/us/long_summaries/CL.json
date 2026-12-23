@@ -2,15 +2,15 @@
  "code": "CL",
  "name": "Colgate-Palmolive",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Consumer Staples",
  "is_simple": false,
  "is_reit": false,
  "price": 94.52999877929688,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 87.4,
+ "mcap": 75604893696,
+ "q_score": 87.2,
  "groups": {
-  "業績": 104.38503517201538,
+  "業績": 103.68763673221555,
   "財務": 61.679443777018335,
   "キャッシュフロー": 102.20387696447135,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 68.0,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 90.03846989778971,
+  "fcf_yield": 84.08756227891746,
+  "per_cheap": 30.0,
+  "pbr_cheap": 20.0
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
+ "ev_ebit": 19.577343183557762,
+ "fcf_yield": 4.806567170918809,
+ "per_band_pos": 0.0,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit_vs_sector": 0.93716338839434,
+ "per_vs_sector": 1.561509789029536,
+ "pbr_vs_sector": 39.80830303030304,
  "price_chg": {
   "d": -0.703779611788824,
   "w": -1.4182924382189266,
@@ -46,8 +46,8 @@
   "9m": 11.015850951649341,
   "y": 21.61326990456731
  },
- "div_yield": 2.2320956598405393,
- "implied_fcf_growth": null,
+ "div_yield": 2.242674312256845,
+ "implied_fcf_growth": 0.0825,
  "insight": {
   "flags": {
    "cutoff": [
@@ -68,7 +68,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:05:01Z"
+  "fetched": "2026-12-23T02:01:31Z"
  },
  "etf_top": [
   {
@@ -80,7 +80,7 @@
  "metric_scores": {
   "rev_cagr": 101.43717799083336,
   "eps_cagr": 101.85956476570892,
-  "op_margin": 110.0,
+  "op_margin": 107.21040624080071,
   "earnings_stability": 104.24339793151923,
   "equity_ratio": null,
   "de": 20.0,
@@ -105,5 +105,5 @@
   "fcf_positive": 1,
   "fcf_payout": 50.16510731975784
  },
- "_generated_at": "2026-12-22T03:37:34"
+ "_generated_at": "2026-12-23T02:32:37"
 }

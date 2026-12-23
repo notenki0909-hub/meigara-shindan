@@ -2,16 +2,16 @@
  "code": "AEP",
  "name": "American Electric Power",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Utilities",
  "is_simple": false,
  "is_reit": false,
  "price": 124.05000305175781,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 78.1,
+ "mcap": 67962331136,
+ "q_score": 90.7,
  "groups": {
   "業績": 105.71957942357673,
-  "財務": 59.48527912913861,
+  "財務": 92.22196565317532,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 64.3,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 96.5003645324673,
+  "fcf_yield": 20.0,
+  "per_cheap": 76.4,
+  "pbr_cheap": 85.2
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 21.77777736973073,
+ "fcf_yield": -7.492385730281022,
+ "per_band_pos": 0.15464718375191852,
+ "pbr_band_pos": 0.26899640040941797,
+ "ev_ebit_vs_sector": 0.8806218103409111,
+ "per_vs_sector": 0.9665303791469194,
+ "pbr_vs_sector": 0.8639714166666667,
  "price_chg": {
   "d": 0.04032504174016349,
   "w": 1.009694257645788,
@@ -46,7 +46,7 @@
   "9m": -3.0253245564281217,
   "y": 7.3282584240514925
  },
- "div_yield": 3.0794033905877196,
+ "div_yield": 3.1277709831100395,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T02:59:43Z"
+  "fetched": "2026-12-23T01:56:40Z"
  },
  "etf_top": [
   {
@@ -79,10 +79,10 @@
   "op_margin": 110.0,
   "earnings_stability": 105.14185777617672,
   "equity_ratio": null,
-  "de": 76.40182413770955,
-  "net_de": 57.52585265591882,
-  "debt_to_ocf": 44.93855606758832,
-  "interest_coverage": 59.07488365533775,
+  "de": 100.08371336202282,
+  "net_de": 97.75077514174438,
+  "debt_to_ocf": 88.70391705069125,
+  "interest_coverage": 82.34945705824283,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -101,5 +101,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-22T03:34:19"
+ "_generated_at": "2026-12-23T02:29:52"
 }

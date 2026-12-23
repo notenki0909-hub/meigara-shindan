@@ -2,12 +2,12 @@
  "code": "BDX",
  "name": "Becton Dickinson",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Health Care",
  "is_simple": false,
  "is_reit": false,
  "price": 207.25,
  "price_date": "2026-12-21",
- "mcap": null,
+ "mcap": 56635359232,
  "q_score": 89.6,
  "groups": {
   "業績": 85.79000566954903,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 57.6,
+ "bt_cov": "高",
  "bt_components": {
   "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "fcf_yield": 82.88180002080954,
+  "per_cheap": 30.0,
+  "pbr_cheap": 75.0
  },
  "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
+ "fcf_yield": 4.7161350015607155,
+ "per_band_pos": 0.0,
+ "pbr_band_pos": 0.0,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "per_vs_sector": 1.7461647457627119,
+ "pbr_vs_sector": 0.4410955769230769,
  "price_chg": {
   "d": -0.3270296252265714,
   "w": -0.5422808601276197,
@@ -46,8 +46,8 @@
   "9m": 32.65698372125571,
   "y": 35.399073463395105
  },
- "div_yield": 2.0313630880579012,
- "implied_fcf_growth": null,
+ "div_yield": 2.0458383594692404,
+ "implied_fcf_growth": 0.0851,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -65,7 +65,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:02:47Z"
+  "fetched": "2026-12-23T01:59:26Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -96,5 +96,5 @@
   "fcf_positive": 1,
   "fcf_payout": 44.77723698989143
  },
- "_generated_at": "2026-12-22T03:36:02"
+ "_generated_at": "2026-12-23T02:31:20"
 }

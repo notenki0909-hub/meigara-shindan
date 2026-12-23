@@ -2,15 +2,15 @@
  "code": "BR",
  "name": "Broadridge Financial Solutions",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Information Technology",
  "is_simple": false,
  "is_reit": false,
  "price": 192.25999450683594,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 101.7,
+ "mcap": 22250260480,
+ "q_score": 99.8,
  "groups": {
-  "業績": 107.84818807265893,
+  "業績": 103.3164938413606,
   "財務": 94.30345964187649,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 102.1,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 102.5110178032651,
+  "fcf_yield": 93.88677545944847,
+  "per_cheap": 110.0,
+  "pbr_cheap": 109.1
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 19.502506904505612,
+ "fcf_yield": 5.541508159458635,
+ "per_band_pos": 1.0,
+ "pbr_band_pos": 0.9653822814373105,
+ "ev_ebit_vs_sector": 0.7621143768857215,
+ "per_vs_sector": 0.5557439285714285,
+ "pbr_vs_sector": 0.6340688805970149,
  "price_chg": {
   "d": 0.39162446948597385,
   "w": -0.8099919049617488,
@@ -46,8 +46,8 @@
   "9m": 12.53804649268455,
   "y": -15.158203967608353
  },
- "div_yield": 2.1481327982942156,
- "implied_fcf_growth": null,
+ "div_yield": 2.267762469869923,
+ "implied_fcf_growth": 0.0631,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,13 +66,13 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:03:42Z"
+  "fetched": "2026-12-23T02:00:18Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 104.72100965188547,
   "eps_cagr": 110.0,
-  "op_margin": 107.70734615267035,
+  "op_margin": 89.580569227477,
   "earnings_stability": 108.96439648607989,
   "equity_ratio": null,
   "de": 90.46680278814335,
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 35.969180859691804
  },
- "_generated_at": "2026-12-22T03:36:16"
+ "_generated_at": "2026-12-23T02:31:31"
 }

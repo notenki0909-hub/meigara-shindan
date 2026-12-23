@@ -2,12 +2,12 @@
  "code": "ELV",
  "name": "Elevance Health",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Health Care",
  "is_simple": false,
  "is_reit": false,
  "price": 378.8699951171875,
  "price_date": "2026-12-21",
- "mcap": null,
+ "mcap": 82306490368,
  "q_score": 87.3,
  "groups": {
   "業績": 86.66480932400674,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 95.5,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 109.08675799709418,
+  "fcf_yield": 71.4175732810175,
+  "per_cheap": 105.9,
+  "pbr_cheap": 109.4
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 12.926712323471401,
+ "fcf_yield": 3.856317996076312,
+ "per_band_pos": 0.6748210018744952,
+ "pbr_band_pos": 0.9499030376006431,
+ "ev_ebit_vs_sector": 0.5319634701017038,
+ "per_vs_sector": 0.6854331355932203,
+ "pbr_vs_sector": 0.3543442884615384,
  "price_chg": {
   "d": 2.1791273729229177,
   "w": 3.8085305230549205,
@@ -47,7 +47,7 @@
   "y": 9.944860245701047
  },
  "div_yield": 1.8159263305799553,
- "implied_fcf_growth": null,
+ "implied_fcf_growth": 0.1124,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:08:18Z"
+  "fetched": "2026-12-23T02:04:32Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 48.172652804032765
  },
- "_generated_at": "2026-12-22T03:40:24"
+ "_generated_at": "2026-12-23T02:34:58"
 }

@@ -2,12 +2,12 @@
  "code": "BMY",
  "name": "Bristol Myers Squibb",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Health Care",
  "is_simple": false,
  "is_reit": false,
  "price": 55.75,
  "price_date": "2026-12-21",
- "mcap": null,
+ "mcap": 114591457280,
  "q_score": 84.2,
  "groups": {
   "業績": 93.81063716650999,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 110.0,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 110.0,
+  "fcf_yield": 110.0,
+  "per_cheap": 110.0,
+  "pbr_cheap": 101.9
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 11.040619154765375,
+ "fcf_yield": 11.209387073779608,
+ "per_band_pos": 1.0,
+ "pbr_band_pos": 0.6917654747981903,
+ "ev_ebit_vs_sector": 0.4543464672742953,
+ "per_vs_sector": 0.5267014830508474,
+ "pbr_vs_sector": 0.941551923076923,
  "price_chg": {
   "d": 1.4005101203613979,
   "w": 1.6037927560517362,
@@ -46,8 +46,8 @@
   "9m": -2.1929824561403466,
   "y": 4.53778002223153
  },
- "div_yield": 4.52017937219731,
- "implied_fcf_growth": null,
+ "div_yield": 4.556053811659193,
+ "implied_fcf_growth": -0.0348,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:03:26Z"
+  "fetched": "2026-12-23T02:00:03Z"
  },
  "etf_top": [
   {
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 39.275982872713115
  },
- "_generated_at": "2026-12-22T03:36:16"
+ "_generated_at": "2026-12-23T02:31:31"
 }

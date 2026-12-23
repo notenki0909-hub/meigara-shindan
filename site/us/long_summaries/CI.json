@@ -2,12 +2,12 @@
  "code": "CI",
  "name": "Cigna",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Health Care",
  "is_simple": false,
  "is_reit": false,
  "price": 260.6300048828125,
  "price_date": "2026-12-21",
- "mcap": null,
+ "mcap": 68929634304,
  "q_score": 89.9,
  "groups": {
   "業績": 78.6943283215722,
@@ -26,21 +26,21 @@
   "gap": -9.407762922774253
  },
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 110.0,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 110.0,
+  "fcf_yield": 110.0,
+  "per_cheap": 110.0,
+  "pbr_cheap": 110.0
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 11.370693439293598,
+ "fcf_yield": 12.170382281446667,
+ "per_band_pos": 1.0,
+ "pbr_band_pos": 1.0,
+ "ev_ebit_vs_sector": 0.4679297711643456,
+ "per_vs_sector": 0.4887266949152542,
+ "pbr_vs_sector": 0.30589569230769226,
  "price_chg": {
   "d": 2.3201961501989166,
   "w": 2.039780264355451,
@@ -51,7 +51,7 @@
   "y": -4.879560261747262
  },
  "div_yield": 2.3941986275930516,
- "implied_fcf_growth": null,
+ "implied_fcf_growth": -0.0466,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -68,7 +68,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:04:53Z"
+  "fetched": "2026-12-23T02:01:24Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -99,5 +99,5 @@
   "fcf_positive": 1,
   "fcf_payout": 19.203719156037668
  },
- "_generated_at": "2026-12-22T03:37:29"
+ "_generated_at": "2026-12-23T02:32:33"
 }

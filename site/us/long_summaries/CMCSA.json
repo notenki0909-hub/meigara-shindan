@@ -2,16 +2,16 @@
  "code": "CMCSA",
  "name": "Comcast",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Communication Services",
  "is_simple": false,
  "is_reit": false,
  "price": 26.229999542236328,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 96.5,
+ "mcap": 95628599296,
+ "q_score": 99.1,
  "groups": {
   "業績": 98.13809486900662,
-  "財務": 91.09930651829868,
+  "財務": 97.78503720889762,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
   "REIT品質": null
@@ -26,21 +26,21 @@
   "gap": -6.712147406739533
  },
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 104.6,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 108.29596038979888,
+  "fcf_yield": 110.0,
+  "per_cheap": 95.4,
+  "pbr_cheap": 110.0
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 8.954262181712627,
+ "fcf_yield": 20.114275584505577,
+ "per_band_pos": 0.40738873452438695,
+ "pbr_band_pos": 1.0,
+ "ev_ebit_vs_sector": 0.5596413863570392,
+ "per_vs_sector": 0.41169816425120775,
+ "pbr_vs_sector": 0.17507601694915254,
  "price_chg": {
   "d": -1.4650686878351804,
   "w": 0.4595899237060497,
@@ -51,7 +51,7 @@
   "y": -7.540771899968424
  },
  "div_yield": 5.032405730219311,
- "implied_fcf_growth": null,
+ "implied_fcf_growth": -0.1221,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -70,7 +70,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:05:10Z"
+  "fetched": "2026-12-23T02:01:39Z"
  },
  "etf_top": [
   {
@@ -85,8 +85,8 @@
   "op_margin": 106.72690885952868,
   "earnings_stability": 100.31307035125239,
   "equity_ratio": null,
-  "de": 99.16039751091297,
-  "net_de": 83.07400183688844,
+  "de": 104.79009937772824,
+  "net_de": 104.18722273246901,
   "debt_to_ocf": 100.19736646553518,
   "interest_coverage": 81.96546025985808,
   "ocf_positive": 100.0,
@@ -107,5 +107,5 @@
   "fcf_positive": 1,
   "fcf_payout": 25.443202495451
  },
- "_generated_at": "2026-12-22T03:37:34"
+ "_generated_at": "2026-12-23T02:32:37"
 }

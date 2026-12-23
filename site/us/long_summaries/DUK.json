@@ -2,16 +2,16 @@
  "code": "DUK",
  "name": "Duke Energy",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Utilities",
  "is_simple": false,
  "is_reit": false,
  "price": 125.63999938964844,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 77.0,
+ "mcap": 98929385472,
+ "q_score": 89.4,
  "groups": {
   "業績": 107.42043867161446,
-  "財務": 55.01287426261179,
+  "財務": 87.04025039125932,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 73.7,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 95.01035637147217,
+  "fcf_yield": 20.0,
+  "per_cheap": 106.2,
+  "pbr_cheap": 73.0
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 22.100196510668066,
+ "fcf_yield": -1.7123324803017734,
+ "per_band_pos": 0.9901775096547938,
+ "pbr_band_pos": 0.0,
+ "ev_ebit_vs_sector": 0.8936593817496186,
+ "per_vs_sector": 0.8817111374407582,
+ "pbr_vs_sector": 0.7579559166666667,
  "price_chg": {
   "d": 0.12750719511835928,
   "w": -0.8053088922861606,
@@ -46,7 +46,7 @@
   "9m": -1.3350062801410267,
   "y": 6.882174502648519
  },
- "div_yield": 3.422476934805111,
+ "div_yield": 3.454313929547484,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:07:42Z"
+  "fetched": "2026-12-23T02:03:59Z"
  },
  "etf_top": [
   {
@@ -79,10 +79,10 @@
   "op_margin": 110.0,
   "earnings_stability": 108.71734200926747,
   "equity_ratio": null,
-  "de": 69.88773581266155,
-  "net_de": 50.87380888083022,
-  "debt_to_ocf": 41.73668559070019,
-  "interest_coverage": 57.553266766255206,
+  "de": 94.90644651055129,
+  "net_de": 91.70346261893657,
+  "debt_to_ocf": 86.30251419302513,
+  "interest_coverage": 75.24857824252432,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -101,5 +101,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-22T03:39:53"
+ "_generated_at": "2026-12-23T02:34:33"
 }

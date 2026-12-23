@@ -2,16 +2,16 @@
  "code": "EVRG",
  "name": "Evergy",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Utilities",
  "is_simple": false,
  "is_reit": false,
  "price": 82.45999908447266,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 76.1,
+ "mcap": 19505432576,
+ "q_score": 87.6,
  "groups": {
   "業績": 100.41064412927378,
-  "財務": 59.7043918281053,
+  "財務": 89.65674946152016,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 65.8,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 92.56706312295321,
+  "fcf_yield": 20.0,
+  "per_cheap": 84.8,
+  "pbr_cheap": 73.3
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 22.628894628481962,
+ "fcf_yield": -3.8537981512130703,
+ "per_band_pos": 0.26713683712321684,
+ "pbr_band_pos": 0.0,
+ "ev_ebit_vs_sector": 0.9150381976741594,
+ "per_vs_sector": 0.8779911848341232,
+ "pbr_vs_sector": 0.7382280833333333,
  "price_chg": {
   "d": 1.15309430828614,
   "w": 1.4143420986456157,
@@ -46,7 +46,7 @@
   "9m": 3.8408201507470707,
   "y": 12.511936218304154
  },
- "div_yield": 3.4052874498864147,
+ "div_yield": 3.504729604762016,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:09:10Z"
+  "fetched": "2026-12-23T02:05:19Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -75,10 +75,10 @@
   "op_margin": 110.0,
   "earnings_stability": 104.55959102853919,
   "equity_ratio": null,
-  "de": 80.50776320037569,
-  "net_de": 60.585248451762496,
-  "debt_to_ocf": 40.89184431840407,
-  "interest_coverage": 56.832711341878955,
+  "de": 100.9391173334116,
+  "net_de": 100.1330110117642,
+  "debt_to_ocf": 85.66888323880306,
+  "interest_coverage": 71.8859862621018,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -97,5 +97,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-22T03:40:47"
+ "_generated_at": "2026-12-23T02:35:17"
 }

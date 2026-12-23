@@ -2,15 +2,15 @@
  "code": "CLX",
  "name": "Clorox",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Consumer Staples",
  "is_simple": false,
  "is_reit": false,
  "price": 104.44999694824219,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 65.8,
+ "mcap": 12680497152,
+ "q_score": 64.7,
  "groups": {
-  "業績": 90.59763527154853,
+  "業績": 87.90524581576622,
   "財務": 35.83516483516483,
   "キャッシュフロー": 73.33333333333333,
   "金融品質": null,
@@ -22,20 +22,20 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 84.8,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
+  "ev_ebit_vs_sector": 85.64222228842932,
+  "fcf_yield": 62.58508113105249,
+  "per_cheap": 106.2,
   "pbr_cheap": null
  },
- "ev_ebit": null,
- "fcf_yield": null,
+ "ev_ebit": 20.380922293453725,
+ "fcf_yield": 3.193881084828937,
  "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
+ "ev_ebit_vs_sector": 0.9756305549762434,
+ "per_vs_sector": 0.7943265400843882,
  "pbr_vs_sector": null,
  "price_chg": {
   "d": -4.32353329657359,
@@ -46,8 +46,8 @@
   "9m": -1.3505858918310687,
   "y": 5.091053013046665
  },
- "div_yield": 4.767831637628219,
- "implied_fcf_growth": null,
+ "div_yield": 4.786979555851626,
+ "implied_fcf_growth": 0.138,
  "insight": {
   "flags": {
    "cutoff": [
@@ -68,13 +68,13 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:05:06Z"
+  "fetched": "2026-12-23T02:01:35Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 72.8268411834189,
   "eps_cagr": 110.0,
-  "op_margin": 101.6921768707483,
+  "op_margin": 90.92261904761905,
   "earnings_stability": 77.8715230320269,
   "equity_ratio": null,
   "de": 20.0,
@@ -99,5 +99,5 @@
   "fcf_positive": 1,
   "fcf_payout": 148.64197530864197
  },
- "_generated_at": "2026-12-22T03:37:34"
+ "_generated_at": "2026-12-23T02:32:37"
 }

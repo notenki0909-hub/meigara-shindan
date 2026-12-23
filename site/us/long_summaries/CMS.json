@@ -2,16 +2,16 @@
  "code": "CMS",
  "name": "CMS Energy",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Utilities",
  "is_simple": false,
  "is_reit": false,
  "price": 69.0999984741211,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 70.7,
+ "mcap": 21847162880,
+ "q_score": 83.5,
  "groups": {
-  "業績": 100.78278415368104,
-  "財務": 45.56215608917079,
+  "業績": 100.14880225549958,
+  "財務": 79.21979065613866,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 53.7,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 89.47351721530741,
+  "fcf_yield": 20.0,
+  "per_cheap": 51.7,
+  "pbr_cheap": 105.5
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 23.29829929357267,
+ "fcf_yield": -8.252787832925243,
+ "per_band_pos": 0.0,
+ "pbr_band_pos": 1.0,
+ "ev_ebit_vs_sector": 0.9421067243660601,
+ "per_vs_sector": 1.179079241706161,
+ "pbr_vs_sector": 0.9579208333333333,
  "price_chg": {
   "d": 0.26117282350262006,
   "w": -0.8181422560712637,
@@ -65,19 +65,19 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:05:22Z"
+  "fetched": "2026-12-23T02:01:50Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 85.68211821136384,
   "eps_cagr": 101.84089109446572,
-  "op_margin": 110.0,
+  "op_margin": 107.46407240727419,
   "earnings_stability": 105.60812730889457,
   "equity_ratio": null,
-  "de": 57.331583552055996,
-  "net_de": 40.14873140857393,
-  "debt_to_ocf": 27.260253542132727,
-  "interest_coverage": 57.50805585392051,
+  "de": 84.44298629337999,
+  "net_de": 81.95339218961266,
+  "debt_to_ocf": 75.44519015659955,
+  "interest_coverage": 75.0375939849624,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -96,5 +96,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2026-12-22T03:37:38"
+ "_generated_at": "2026-12-23T02:32:40"
 }

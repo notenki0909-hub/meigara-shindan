@@ -2,12 +2,12 @@
  "code": "BBY",
  "name": "Best Buy",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Consumer Discretionary",
  "is_simple": false,
  "is_reit": false,
  "price": 91.87999725341797,
  "price_date": "2026-12-21",
- "mcap": null,
+ "mcap": 19308451840,
  "q_score": 87.5,
  "groups": {
   "業績": 72.04415320046549,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 104.5,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 104.27769221585868,
+  "fcf_yield": 101.7176051611051,
+  "per_cheap": 107.5,
+  "pbr_cheap": 74.4
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 12.40197248,
+ "fcf_yield": 6.515281548331531,
+ "per_band_pos": 0.803000319273052,
+ "pbr_band_pos": 0.0,
+ "ev_ebit_vs_sector": 0.7002807724449462,
+ "per_vs_sector": 0.44593628378378375,
+ "pbr_vs_sector": 0.6499682282608695,
  "price_chg": {
   "d": -4.211844237540152,
   "w": -2.4939042977787484,
@@ -47,7 +47,7 @@
   "y": 28.037896485832526
  },
  "div_yield": 4.179364513266951,
- "implied_fcf_growth": null,
+ "implied_fcf_growth": 0.041,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:02:39Z"
+  "fetched": "2026-12-23T01:59:19Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 63.6724960254372
  },
- "_generated_at": "2026-12-22T03:36:02"
+ "_generated_at": "2026-12-23T02:31:20"
 }

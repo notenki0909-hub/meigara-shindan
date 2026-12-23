@@ -2,15 +2,15 @@
  "code": "CVX",
  "name": "Chevron Corporation",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Energy",
  "is_simple": false,
  "is_reit": false,
  "price": 204.2899932861328,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 83.6,
+ "mcap": 406426615808,
+ "q_score": 88.7,
  "groups": {
-  "業績": 53.998317074463515,
+  "業績": 66.907924368825,
   "財務": 106.75998747291085,
   "キャッシュフロー": 96.95542697953498,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 70.7,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 41.69392987085682,
+  "fcf_yield": 74.43213068781311,
+  "per_cheap": 101.5,
+  "pbr_cheap": 65.0
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 26.441862528967253,
+ "fcf_yield": 4.0824098015859835,
+ "per_band_pos": 0.5337309497319792,
+ "pbr_band_pos": 0.0,
+ "ev_ebit_vs_sector": 1.3601781136300026,
+ "per_vs_sector": 0.7080070370370369,
+ "pbr_vs_sector": 1.1007651578947368,
  "price_chg": {
   "d": 1.8547069980910713,
   "w": 3.7637079538528573,
@@ -47,7 +47,7 @@
   "y": 38.3235086391049
  },
  "div_yield": 3.4852416828990638,
- "implied_fcf_growth": null,
+ "implied_fcf_growth": 0.1047,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:06:38Z"
+  "fetched": "2026-12-23T02:03:00Z"
  },
  "etf_top": [
   {
@@ -76,8 +76,8 @@
  "metric_scores": {
   "rev_cagr": 51.76500046504462,
   "eps_cagr": 20.0,
-  "op_margin": 83.08988833670017,
-  "earnings_stability": 61.138379496109266,
+  "op_margin": 93.60486972615021,
+  "earnings_stability": 102.26182728410514,
   "equity_ratio": null,
   "de": 107.81399839098954,
   "net_de": 103.22901582193617,
@@ -101,5 +101,5 @@
   "fcf_positive": 1,
   "fcf_payout": 76.8502892960463
  },
- "_generated_at": "2026-12-22T03:38:51"
+ "_generated_at": "2026-12-23T02:33:42"
 }

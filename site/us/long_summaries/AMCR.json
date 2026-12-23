@@ -2,12 +2,12 @@
  "code": "AMCR",
  "name": "Amcor",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Consumer Discretionary",
  "is_simple": false,
  "is_reit": false,
  "price": 40.599998474121094,
  "price_date": "2026-12-21",
- "mcap": null,
+ "mcap": 18755553280,
  "q_score": 75.9,
  "groups": {
   "業績": 76.91417268059276,
@@ -26,21 +26,21 @@
   "gap": -10.269339519815434
  },
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 103.2,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 100.41708170178897,
+  "fcf_yield": 101.84241971168694,
+  "per_cheap": 107.2,
+  "pbr_cheap": 110.0
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 14.794971907146108,
+ "fcf_yield": 6.552725913506083,
+ "per_band_pos": 0.7779585517075626,
+ "pbr_band_pos": 1.0,
+ "ev_ebit_vs_sector": 0.835402140437386,
+ "per_vs_sector": 0.5888238513513514,
+ "pbr_vs_sector": 0.17377097826086957,
  "price_chg": {
   "d": 0.12330268311040449,
   "w": -3.540037237028104,
@@ -50,8 +50,8 @@
   "9m": 3.1504010277972894,
   "y": -2.6378951287597485
  },
- "div_yield": 6.428571670177881,
- "implied_fcf_growth": null,
+ "div_yield": 6.50246329857073,
+ "implied_fcf_growth": 0.0402,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -70,7 +70,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:00:42Z"
+  "fetched": "2026-12-23T01:57:34Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -101,5 +101,5 @@
   "fcf_positive": 1,
   "fcf_payout": 97.23352318958503
  },
- "_generated_at": "2026-12-22T03:34:44"
+ "_generated_at": "2026-12-23T02:30:14"
 }

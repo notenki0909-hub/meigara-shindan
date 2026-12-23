@@ -2,15 +2,15 @@
  "code": "CTVA",
  "name": "Corteva",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Materials",
  "is_simple": false,
  "is_reit": false,
  "price": 7.760000228881836,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 101.0,
+ "mcap": 5078328320,
+ "q_score": 101.9,
  "groups": {
-  "業績": 95.1885615581712,
+  "業績": 97.47126616204491,
   "財務": 105.68751613794477,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 109.2,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 110.0,
+  "fcf_yield": 110.0,
+  "per_cheap": 107.5,
+  "pbr_cheap": 75.0
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 1.197910775105002,
+ "fcf_yield": 55.43162676020128,
+ "per_band_pos": 0.7962416671169812,
+ "pbr_band_pos": 0.0,
+ "ev_ebit_vs_sector": 0.048616508729910794,
+ "per_vs_sector": 0.23684292490118575,
+ "pbr_vs_sector": 0.17197313103448278,
  "price_chg": {
   "d": 0.38810103149191644,
   "w": -0.12869693782785463,
@@ -46,12 +46,14 @@
   "9m": -33.48713862887516,
   "y": -22.759257151552358
  },
- "div_yield": 1.6884148986536724,
- "implied_fcf_growth": null,
+ "div_yield": 7.6030925592513166,
+ "implied_fcf_growth": -0.309,
  "insight": {
   "flags": {
    "cutoff": [],
-   "value_trap": []
+   "value_trap": [
+    "PBR 0.50倍（1倍割れ）かつROE 4.5%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
+   ]
   },
   "raw": {
    "roe": 4.531146454605699,
@@ -64,14 +66,14 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:06:18Z"
+  "fetched": "2026-12-23T02:02:42Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 86.20787182315934,
   "eps_cagr": 85.25909424831013,
-  "op_margin": 104.3583702086087,
-  "earnings_stability": 104.92890995260663,
+  "op_margin": 108.41809857671015,
+  "earnings_stability": 110.0,
   "equity_ratio": null,
   "de": 108.93141153081511,
   "net_de": 105.80392644135189,
@@ -95,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 16.873889875666073
  },
- "_generated_at": "2026-12-22T03:38:47"
+ "_generated_at": "2026-12-23T02:33:38"
 }

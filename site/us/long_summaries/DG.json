@@ -2,15 +2,15 @@
  "code": "DG",
  "name": "Dollar General",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Consumer Staples",
  "is_simple": false,
  "is_reit": false,
  "price": 138.99000549316406,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 82.9,
+ "mcap": 30679257088,
+ "q_score": 81.7,
  "groups": {
-  "業績": 68.27169186248533,
+  "業績": 65.41454900534247,
   "財務": 86.67171341730396,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 95.1,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 84.7816878586079,
+  "fcf_yield": 106.00386740281856,
+  "per_cheap": 94.5,
+  "pbr_cheap": 108.7
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 20.53821723054471,
+ "fcf_yield": 7.801160220845567,
+ "per_band_pos": 0.4081809287616819,
+ "pbr_band_pos": 0.8963794890450552,
+ "ev_ebit_vs_sector": 0.9831602312371809,
+ "per_vs_sector": 0.7446515189873417,
+ "pbr_vs_sector": 0.5046792878787879,
  "price_chg": {
   "d": -1.5721274096399562,
   "w": -0.12933295835985126,
@@ -47,7 +47,7 @@
   "y": 1.6900884849053277
  },
  "div_yield": 1.6979638151867487,
- "implied_fcf_growth": null,
+ "implied_fcf_growth": 0.0161,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,13 +66,13 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:07:07Z"
+  "fetched": "2026-12-23T02:03:26Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 101.25032648245643,
   "eps_cagr": 42.12036908148849,
-  "op_margin": 60.90212215890187,
+  "op_margin": 49.47355073033044,
   "earnings_stability": 68.81394972709451,
   "equity_ratio": null,
   "de": 66.13380557854934,
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 21.706503636343886
  },
- "_generated_at": "2026-12-22T03:39:17"
+ "_generated_at": "2026-12-23T02:34:03"
 }

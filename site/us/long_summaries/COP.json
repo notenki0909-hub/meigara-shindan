@@ -2,15 +2,15 @@
  "code": "COP",
  "name": "ConocoPhillips",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Energy",
  "is_simple": false,
  "is_reit": false,
  "price": 132.3699951171875,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 84.5,
+ "mcap": 159899009024,
+ "q_score": 89.4,
  "groups": {
-  "業績": 56.44583898651998,
+  "業績": 68.65406744632197,
   "財務": 104.17986474732635,
   "キャッシュフロー": 101.649255219599,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 82.4,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 101.36958227296047,
+  "fcf_yield": 80.39645518931151,
+  "per_cheap": 78.4,
+  "pbr_cheap": 69.4
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 15.592136221477693,
+ "fcf_yield": 4.529734139198363,
+ "per_band_pos": 0.06835911038010375,
+ "pbr_band_pos": 0.2634038851382339,
+ "ev_ebit_vs_sector": 0.8020646204463834,
+ "per_vs_sector": 0.6597588888888889,
+ "pbr_vs_sector": 1.2752884210526316,
  "price_chg": {
   "d": 1.9721112446968725,
   "w": 5.667756577300165,
@@ -46,8 +46,8 @@
   "9m": 4.07264138403296,
   "y": 43.52162018785863
  },
- "div_yield": 2.6063308357348705,
- "implied_fcf_growth": null,
+ "div_yield": 2.810304553314121,
+ "implied_fcf_growth": 0.0905,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:05:46Z"
+  "fetched": "2026-12-23T02:02:13Z"
  },
  "etf_top": [
   {
@@ -77,7 +77,7 @@
   "rev_cagr": 46.194778936179425,
   "eps_cagr": 20.0,
   "op_margin": 110.0,
-  "earnings_stability": 49.588577009900504,
+  "earnings_stability": 98.42149084910847,
   "equity_ratio": null,
   "de": 106.36453858917301,
   "net_de": 102.4962395521578,
@@ -101,5 +101,5 @@
   "fcf_positive": 1,
   "fcf_payout": 55.156703023609
  },
- "_generated_at": "2026-12-22T03:37:59"
+ "_generated_at": "2026-12-23T02:32:58"
 }

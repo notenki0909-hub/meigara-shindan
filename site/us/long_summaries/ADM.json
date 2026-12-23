@@ -2,15 +2,15 @@
  "code": "ADM",
  "name": "Archer Daniels Midland",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Consumer Staples",
  "is_simple": false,
  "is_reit": false,
  "price": 61.189998626708984,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 72.3,
+ "mcap": 29330900992,
+ "q_score": 71.9,
  "groups": {
-  "業績": 35.77987252619372,
+  "業績": 34.76613835021758,
   "財務": 92.94450604998285,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 89.6,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 50.86759202641366,
+  "fcf_yield": 110.0,
+  "per_cheap": 107.8,
+  "pbr_cheap": 107.8
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 26.73729002247191,
+ "fcf_yield": 14.33300668515652,
+ "per_band_pos": 0.8248718848630472,
+ "pbr_band_pos": 0.8222971751670267,
+ "ev_ebit_vs_sector": 1.2799085697688803,
+ "per_vs_sector": 0.5078949367088608,
+ "pbr_vs_sector": 0.18714309090909093,
  "price_chg": {
   "d": -0.5202401293387671,
   "w": -0.45551096215016296,
@@ -47,7 +47,7 @@
   "y": 4.957117371300579
  },
  "div_yield": 3.3992483194665337,
- "implied_fcf_growth": null,
+ "implied_fcf_growth": -0.0705,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,13 +66,13 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T02:59:28Z"
+  "fetched": "2026-12-23T01:56:25Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 53.14943624485344,
   "eps_cagr": 20.0,
-  "op_margin": 34.19227846366592,
+  "op_margin": 30.137341759761373,
   "earnings_stability": 35.77777539625552,
   "equity_ratio": null,
   "de": 105.707561694453,
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 23.477640342530922
  },
- "_generated_at": "2026-12-22T03:34:14"
+ "_generated_at": "2026-12-23T02:29:48"
 }

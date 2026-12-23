@@ -2,33 +2,30 @@
  "code": "DLR",
  "name": "Digital Realty",
  "jp_sector": null,
- "gics_sector": "Industrials",
- "is_simple": false,
- "is_reit": false,
+ "gics_sector": "Real Estate",
+ "is_simple": true,
+ "is_reit": true,
  "price": 172.4199981689453,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 92.3,
+ "mcap": 65875787776,
+ "q_score": 96.9,
  "groups": {
-  "業績": 107.07302760488614,
-  "財務": 73.20445982386487,
-  "キャッシュフロー": 99.26352411306827,
+  "業績": null,
+  "財務": null,
+  "キャッシュフロー": null,
   "金融品質": null,
-  "REIT品質": null
+  "REIT品質": 96.9
  },
  "is_fin_simple": false,
- "is_reit_us": false,
- "current_pfo": null,
+ "is_reit_us": true,
+ "current_pfo": 20.565457554808045,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 68.8,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ffo_cheap": 68.8
  },
  "ev_ebit": null,
  "fcf_yield": null,
@@ -47,7 +44,7 @@
   "y": 16.555131958154632
  },
  "div_yield": 2.830298139325082,
- "implied_fcf_growth": null,
+ "implied_fcf_growth": 0.1194,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -57,10 +54,7 @@
    "roe": 5.707965784893549,
    "roa": 2.6484043826502512,
    "leverage": 2.155247069626732,
-   "ocf_ni": 1.843310619300636,
-   "accrual": -2.3307622892260094,
-   "shares_chg_pct": 18.000958275516243,
-   "sbc_rev_pct": 1.5339559068246853
+   "shares_chg_pct": 18.000958275516243
   }
  },
  "data_notice": [
@@ -82,7 +76,7 @@
   "eps": "1株利益を、確認した値に置き換えて採点（最新期 3.73ドル、4年分）"
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:07:14Z"
+  "fetched": "2026-12-23T02:03:33Z"
  },
  "etf_top": [
   {
@@ -92,18 +86,18 @@
   }
  ],
  "metric_scores": {
-  "rev_cagr": 106.90956110097308,
-  "eps_cagr": 110.0,
-  "op_margin": 104.40797045136344,
-  "earnings_stability": 106.97457886720804,
+  "rev_cagr": null,
+  "eps_cagr": null,
+  "op_margin": null,
+  "earnings_stability": null,
   "equity_ratio": null,
-  "de": 101.42648480874904,
-  "net_de": 93.91484294260104,
-  "debt_to_ocf": 31.35299170527697,
-  "interest_coverage": 66.12351983883242,
-  "ocf_positive": 100.0,
-  "fcf_positive": 100.0,
-  "fcf_payout": 97.79057233920477
+  "de": null,
+  "net_de": null,
+  "debt_to_ocf": null,
+  "interest_coverage": null,
+  "ocf_positive": null,
+  "fcf_positive": null,
+  "fcf_payout": null
  },
  "metric_raw": {
   "rev_cagr": 9.218604990875768,
@@ -119,5 +113,5 @@
   "fcf_positive": 1,
   "fcf_payout": 71.65707074559643
  },
- "_generated_at": "2026-12-22T03:39:35"
+ "_generated_at": "2026-12-23T02:34:18"
 }

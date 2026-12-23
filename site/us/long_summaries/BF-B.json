@@ -2,12 +2,12 @@
  "code": "BF-B",
  "name": "Brown–Forman",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Consumer Staples",
  "is_simple": false,
  "is_reit": false,
  "price": 27.280000686645508,
  "price_date": "2026-12-21",
- "mcap": null,
+ "mcap": 12467342336,
  "q_score": 97.4,
  "groups": {
   "業績": 91.77064938501937,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 106.4,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 106.87908135585494,
+  "fcf_yield": 103.87571133000344,
+  "per_cheap": 108.3,
+  "pbr_cheap": 107.0
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 12.726859666666666,
+ "fcf_yield": 7.1627133990010305,
+ "per_band_pos": 0.9411864742194064,
+ "pbr_band_pos": 0.7614239554644671,
+ "ev_ebit_vs_sector": 0.6092321525450773,
+ "per_vs_sector": 0.7492899156118143,
+ "pbr_vs_sector": 0.4562920151515152,
  "price_chg": {
   "d": -0.29239737544372035,
   "w": -4.51522233797016,
@@ -46,8 +46,8 @@
   "9m": 18.97078204786522,
   "y": -5.474705094563781
  },
- "div_yield": 3.405425134225811,
- "implied_fcf_growth": null,
+ "div_yield": 3.4457477138560413,
+ "implied_fcf_growth": 0.0279,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:02:55Z"
+  "fetched": "2026-12-23T01:59:34Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 47.816349384098544
  },
- "_generated_at": "2026-12-22T03:36:07"
+ "_generated_at": "2026-12-23T02:31:24"
 }

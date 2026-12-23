@@ -2,12 +2,12 @@
  "code": "CME",
  "name": "CME Group",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Financials",
  "is_simple": false,
  "is_reit": false,
  "price": 313.80999755859375,
  "price_date": "2026-12-21",
- "mcap": null,
+ "mcap": 113554522112,
  "q_score": 104.4,
  "groups": {
   "業績": 108.19069697299138,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 55.8,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 72.28685706720695,
+  "fcf_yield": 69.240369847638,
+  "per_cheap": 47.2,
+  "pbr_cheap": 34.6
  },
- "ev_ebit": null,
- "fcf_yield": null,
- "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "ev_ebit": 26.613056416124838,
+ "fcf_yield": 3.6930277385728494,
+ "per_band_pos": 0.34347965039676215,
+ "pbr_band_pos": 0.0,
+ "ev_ebit_vs_sector": 1.0924900006619391,
+ "per_vs_sector": 1.4694030635838151,
+ "pbr_vs_sector": 1.70771104,
  "price_chg": {
   "d": 0.48994453223953904,
   "w": -0.38094415092526646,
@@ -47,7 +47,7 @@
   "y": 17.96038003177829
  },
  "div_yield": 3.6168382423446404,
- "implied_fcf_growth": null,
+ "implied_fcf_growth": 0.1183,
  "insight": {
   "flags": {
    "lev_roe": true,
@@ -67,7 +67,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:05:14Z"
+  "fetched": "2026-12-23T02:01:43Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -98,5 +98,5 @@
   "fcf_positive": 1,
   "fcf_payout": 93.78576879053796
  },
- "_generated_at": "2026-12-22T03:37:34"
+ "_generated_at": "2026-12-23T02:32:37"
 }

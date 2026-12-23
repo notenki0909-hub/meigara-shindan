@@ -2,15 +2,15 @@
  "code": "ALB",
  "name": "Albemarle Corporation",
  "jp_sector": null,
- "gics_sector": "Industrials",
+ "gics_sector": "Materials",
  "is_simple": false,
  "is_reit": false,
  "price": 84.23999786376953,
  "price_date": "2026-12-21",
- "mcap": null,
- "q_score": 71.4,
+ "mcap": 9784197120,
+ "q_score": 77.2,
  "groups": {
-  "業績": 40.858030057685575,
+  "業績": 55.20272784352452,
   "財務": 86.17464335287471,
   "キャッシュフロー": 102.04496522412494,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.0,
- "bt_cov": "低",
+ "bt_score": 76.1,
+ "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": null,
-  "fcf_yield": null,
-  "per_cheap": null,
-  "pbr_cheap": null
+  "ev_ebit_vs_sector": 20.0,
+  "fcf_yield": 103.59130720375347,
+  "per_cheap": 104.6,
+  "pbr_cheap": 109.3
  },
- "ev_ebit": null,
- "fcf_yield": null,
+ "ev_ebit": 170.36259374303336,
+ "fcf_yield": 7.077392161126042,
  "per_band_pos": null,
- "pbr_band_pos": null,
- "ev_ebit_vs_sector": null,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
+ "pbr_band_pos": 0.9464208127554621,
+ "ev_ebit_vs_sector": 6.914066304506224,
+ "per_vs_sector": 0.8359885375494072,
+ "pbr_vs_sector": 0.4061723103448276,
  "price_chg": {
   "d": 3.6417312117708933,
   "w": 7.751339901430732,
@@ -46,8 +46,8 @@
   "9m": -49.72547201529303,
   "y": -40.03416826182641
  },
- "div_yield": 1.9349478173491745,
- "implied_fcf_growth": null,
+ "div_yield": 1.9468186628543844,
+ "implied_fcf_growth": 0.0296,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,14 +66,14 @@
   }
  },
  "data_asof": {
-  "fetched": "2026-12-22T03:00:23Z"
+  "fetched": "2026-12-23T01:57:16Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 37.324673264728546,
   "eps_cagr": null,
-  "op_margin": 30.46680821267602,
-  "earnings_stability": 54.78260869565217,
+  "op_margin": 33.08351026584503,
+  "earnings_stability": 95.19999999999999,
   "equity_ratio": null,
   "de": 106.54198596193474,
   "net_de": 103.34734115393672,
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 51.5953129828757
  },
- "_generated_at": "2026-12-22T03:34:32"
+ "_generated_at": "2026-12-23T02:30:03"
 }
