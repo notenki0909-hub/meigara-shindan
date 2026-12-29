@@ -2,21 +2,21 @@
  "code": "6465",
  "name": "ホシザキ",
  "asof": "2026-12-29",
- "data_fetched_at": "2026-12-29T01:43:22",
+ "data_fetched_at": "2026-12-29T23:26:35",
  "jp_sector": "機械",
  "industry": "Specialty Industrial Machinery",
  "is_simple": false,
  "is_reit": false,
  "sel_dev": {
   "dev": 56,
-  "rank": 15,
+  "rank": 14,
   "n": 49,
   "basis": "業種",
   "name": "機械"
  },
- "price": 2672.0,
+ "price": 2678.0,
  "price_date": "2026-12-29",
- "mcap": 368919052288,
+ "mcap": 739494920192,
  "sel_score": 99.3,
  "tim_score": 103.3,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
@@ -28,9 +28,9 @@
   "高"
  ],
  "cov_tim": [
+  5,
   6,
-  6,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": 106.7,
@@ -42,7 +42,7 @@
   "株価バリュエーション": 110.0,
   "金利スプレッド": null
  },
- "div_yield": 2.1519461077844313,
+ "div_yield": 2.147124719940254,
  "streak_up": 0,
  "streak_flat": 17,
  "payout_ni": 42.646295334866124,
@@ -51,25 +51,36 @@
  "roe": 9.36,
  "div_policy": null,
  "dgr5": 15.895621875417865,
- "chowder": 18.047567983202295,
+ "chowder": 18.042746595358118,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 80.15510246006882,
- "per_vs_sector": 0.43634614718614717,
- "pbr_vs_sector": 0.5228443333333332,
+ "per_vs_sector": 0.4373259307359307,
+ "pbr_vs_sector": null,
  "per_band_pos": 1.0,
  "yield_band_pos": 1.0,
  "next_earn": "2027-02-11",
  "earn_disc_date": "2026-11-11",
  "buyback_yen": 5494000000.0,
- "total_yield": 3.6411616866293697,
+ "total_yield": 2.8900642385205244,
  "total_payout": 55.313515780643804,
  "interest_coverage": 33.476327944572745,
  "warnings": [],
  "roa": 6.63,
  "leverage": 1.47,
  "insight_flags": [],
- "review": [],
+ "review": [
+  {
+   "k": "pbr",
+   "where": "PBR（Yahoo表示 0.94倍）",
+   "why": "株価÷（純資産÷発行済株式数）で求めたPBRは1.85倍で、Yahoo表示と1.97倍ずれています。どちらが正しいか機械では決められないため、PBR（業種比）を採点から外しています",
+   "how": "IR BANK（irbank.net/6465/results）の1株純資産（BPS）で、株価÷BPSを計算して確認",
+   "keys": [
+    "pbr_vs_sector"
+   ],
+   "names": []
+  }
+ ],
  "kind": "gen",
- "_generated_at": "2026-12-29T01:43:25"
+ "_generated_at": "2026-12-29T23:26:38"
 }

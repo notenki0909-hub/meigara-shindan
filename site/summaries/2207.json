@@ -2,7 +2,7 @@
  "code": "2207",
  "name": "ｍｅｉｔｏ",
  "asof": "2026-12-29",
- "data_fetched_at": "2026-12-29T01:23:28",
+ "data_fetched_at": "2026-12-29T23:00:06",
  "jp_sector": "食料品",
  "industry": "Confectioners",
  "is_simple": false,
@@ -14,11 +14,11 @@
   "basis": "業種",
   "name": "食料品"
  },
- "price": 1981.0,
+ "price": 2027.0,
  "price_date": "2026-12-29",
- "mcap": 31579445248,
+ "mcap": 64625479680,
  "sel_score": 82.9,
- "tim_score": 89.0,
+ "tim_score": 81.2,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
  "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
@@ -28,21 +28,21 @@
   "高"
  ],
  "cov_tim": [
-  6,
+  5,
   7,
-  "高"
+  "中"
  ],
  "groups": {
   "業績": 94.2,
   "財務": 107.5,
   "キャッシュフロー": 20.0,
   "配当の持続力": 81.7,
-  "配当利回りセオリー": 101.4,
-  "利回り水準とChowder": 85.3,
-  "株価バリュエーション": 110.0,
-  "金利スプレッド": 44.5
+  "配当利回りセオリー": 86.1,
+  "利回り水準とChowder": 84.6,
+  "株価バリュエーション": 102.2,
+  "金利スプレッド": 43.3
  },
- "div_yield": 2.0191822311963654,
+ "div_yield": 1.973359644795264,
  "streak_up": 3,
  "streak_flat": 10,
  "payout_ni": 30.020195404180996,
@@ -51,32 +51,43 @@
  "roe": 5.8590002000000005,
  "div_policy": null,
  "dgr5": 18.040295913696937,
- "chowder": 20.0594781448933,
+ "chowder": 20.0136555584922,
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
- "per_vs_sector": 0.4370367,
- "pbr_vs_sector": 0.3959132,
+ "per_vs_sector": 0.89547625,
+ "pbr_vs_sector": null,
  "per_band_pos": null,
- "yield_band_pos": 0.6549402677306868,
+ "yield_band_pos": 0.4606188498421811,
  "next_earn": null,
  "earn_disc_date": "2013-02-07",
  "buyback_yen": 1501000000.0,
- "total_yield": 6.772273959731596,
+ "total_yield": 4.295972966092626,
  "total_payout": 69.87283990870557,
  "interest_coverage": 35.37096774193548,
  "warnings": [
-  "⚠ バリュートラップ注意：PBR 0.48倍（1倍割れ）かつROE 4.9%（5%未満）"
+  "⚠ バリュートラップ注意：PBR 0.49倍（1倍割れ）かつROE 4.9%（5%未満）"
  ],
  "roa": 3.06,
  "leverage": 1.61,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：PBR 0.48倍（1倍割れ）かつROE 4.9%（5%未満）"
+   "t": "バリュートラップ注意：PBR 0.49倍（1倍割れ）かつROE 4.9%（5%未満）"
   }
  ],
- "review": [],
+ "review": [
+  {
+   "k": "pbr",
+   "where": "PBR（Yahoo表示 0.49倍）",
+   "why": "株価÷（純資産÷発行済株式数）で求めたPBRは0.96倍で、Yahoo表示と1.98倍ずれています。どちらが正しいか機械では決められないため、PBR（業種比）を採点から外しています",
+   "how": "IR BANK（irbank.net/2207/results）の1株純資産（BPS）で、株価÷BPSを計算して確認",
+   "keys": [
+    "pbr_vs_sector"
+   ],
+   "names": []
+  }
+ ],
  "kind": "gen",
- "_generated_at": "2026-12-29T01:23:31"
+ "_generated_at": "2026-12-29T23:00:10"
 }
