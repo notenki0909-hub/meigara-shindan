@@ -1,8 +1,8 @@
 {
  "code": "4971",
  "name": "メック",
- "asof": "2026-12-29",
- "data_fetched_at": "2026-12-29T23:56:43",
+ "asof": "2026-12-30",
+ "data_fetched_at": "2026-12-30T23:49:56",
  "jp_sector": "化学",
  "industry": "Specialty Chemicals",
  "is_simple": false,
@@ -14,35 +14,35 @@
   "basis": "業種",
   "name": "化学"
  },
- "price": 1754.0,
- "price_date": "2026-12-29",
- "mcap": 96082894848,
+ "price": 1735.0,
+ "price_date": "2026-12-30",
+ "mcap": 95042084864,
  "sel_score": 98.4,
- "tim_score": 90.5,
+ "tim_score": 89.2,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも上位水準。",
+ "comment": "選定・買い時とも上位水準。",
  "cov_sel": [
   13,
   16,
   "中"
  ],
  "cov_tim": [
-  3,
   6,
-  "低"
+  6,
+  "高"
  ],
  "groups": {
   "業績": 95.4,
   "財務": 110.0,
   "キャッシュフロー": 96.6,
   "配当の持続力": 91.7,
-  "配当利回りセオリー": 93.2,
-  "利回り水準とChowder": 86.2,
-  "株価バリュエーション": null,
+  "配当利回りセオリー": 96.8,
+  "利回り水準とChowder": 86.5,
+  "株価バリュエーション": 78.2,
   "金利スプレッド": null
  },
- "div_yield": 2.090649942987457,
+ "div_yield": 2.1135446685878962,
  "streak_up": 2,
  "streak_flat": 13,
  "payout_ni": 35.27596103210098,
@@ -51,50 +51,25 @@
  "roe": 20.21,
  "div_policy": null,
  "dgr5": 25.737413407604357,
- "chowder": 27.828063350591815,
+ "chowder": 27.850958076192253,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 77.6010269269609,
- "per_vs_sector": null,
- "pbr_vs_sector": null,
- "per_band_pos": null,
- "yield_band_pos": 0.5324140213487994,
+ "per_vs_sector": 0.7631498958333334,
+ "pbr_vs_sector": 2.0180412307692306,
+ "per_band_pos": 0.8851134110316297,
+ "yield_band_pos": 0.5679120152856728,
  "next_earn": "2027-02-10",
  "earn_disc_date": "2023-11-10",
  "buyback_yen": 1292474000.0,
- "total_yield": 3.435815492011195,
+ "total_yield": 3.473441183746901,
  "total_payout": 44.30016332548424,
  "interest_coverage": 1036.552071668533,
- "warnings": [
-  "買い時スコアは取得できた指標が少なく（3/6・カバレッジ低）、点数は目安です。"
- ],
+ "warnings": [],
  "roa": 13.81,
  "leverage": 1.2,
  "insight_flags": [],
  "review": [
-  {
-   "k": "per",
-   "where": "PER（Yahoo表示 4.9倍）",
-   "why": "直近4四半期の純利益（65.2億円）から求めたPERは14.7倍で、Yahoo表示と0.3倍ずれています。Yahooの1株利益に誤りがある可能性があるため、PER（業種比・過去レンジ内の位置・益回り）を採点から外しています",
-   "how": "IR BANK（irbank.net/4971/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認し、Yahooの値が誤りならそのまま「―」、Yahooが正しければ報告（基準の見直し）",
-   "keys": [
-    "per_vs_sector",
-    "per_band_pos"
-   ],
-   "names": [
-    "益回り（1÷PER）"
-   ]
-  },
-  {
-   "k": "pbr",
-   "where": "PBR（Yahoo表示 0.88倍）",
-   "why": "株価÷（純資産÷発行済株式数）で求めたPBRは2.65倍で、Yahoo表示と3.00倍ずれています。どちらが正しいか機械では決められないため、PBR（業種比）を採点から外しています",
-   "how": "IR BANK（irbank.net/4971/results）の1株純資産（BPS）で、株価÷BPSを計算して確認",
-   "keys": [
-    "pbr_vs_sector"
-   ],
-   "names": []
-  },
   {
    "k": "dps",
    "where": "2017年度の年間配当（3回払い・10.67円）",
@@ -111,5 +86,5 @@
   }
  ],
  "kind": "gen",
- "_generated_at": "2026-12-29T23:56:47"
+ "_generated_at": "2026-12-30T23:49:58"
 }
