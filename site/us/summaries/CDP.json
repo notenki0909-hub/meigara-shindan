@@ -1,17 +1,17 @@
 {
  "code": "CDP",
  "name": "COPT Defense Properties",
- "asof": "2026-12-29",
- "data_fetched_at": "2026-12-29T04:11:45",
+ "asof": "2026-12-30",
+ "data_fetched_at": "2026-12-30T02:28:04",
  "gics_sector": "Real Estate",
  "industry": "REIT - Office",
  "is_simple": true,
  "is_reit": true,
  "price": 32.029998779296875,
  "price_date": "2026-12-28",
- "mcap": 3710764288,
+ "mcap": 3684118272,
  "sel_score": 59.9,
- "tim_score": 71.8,
+ "tim_score": 72.2,
  "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア下位（やや割高水準）",
  "comment": "選定・買い時とも下位水準。",
@@ -32,7 +32,7 @@
   "配当の持続力": 81.1,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 90.6,
-  "株価バリュエーション": 89.2,
+  "株価バリュエーション": 91.1,
   "金利スプレッド": 94.6,
   "REIT品質": 50.8
  },
@@ -48,20 +48,26 @@
  "fcf_positive": 1,
  "fcf_payout": 47.28766971536976,
  "interest_coverage": 2.8826738306683404,
- "per_vs_sector": 0.510283700234192,
- "pbr_vs_sector": 0.7810861333333333,
- "per_band_pos": 0.12004252053457004,
+ "per_vs_sector": 0.5031963934426229,
+ "pbr_vs_sector": 0.7754773333333334,
+ "per_band_pos": 0.17824542178290975,
  "yield_band_pos": 0.0,
  "next_earn": "2027-02-04",
  "earn_disc_date": "2026-10-29",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "REITは業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「REIT品質」スコア（FFO成長率・増収率・FFOの安定度・利払い余裕度）を銘柄選定に使用しています。NAV倍率・LTV・分配金の内訳等は本ツールでは評価できないため、あくまで参考程度にご利用ください。"
+  "REITは業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「REIT品質」スコア（FFO成長率・増収率・FFOの安定度・利払い余裕度）を銘柄選定に使用しています。NAV倍率・LTV・分配金の内訳等は本ツールでは評価できないため、あくまで参考程度にご利用ください。",
+  "⚠ バリュートラップ注意：買い時が高い（72）のに質が低め（選定60）。安さの理由を確認"
  ],
  "roa": 3.24,
  "leverage": 3.1,
- "insight_flags": [],
+ "insight_flags": [
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：買い時が高い（72）のに質が低め（選定60）。安さの理由を確認"
+  }
+ ],
  "kind": "fin",
- "_generated_at": "2026-12-29T04:11:47"
+ "_generated_at": "2026-12-30T02:28:06"
 }
