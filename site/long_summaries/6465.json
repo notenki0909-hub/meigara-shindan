@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 2678.0,
- "price_date": "2026-12-29",
- "mcap": 739494920192,
+ "price": 2697.5,
+ "price_date": "2026-12-30",
+ "mcap": 744879620096,
  "q_score": 105.4,
  "groups": {
   "業績": 106.71489502137332,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 94.4,
+ "bt_score": 94.5,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 102.46364823847877,
-  "fcf_yield": 55.10684471854495,
+  "ev_ebit_vs_sector": 103.15589017651644,
+  "fcf_yield": 54.853058981513605,
   "per_cheap": 110.0,
   "pbr_cheap": 110.0
  },
- "ev_ebit": 10.952494949107503,
- "fcf_yield": 2.6330133538908713,
+ "ev_ebit": 11.056180465137773,
+ "fcf_yield": 2.6139794236135203,
  "per_band_pos": 1.0,
  "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.7637723116532429,
- "per_vs_sector": 0.4373259307359307,
- "pbr_vs_sector": 0.5240184055555556,
+ "ev_ebit_vs_sector": 0.7395438438219246,
+ "per_vs_sector": 0.4405103896103896,
+ "pbr_vs_sector": 0.5278340555555555,
  "price_chg": {
-  "d": -2.7066303360581245,
-  "w": -1.7247706422018338,
-  "m": 1.6125972301270997,
-  "3m": 1.3817906492523235,
-  "6m": 2.5464292552173085,
-  "9m": 8.994708994709,
-  "y": 3.0991337824831655
+  "d": 0.728155339805836,
+  "w": -0.3877400295420941,
+  "m": 2.06205069996217,
+  "3m": 2.977667493796532,
+  "6m": 1.7348670563831714,
+  "9m": 8.137903387452393,
+  "y": 4.818340781037489
  },
- "div_yield": 4.480955937266617,
- "implied_fcf_growth": 0.1643,
+ "div_yield": 3.243744207599629,
+ "implied_fcf_growth": 0.1653,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -67,13 +67,13 @@
   {
    "tier": "check",
    "k": "pbr",
-   "where": "PBR（Yahoo表示 0.94倍）",
-   "why": "株価÷（純資産÷発行済株式数）で求めたPBRは1.88倍で、Yahoo表示と2.00倍ずれています。ただし、照合ではYahoo側のPBRが正しい場合が多くありました（株式数のデータのずれなど）",
+   "where": "PBR（Yahoo表示 0.95倍）",
+   "why": "株価÷（純資産÷発行済株式数）で求めたPBRは1.90倍で、Yahoo表示と2.00倍ずれています。ただし、照合ではYahoo側のPBRが正しい場合が多くありました（株式数のデータのずれなど）",
    "how": "IR BANK（irbank.net/6465/results）の1株純資産（BPS）で、株価÷BPSを計算して確認する"
   }
  ],
  "data_asof": {
-  "fetched": "2026-12-29T23:26:35Z"
+  "fetched": "2026-12-30T23:26:45Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -104,5 +104,5 @@
   "fcf_positive": 1,
   "fcf_payout": 80.15510246006882
  },
- "_generated_at": "2026-12-30T00:08:37"
+ "_generated_at": "2026-12-31T00:03:27"
 }

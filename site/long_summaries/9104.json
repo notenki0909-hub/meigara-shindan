@@ -5,9 +5,9 @@
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
- "price": 2467.0,
+ "price": 2587.5,
  "price_date": "2026-12-30",
- "mcap": 2533569069056,
+ "mcap": 2657320697856,
  "q_score": 86.2,
  "groups": {
   "業績": 72.38254334002805,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 86.8,
+ "bt_score": 91.8,
  "bt_cov": "高",
  "bt_components": {
-  "ev_ebit_vs_sector": 20.697666527663316,
+  "ev_ebit_vs_sector": 40.896659640218886,
   "fcf_yield": 110.0,
-  "per_cheap": 106.7,
+  "per_cheap": 106.4,
   "pbr_cheap": 110.0
  },
- "ev_ebit": 37.82543773813217,
- "fcf_yield": 17.799514744156053,
- "per_band_pos": 0.7382774245540978,
+ "ev_ebit": 38.79983699484264,
+ "fcf_yield": 16.970589976732935,
+ "per_band_pos": 0.7101609508132474,
  "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 1.5438954178829458,
- "per_vs_sector": 0.310585303030303,
- "pbr_vs_sector": 0.3103748333333333,
+ "ev_ebit_vs_sector": 1.3671542281480846,
+ "per_vs_sector": 0.3257557878787879,
+ "pbr_vs_sector": 0.325535,
  "price_chg": {
-  "d": 0.0,
-  "w": 4.63734970362959,
-  "m": 7.94924538430517,
-  "3m": 7.260869565217387,
-  "6m": 40.83730108316905,
-  "9m": 15.460214011149942,
-  "y": 64.83296661942354
+  "d": 4.884475070936367,
+  "w": 9.748334964791884,
+  "m": 13.221999364365477,
+  "3m": 12.5,
+  "6m": 47.71646394515603,
+  "9m": 21.09983938137434,
+  "y": 72.88419178263415
  },
- "div_yield": 2.9051479529793274,
- "implied_fcf_growth": -0.1031,
+ "div_yield": 2.769855072463768,
+ "implied_fcf_growth": -0.0958,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,20 +66,20 @@
   {
    "tier": "check",
    "k": "per",
-   "where": "PER（Yahoo表示 3.1倍）",
-   "why": "直近4四半期の純利益（2,763.6億円）から求めたPERは9.2倍で、Yahoo表示と0.3倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
+   "where": "PER（Yahoo表示 3.2倍）",
+   "why": "直近4四半期の純利益（2,763.6億円）から求めたPERは9.6倍で、Yahoo表示と0.3倍ずれています。ただし、直近の大きな利益がYahooに未反映の場合や、一時的な損益の場合もあります",
    "how": "IR BANK（irbank.net/9104/quarter）の四半期の純利益と、決算短信の直近4四半期の純利益を確認する"
   },
   {
    "tier": "check",
    "k": "pbr",
-   "where": "PBR（Yahoo表示 0.28倍）",
-   "why": "株価÷（純資産÷発行済株式数）で求めたPBRは0.88倍で、Yahoo表示と3.16倍ずれています。ただし、照合ではYahoo側のPBRが正しい場合が多くありました（株式数のデータのずれなど）",
+   "where": "PBR（Yahoo表示 0.29倍）",
+   "why": "株価÷（純資産÷発行済株式数）で求めたPBRは0.92倍で、Yahoo表示と3.16倍ずれています。ただし、照合ではYahoo側のPBRが正しい場合が多くありました（株式数のデータのずれなど）",
    "how": "IR BANK（irbank.net/9104/results）の1株純資産（BPS）で、株価÷BPSを計算して確認する"
   }
  ],
  "data_asof": {
-  "fetched": "2026-12-30T00:15:19Z"
+  "fetched": "2026-12-31T00:12:27Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -110,5 +110,5 @@
   "fcf_positive": 1,
   "fcf_payout": 20.506116909813
  },
- "_generated_at": "2026-12-30T00:15:21"
+ "_generated_at": "2026-12-31T00:12:30"
 }
