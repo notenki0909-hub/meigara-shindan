@@ -1,0 +1,83 @@
+{
+ "code": "6645",
+ "name": "オムロン",
+ "asof": "2027-01-01",
+ "data_fetched_at": "2027-01-01T23:27:08",
+ "jp_sector": "電気機器",
+ "industry": "Electronic Components",
+ "is_simple": false,
+ "is_reit": false,
+ "sel_dev": {
+  "dev": 37,
+  "rank": 30,
+  "n": 32,
+  "basis": "業種",
+  "name": "電気機器"
+ },
+ "price": 4981.0,
+ "price_date": "2026-12-30",
+ "mcap": 979411009536,
+ "sel_score": 71.5,
+ "tim_score": 91.7,
+ "sel_label": "選定スコア中位（一部に弱点）",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
+ "cov_sel": [
+  16,
+  16,
+  "高"
+ ],
+ "cov_tim": [
+  6,
+  6,
+  "高"
+ ],
+ "groups": {
+  "業績": 45.0,
+  "財務": 102.2,
+  "キャッシュフロー": 73.3,
+  "配当の持続力": 67.8,
+  "配当利回りセオリー": 104.8,
+  "利回り水準とChowder": 55.6,
+  "株価バリュエーション": 110.0,
+  "金利スプレッド": null
+ },
+ "div_yield": 2.2083918891788796,
+ "streak_up": 0,
+ "streak_flat": 10,
+ "payout_ni": 71.82320441988949,
+ "payout_state": null,
+ "payout_fy": "2026年3月期",
+ "roe": 6.363,
+ "div_policy": null,
+ "dgr5": 4.364022715043592,
+ "chowder": 6.572414604222471,
+ "ocf_positive": 1,
+ "fcf_positive": 1,
+ "fcf_payout": 261.8633222421295,
+ "per_vs_sector": 0.6108590816326531,
+ "pbr_vs_sector": 0.4502781923076923,
+ "per_band_pos": 1.0,
+ "yield_band_pos": 0.7915427748744024,
+ "next_earn": "2027-02-04",
+ "earn_disc_date": "2026-11-10",
+ "buyback_yen": 1322000000.0,
+ "total_yield": 2.3433709722327145,
+ "total_payout": 76.46996875767894,
+ "interest_coverage": null,
+ "warnings": [
+  "yfinance の業種『Electronic Components』が対応表に無く、sector（industry未対応） で 電気機器 に割り当てました。業種平均との比較は目安です。",
+  "⚠ FCF配当性向が100%超（262%：フリーCFで配当を賄えていない）"
+ ],
+ "roa": 1.88,
+ "leverage": 1.81,
+ "insight_flags": [
+  {
+   "k": "fcf_payout",
+   "t": "FCF配当性向が100%超（262%：フリーCFで配当を賄えていない）"
+  }
+ ],
+ "review": [],
+ "kind": "gen",
+ "_generated_at": "2027-01-01T23:27:11"
+}

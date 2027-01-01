@@ -1,0 +1,84 @@
+{
+ "code": "8544",
+ "name": "京葉銀行",
+ "asof": "2027-01-01",
+ "data_fetched_at": "2027-01-01T23:43:00",
+ "jp_sector": "銀行業",
+ "industry": "Banks - Regional",
+ "is_simple": true,
+ "is_reit": false,
+ "sel_dev": {
+  "dev": 47,
+  "rank": 23,
+  "n": 37,
+  "basis": "業種",
+  "name": "銀行業"
+ },
+ "price": 1870.0,
+ "price_date": "2026-12-30",
+ "mcap": 217122996224,
+ "sel_score": 75.7,
+ "tim_score": 87.5,
+ "sel_label": "選定スコア中位（一部に弱点）",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
+ "cov_sel": [
+  5,
+  5,
+  "高"
+ ],
+ "cov_tim": [
+  6,
+  6,
+  "高"
+ ],
+ "groups": {
+  "業績": null,
+  "財務": null,
+  "キャッシュフロー": null,
+  "配当の持続力": 81.3,
+  "配当利回りセオリー": 69.4,
+  "利回り水準とChowder": 105.1,
+  "株価バリュエーション": 100.9,
+  "金利スプレッド": null,
+  "金融品質": 73.3
+ },
+ "div_yield": 3.5294117647058822,
+ "streak_up": 7,
+ "streak_flat": 5,
+ "payout_ni": 31.900349384778977,
+ "payout_state": null,
+ "payout_fy": "2026年3月期",
+ "roe": 5.3740002,
+ "div_policy": null,
+ "dgr5": 18.466445254224407,
+ "chowder": 21.995857018930288,
+ "ocf_positive": 0,
+ "fcf_positive": 0,
+ "fcf_payout": null,
+ "per_vs_sector": 0.7757259281437126,
+ "pbr_vs_sector": 0.6833916,
+ "per_band_pos": 0.47728186905086206,
+ "yield_band_pos": 0.2943956420250893,
+ "next_earn": "2027-02-08",
+ "earn_disc_date": "2016-01-28",
+ "buyback_yen": 1711000000.0,
+ "total_yield": 4.317444368232966,
+ "total_payout": 37.66968325791855,
+ "interest_coverage": null,
+ "warnings": [
+  "銀行・保険・証券は自己資本比率・D/E・ROA・営業CFが構造的に別水準のため財務・CF・業績は参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。買い時は通常どおりの判定です。",
+  "⚠ バリュートラップ注意：PBR 0.68倍（1倍割れ）かつROE 4.9%（5%未満）"
+ ],
+ "roa": 0.24,
+ "leverage": 20.54,
+ "insight_flags": [
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：PBR 0.68倍（1倍割れ）かつROE 4.9%（5%未満）"
+  }
+ ],
+ "review": [],
+ "kind": "fin",
+ "_generated_at": "2027-01-01T23:43:02"
+}

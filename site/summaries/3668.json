@@ -1,0 +1,92 @@
+{
+ "code": "3668",
+ "name": "コロプラ",
+ "asof": "2027-01-01",
+ "data_fetched_at": "2027-01-01T23:09:22",
+ "jp_sector": "情報・通信業",
+ "industry": "Electronic Gaming & Multimedia",
+ "is_simple": false,
+ "is_reit": false,
+ "sel_dev": {
+  "dev": 22,
+  "rank": 46,
+  "n": 45,
+  "basis": "業種",
+  "name": "情報・通信業"
+ },
+ "price": 470.0,
+ "price_date": "2026-12-30",
+ "mcap": 60426801152,
+ "sel_score": 74.6,
+ "tim_score": 101.0,
+ "sel_label": "選定スコア中位（一部に弱点）",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
+ "cov_sel": [
+  15,
+  16,
+  "高"
+ ],
+ "cov_tim": [
+  6,
+  7,
+  "高"
+ ],
+ "groups": {
+  "業績": 62.0,
+  "財務": 109.9,
+  "キャッシュフロー": 86.0,
+  "配当の持続力": 49.0,
+  "配当利回りセオリー": 110.0,
+  "利回り水準とChowder": 110.0,
+  "株価バリュエーション": 65.0,
+  "金利スプレッド": 110.0
+ },
+ "div_yield": 10.638297872340425,
+ "streak_up": 1,
+ "streak_flat": 5,
+ "payout_ni": 177.68301350390902,
+ "payout_state": null,
+ "payout_fy": "2026年9月期",
+ "roe": 2.6400002,
+ "div_policy": null,
+ "dgr5": 4.563955259127317,
+ "chowder": 15.202253131467742,
+ "ocf_positive": 1,
+ "fcf_positive": 1,
+ "fcf_payout": 101.58227848101266,
+ "per_vs_sector": 1.8494908287292815,
+ "pbr_vs_sector": 0.44420335,
+ "per_band_pos": null,
+ "yield_band_pos": 1.0,
+ "next_earn": "2027-02-03",
+ "earn_disc_date": "2017-11-07",
+ "buyback_yen": null,
+ "total_yield": null,
+ "total_payout": null,
+ "interest_coverage": null,
+ "warnings": [
+  "⚠ FCF配当性向が100%超（102%：フリーCFで配当を賄えていない）",
+  "⚠ 配当性向が100%超（178%：純利益を上回る配当）",
+  "⚠ バリュートラップ注意：PBR 0.89倍（1倍割れ）かつROE 2.6%（5%未満）"
+ ],
+ "roa": null,
+ "leverage": 1.1,
+ "insight_flags": [
+  {
+   "k": "fcf_payout",
+   "t": "FCF配当性向が100%超（102%：フリーCFで配当を賄えていない）"
+  },
+  {
+   "k": "payout",
+   "t": "配当性向が100%超（178%：純利益を上回る配当）"
+  },
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：PBR 0.89倍（1倍割れ）かつROE 2.6%（5%未満）"
+  }
+ ],
+ "review": [],
+ "kind": "gen",
+ "_generated_at": "2027-01-01T23:09:25"
+}

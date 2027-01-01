@@ -1,0 +1,84 @@
+{
+ "code": "8344",
+ "name": "山形銀行",
+ "asof": "2027-01-01",
+ "data_fetched_at": "2027-01-01T23:41:00",
+ "jp_sector": "銀行業",
+ "industry": "Banks - Regional",
+ "is_simple": true,
+ "is_reit": false,
+ "sel_dev": {
+  "dev": 33,
+  "rank": 36,
+  "n": 37,
+  "basis": "業種",
+  "name": "銀行業"
+ },
+ "price": 3395.0,
+ "price_date": "2026-12-30",
+ "mcap": 104432640000,
+ "sel_score": 59.5,
+ "tim_score": 91.6,
+ "sel_label": "選定スコア下位（質に不安）",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
+ "cov_sel": [
+  5,
+  5,
+  "高"
+ ],
+ "cov_tim": [
+  6,
+  6,
+  "高"
+ ],
+ "groups": {
+  "業績": null,
+  "財務": null,
+  "キャッシュフロー": null,
+  "配当の持続力": 75.5,
+  "配当利回りセオリー": 77.3,
+  "利回り水準とChowder": 102.3,
+  "株価バリュエーション": 106.0,
+  "金利スプレッド": null,
+  "金融品質": 52.6
+ },
+ "div_yield": 3.2989690721649487,
+ "streak_up": 2,
+ "streak_flat": 6,
+ "payout_ni": 40.41181564514577,
+ "payout_state": null,
+ "payout_fy": "2026年3月期",
+ "roe": 5.659,
+ "div_policy": null,
+ "dgr5": 22.865967908314722,
+ "chowder": 26.16493698047967,
+ "ocf_positive": 1,
+ "fcf_positive": 1,
+ "fcf_payout": 9.819406859225714,
+ "per_vs_sector": 0.7448008982035929,
+ "pbr_vs_sector": 0.69223946,
+ "per_band_pos": 0.6863833318328327,
+ "yield_band_pos": 0.37314390814737225,
+ "next_earn": null,
+ "earn_disc_date": "2016-01-26",
+ "buyback_yen": 1701000000.0,
+ "total_yield": 4.927770182622369,
+ "total_payout": 53.29350490196079,
+ "interest_coverage": null,
+ "warnings": [
+  "銀行・保険・証券は自己資本比率・D/E・ROA・営業CFが構造的に別水準のため財務・CF・業績は参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。買い時は通常どおりの判定です。",
+  "⚠ バリュートラップ注意：買い時が高い（92）のに質が低め（選定60）。安さの理由を確認"
+ ],
+ "roa": 0.2,
+ "leverage": 21.78,
+ "insight_flags": [
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：買い時が高い（92）のに質が低め（選定60）。安さの理由を確認"
+  }
+ ],
+ "review": [],
+ "kind": "fin",
+ "_generated_at": "2027-01-01T23:41:03"
+}

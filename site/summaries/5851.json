@@ -1,0 +1,90 @@
+{
+ "code": "5851",
+ "name": "リョービ",
+ "asof": "2027-01-01",
+ "data_fetched_at": "2027-01-01T23:20:33",
+ "jp_sector": "金属製品",
+ "industry": "Metal Fabrication",
+ "is_simple": false,
+ "is_reit": false,
+ "sel_dev": {
+  "dev": 44,
+  "rank": 72,
+  "n": 96,
+  "basis": "グループ",
+  "name": "素材"
+ },
+ "price": 2613.0,
+ "price_date": "2026-12-30",
+ "mcap": 81684135936,
+ "sel_score": 84.0,
+ "tim_score": 108.1,
+ "sel_label": "選定スコア中位（一部に弱点）",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
+ "cov_sel": [
+  15,
+  16,
+  "高"
+ ],
+ "cov_tim": [
+  6,
+  6,
+  "高"
+ ],
+ "groups": {
+  "業績": 89.4,
+  "財務": 96.2,
+  "キャッシュフロー": 60.0,
+  "配当の持続力": 80.0,
+  "配当利回りセオリー": 108.8,
+  "利回り水準とChowder": 106.9,
+  "株価バリュエーション": 108.1,
+  "金利スプレッド": null
+ },
+ "div_yield": 4.0566398775354,
+ "streak_up": 5,
+ "streak_flat": 5,
+ "payout_ni": 28.86752691896885,
+ "payout_state": null,
+ "payout_fy": "2025年12月期",
+ "roe": 5.856,
+ "div_policy": null,
+ "dgr5": 39.59027856259776,
+ "chowder": 43.64691844013316,
+ "ocf_positive": 1,
+ "fcf_positive": 0,
+ "fcf_payout": null,
+ "per_vs_sector": 0.5324629527027027,
+ "pbr_vs_sector": 0.49538033333333337,
+ "per_band_pos": 0.7770844636027682,
+ "yield_band_pos": 0.9526396250071317,
+ "next_earn": "2027-02-11",
+ "earn_disc_date": "2007-11-08",
+ "buyback_yen": 1500000000.0,
+ "total_yield": 5.8929817605850765,
+ "total_payout": 40.162761581112505,
+ "interest_coverage": 12.259574468085106,
+ "warnings": [],
+ "roa": 3.25,
+ "leverage": 1.92,
+ "insight_flags": [],
+ "review": [
+  {
+   "k": "dps",
+   "where": "2018年度の年間配当（3回払い・105円）",
+   "why": "通常は年2回払いなのに3回払いで、前年から金額も急に増えています。記念配当・特別配当の可能性があるため、連続増配などの計算から除いています。普通配当だった場合は、連続増配が実際より短く出ます",
+   "how": "IR BANK（irbank.net/5851/dividend）の備考欄か決算短信で、2018年度の配当に記念・特別配当が含まれるかを確認し、dps_overrides.json に登録（含まれる→special／普通配当→regular）",
+   "keys": [
+    "streak_up",
+    "streak_flat",
+    "dgr5"
+   ],
+   "names": [
+    "配当の年別データの整理（注記）"
+   ]
+  }
+ ],
+ "kind": "gen",
+ "_generated_at": "2027-01-01T23:20:36"
+}

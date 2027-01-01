@@ -1,0 +1,83 @@
+{
+ "code": "4980",
+ "name": "デクセリアルズ",
+ "asof": "2027-01-01",
+ "data_fetched_at": "2027-01-01T23:17:36",
+ "jp_sector": "電気機器",
+ "industry": "Electronic Components",
+ "is_simple": false,
+ "is_reit": false,
+ "sel_dev": {
+  "dev": 56,
+  "rank": 12,
+  "n": 32,
+  "basis": "業種",
+  "name": "電気機器"
+ },
+ "price": 1995.0,
+ "price_date": "2026-12-30",
+ "mcap": 334605320192,
+ "sel_score": 93.7,
+ "tim_score": 100.8,
+ "sel_label": "選定スコア上位（質・持続力とも高水準）",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "選定・買い時とも上位水準。",
+ "cov_sel": [
+  16,
+  16,
+  "高"
+ ],
+ "cov_tim": [
+  6,
+  6,
+  "高"
+ ],
+ "groups": {
+  "業績": 104.1,
+  "財務": 107.9,
+  "キャッシュフロー": 73.3,
+  "配当の持続力": 81.6,
+  "配当利回りセオリー": 101.3,
+  "利回り水準とChowder": 101.1,
+  "株価バリュエーション": 99.6,
+  "金利スプレッド": null
+ },
+ "div_yield": 3.208020050125313,
+ "streak_up": 0,
+ "streak_flat": 7,
+ "payout_ni": 34.83901970206632,
+ "payout_state": null,
+ "payout_fy": "2026年3月期",
+ "roe": 24.595,
+ "div_policy": null,
+ "dgr5": 31.649470578500182,
+ "chowder": 34.8574906286255,
+ "ocf_positive": 1,
+ "fcf_positive": 1,
+ "fcf_payout": 445.92367736339986,
+ "per_vs_sector": 0.434091224489796,
+ "pbr_vs_sector": 1.0881404615384613,
+ "per_band_pos": 0.5760507034556717,
+ "yield_band_pos": 0.6533004111326641,
+ "next_earn": "2027-02-09",
+ "earn_disc_date": "2024-08-07",
+ "buyback_yen": 5992000000.0,
+ "total_yield": 4.99878655573907,
+ "total_payout": 58.10632296761755,
+ "interest_coverage": 194.87878787878788,
+ "warnings": [
+  "yfinance の業種『Electronic Components』が対応表に無く、sector（industry未対応） で 電気機器 に割り当てました。業種平均との比較は目安です。",
+  "⚠ FCF配当性向が100%超（446%：フリーCFで配当を賄えていない）"
+ ],
+ "roa": 16.96,
+ "leverage": 1.51,
+ "insight_flags": [
+  {
+   "k": "fcf_payout",
+   "t": "FCF配当性向が100%超（446%：フリーCFで配当を賄えていない）"
+  }
+ ],
+ "review": [],
+ "kind": "gen",
+ "_generated_at": "2027-01-01T23:17:39"
+}
