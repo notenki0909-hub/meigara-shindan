@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:01:53",
+ "generated_at": "2027-01-01T14:25:57",
  "market": "us",
  "screen": {
   "_meta": {
@@ -21,7 +21,7 @@
   ]
  },
  "source": "universe_candidates_us.json の index に S&P500 を含む銘柄",
- "count": 507,
+ "count": 511,
  "tickers": [
   {
    "ticker": "A",
@@ -1449,6 +1449,11 @@
    "gics_sector": "Industrials"
   },
   {
+   "ticker": "LNG",
+   "name": "Cheniere Energy",
+   "gics_sector": "Energy"
+  },
+  {
    "ticker": "LNT",
    "name": "Alliant Energy",
    "gics_sector": "Utilities"
@@ -1989,6 +1994,11 @@
    "gics_sector": "Financials"
   },
   {
+   "ticker": "RKT",
+   "name": "Rocket Companies",
+   "gics_sector": "Financials"
+  },
+  {
    "ticker": "RL",
    "name": "Ralph Lauren Corporation",
    "gics_sector": "Consumer Discretionary"
@@ -1996,6 +2006,11 @@
   {
    "ticker": "RMD",
    "name": "ResMed|",
+   "gics_sector": "Health Care"
+  },
+  {
+   "ticker": "ROIV",
+   "name": "Roivant Sciences",
    "gics_sector": "Health Care"
   },
   {
@@ -2072,6 +2087,11 @@
    "ticker": "SMCI",
    "name": "Supermicro",
    "gics_sector": "Information Technology"
+  },
+  {
+   "ticker": "SN",
+   "name": "SharkNinja",
+   "gics_sector": "Consumer Discretionary"
   },
   {
    "ticker": "SNA",
@@ -2559,5 +2579,5 @@
    "gics_sector": "Health Care"
   }
  ],
- "_monthly_check_note": "2026-12-02 の月次チェックで 1 銘柄を追加。次の四半期フル再構築(universe-long-quarterly.yml)で正式なリストに置き換わる。"
+ "_monthly_check_note": "2027-01-01 の月次チェックで 4 銘柄を追加。次の四半期フル再構築(universe-long-quarterly.yml)で正式なリストに置き換わる。"
 }

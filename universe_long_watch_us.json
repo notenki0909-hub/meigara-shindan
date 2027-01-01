@@ -2,19 +2,35 @@
  "excluded": {
   "CTVA": {
    "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）",
-   "detected_at": "2026-12-02"
+   "detected_at": "2027-01-01"
   },
   "PSKY": {
    "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）",
-   "detected_at": "2026-12-02"
+   "detected_at": "2027-01-01"
   },
   "WBD": {
    "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）",
-   "detected_at": "2026-12-02"
+   "detected_at": "2027-01-01"
   },
   "KVUE": {
    "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）",
-   "detected_at": "2026-12-02"
+   "detected_at": "2027-01-01"
+  },
+  "AES": {
+   "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）",
+   "detected_at": "2027-01-01"
+  },
+  "ARE": {
+   "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）",
+   "detected_at": "2027-01-01"
+  },
+  "MOS": {
+   "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）",
+   "detected_at": "2027-01-01"
+  },
+  "TECH": {
+   "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）",
+   "detected_at": "2027-01-01"
   }
  },
  "new": {
@@ -29,10 +45,22 @@
   },
   "OKTA": {
    "detected_at": "2026-12-02"
+  },
+  "LNG": {
+   "detected_at": "2027-01-01"
+  },
+  "RKT": {
+   "detected_at": "2027-01-01"
+  },
+  "ROIV": {
+   "detected_at": "2027-01-01"
+  },
+  "SN": {
+   "detected_at": "2027-01-01"
   }
  },
  "_meta": {
   "説明": "月次チェック(monthly_check_long_us.py)が書く暫定フラグ。excluded: universe_long_us.json からは削除せず、rank_long.py が『対象外』として表示するだけにとどめる。new: 月次チェックで新規追加した銘柄にNEW!バッジを表示する。どちらも次の四半期フル再構築(universe-long-quarterly.yml)でuniverse_long_us.json・このファイル自体が正式に作り直され、フラグは消える。",
-  "updated_at": "2026-12-02"
+  "updated_at": "2027-01-01"
  }
 }

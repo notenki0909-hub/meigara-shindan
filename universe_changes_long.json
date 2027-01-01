@@ -116,6 +116,50 @@
       "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）"
      }
     ]
+   },
+   {
+    "date": "2027-01-01",
+    "kind": "monthly",
+    "added": [
+     {
+      "code": "LNG",
+      "name": "Cheniere Energy"
+     },
+     {
+      "code": "RKT",
+      "name": "Rocket Companies"
+     },
+     {
+      "code": "ROIV",
+      "name": "Roivant Sciences"
+     },
+     {
+      "code": "SN",
+      "name": "SharkNinja"
+     }
+    ],
+    "removed": [
+     {
+      "code": "AES",
+      "name": "AES Corporation",
+      "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）"
+     },
+     {
+      "code": "ARE",
+      "name": "Alexandria Real Estate Equities",
+      "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）"
+     },
+     {
+      "code": "MOS",
+      "name": "Mosaic Company (The)",
+      "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）"
+     },
+     {
+      "code": "TECH",
+      "name": "Bio-Techne",
+      "reason": "S&P500から除外（月次チェック検知・次回四半期見直しで正式反映）"
+     }
+    ]
    }
   ]
  }
