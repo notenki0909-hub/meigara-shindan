@@ -1,13 +1,13 @@
 {
  "code": "9984",
  "name": "ソフトバンクグループ",
- "jp_sector": "情報・通信業",
+ "jp_sector": "サービス業",
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
  "price": 4387.0,
  "price_date": "2026-12-30",
- "mcap": 25002858512384,
+ "mcap": null,
  "q_score": 56.0,
  "groups": {
   "業績": 47.73282901500712,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.2,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
   "ev_ebit_vs_sector": null,
-  "fcf_yield": 20.0,
-  "per_cheap": 79.9,
-  "pbr_cheap": 80.7
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
- "fcf_yield": -8.649658993705964,
+ "fcf_yield": null,
  "per_band_pos": null,
- "pbr_band_pos": 0.1554987391090351,
+ "pbr_band_pos": null,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 1.0753136464088398,
- "pbr_vs_sector": 0.7624399,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": 0.22846698652043695,
   "w": -0.9482953262587523,
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T00:08:54Z"
+  "fetched": "2027-01-02T00:11:16Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -95,5 +95,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T00:08:56"
+ "_generated_at": "2027-01-02T00:11:17"
 }

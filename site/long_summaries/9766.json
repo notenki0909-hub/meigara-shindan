@@ -1,13 +1,13 @@
 {
  "code": "9766",
  "name": "コナミグループ",
- "jp_sector": "情報・通信業",
+ "jp_sector": "サービス業",
  "gics_sector": null,
  "is_simple": false,
  "is_reit": false,
  "price": 32650.0,
  "price_date": "2026-12-30",
- "mcap": 4425914515456,
+ "mcap": null,
  "q_score": 108.4,
  "groups": {
   "業績": 110.0,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 41.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 44.095660447329195,
-  "per_cheap": 73.1,
-  "pbr_cheap": 30.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 30.452984490922873,
- "fcf_yield": 1.80717453354969,
- "per_band_pos": 1.0,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.722453873920977,
- "per_vs_sector": 1.3488068508287292,
- "pbr_vs_sector": 3.5514135,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": 1.9356852950358938,
   "w": 2.2229179711960034,
@@ -47,7 +47,7 @@
   "y": 50.25310630464794
  },
  "div_yield": 0.767228177641654,
- "implied_fcf_growth": 0.216,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T00:08:33Z"
+  "fetched": "2027-01-02T00:10:57Z"
  },
  "etf_top": null,
  "metric_scores": {
@@ -95,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 30.904930986197236
  },
- "_generated_at": "2027-01-01T00:08:35"
+ "_generated_at": "2027-01-02T00:10:59"
 }
