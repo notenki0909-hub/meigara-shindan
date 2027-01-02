@@ -2,15 +2,15 @@
  "code": "ADP",
  "name": "Automatic Data Processing",
  "jp_sector": null,
- "gics_sector": "Information Technology",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 321.510009765625,
- "price_date": "2026-12-30",
- "mcap": 125438754816,
- "q_score": 104.2,
+ "price": 317.760009765625,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 104.6,
  "groups": {
-  "業績": 105.63696051317993,
+  "業績": 106.554176219824,
   "財務": 104.19519243735503,
   "キャッシュフロー": 101.66795781774529,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 84.4,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 97.7286162539919,
-  "fcf_yield": 70.76687298653783,
-  "per_cheap": 84.8,
-  "pbr_cheap": 20.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 21.886045131683684,
- "fcf_yield": 3.8075154739903376,
- "per_band_pos": 0.203002485201446,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 0.8698746077775709,
- "per_vs_sector": 0.7186279081632653,
- "pbr_vs_sector": 1.8422494029850747,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.04668422358133917,
-  "w": 2.929320285299708,
-  "m": 2.0148515134311262,
-  "3m": 24.587310240760818,
-  "6m": 36.38909582691887,
-  "9m": 58.239010412145035,
-  "y": 23.843468243425914
+  "d": -1.1663711505385699,
+  "w": 1.6832031250000101,
+  "m": 1.709236319178964,
+  "3m": 20.381883638491782,
+  "6m": 31.159451918061933,
+  "9m": 57.86964014941604,
+  "y": 22.436716857478455
  },
- "div_yield": 2.3638455317581752,
- "implied_fcf_growth": 0.1141,
+ "div_yield": 2.2029203754000055,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [
@@ -68,7 +68,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:22:42Z"
+  "fetched": "2027-01-02T02:23:47Z"
  },
  "etf_top": [
   {
@@ -80,7 +80,7 @@
  "metric_scores": {
   "rev_cagr": 104.23156378385283,
   "eps_cagr": 103.81853240621807,
-  "op_margin": 106.33113717342373,
+  "op_margin": 110.0,
   "earnings_stability": 108.16660868922511,
   "equity_ratio": null,
   "de": 101.26077729141797,
@@ -105,5 +105,5 @@
   "fcf_positive": 1,
   "fcf_payout": 54.98837964029229
  },
- "_generated_at": "2027-01-01T02:59:50"
+ "_generated_at": "2027-01-02T03:00:14"
 }

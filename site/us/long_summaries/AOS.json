@@ -5,9 +5,9 @@
  "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 60.77000045776367,
- "price_date": "2026-12-30",
- "mcap": 8043618304,
+ "price": 59.880001068115234,
+ "price_date": "2026-12-31",
+ "mcap": null,
  "q_score": 105.1,
  "groups": {
   "業績": 103.13611140423882,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 102.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 110.0,
-  "fcf_yield": 102.62663307997764,
-  "per_cheap": 110.0,
-  "pbr_cheap": 88.4
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 11.073102065934066,
- "fcf_yield": 6.78798992399329,
- "per_band_pos": 1.0,
- "pbr_band_pos": 0.283082717978573,
- "ev_ebit_vs_sector": 0.4925757146767823,
- "per_vs_sector": 0.49780526785714285,
- "pbr_vs_sector": 0.6585111940298507,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.5392105381566101,
-  "w": -0.4749441680395927,
-  "m": -7.602244854044471,
-  "3m": 7.805573193633886,
-  "6m": -2.2046973693935823,
-  "9m": -7.8404637431377155,
-  "y": -10.73736953096931
+  "d": -1.464537408169031,
+  "w": -2.2207716738678163,
+  "m": -8.06079595685415,
+  "3m": 5.66437798286179,
+  "6m": -4.528061379645576,
+  "9m": -7.990166897103757,
+  "y": -11.603184298088365
  },
- "div_yield": 2.5012341427517835,
- "implied_fcf_growth": 0.0353,
+ "div_yield": 2.438209709347212,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:24:15Z"
+  "fetched": "2027-01-02T02:25:18Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 35.84249084249084
  },
- "_generated_at": "2027-01-01T03:00:45"
+ "_generated_at": "2027-01-02T03:01:02"
 }

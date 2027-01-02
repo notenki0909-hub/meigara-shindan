@@ -2,41 +2,41 @@
  "code": "JPM",
  "name": "JPMorgan Chase",
  "jp_sector": null,
- "gics_sector": "Financials",
- "is_simple": true,
+ "gics_sector": "Industrials",
+ "is_simple": false,
  "is_reit": false,
  "price": 305.2900085449219,
  "price_date": "2026-12-31",
- "mcap": 810731044864,
- "q_score": 106.7,
+ "mcap": null,
+ "q_score": 86.3,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "金融品質": 106.7,
+  "業績": 110.0,
+  "財務": 98.49939391932782,
+  "キャッシュフロー": 20.0,
+  "金融品質": null,
   "REIT品質": null
  },
- "is_fin_simple": true,
+ "is_fin_simple": false,
  "is_reit_us": false,
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 79.5,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 88.0,
-  "pbr_cheap": 71.0
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
- "per_band_pos": 0.2769334013092428,
- "pbr_band_pos": 0.0,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.7402190173410405,
- "pbr_vs_sector": 0.9230444,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.9506173071757273,
   "w": -1.1974438675656174,
@@ -46,22 +46,28 @@
   "9m": 3.3550015228827057,
   "y": -5.605715209353768
  },
- "div_yield": 2.1618788087618803,
+ "div_yield": 2.0144779808917526,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
-   "cutoff": [],
+   "lev_roe": true,
+   "cutoff": [
+    "営業CFが2期連続マイナス",
+    "自己資本比率が10%未満（8.2%）"
+   ],
    "value_trap": []
   },
   "raw": {
    "roe": 15.74007140531622,
    "roa": 1.289249474564397,
    "leverage": 12.208708799849905,
+   "ocf_ni": -2.5904852054410323,
+   "accrual": 4.860867371626517,
    "shares_chg_pct": -8.110576545758663
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:38:41Z"
+  "fetched": "2027-01-02T02:39:24Z"
  },
  "etf_top": [
   {
@@ -76,17 +82,17 @@
   }
  ],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
+  "rev_cagr": 110.0,
+  "eps_cagr": 110.0,
   "op_margin": null,
   "earnings_stability": null,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
+  "de": 84.82013475408209,
+  "net_de": 100.67804700390136,
+  "debt_to_ocf": 110.0,
   "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
+  "ocf_positive": 20.0,
+  "fcf_positive": 20.0,
   "fcf_payout": null
  },
  "metric_raw": {
@@ -103,5 +109,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T03:10:17"
+ "_generated_at": "2027-01-02T03:09:21"
 }

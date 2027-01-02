@@ -2,12 +2,12 @@
  "code": "CME",
  "name": "CME Group",
  "jp_sector": null,
- "gics_sector": "Financials",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 324.2200012207031,
- "price_date": "2026-12-30",
- "mcap": 115898990592,
+ "price": 323.79998779296875,
+ "price_date": "2026-12-31",
+ "mcap": null,
  "q_score": 104.4,
  "groups": {
   "業績": 108.19069697299138,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 52.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 68.41805351616038,
-  "fcf_yield": 68.24430858375932,
-  "per_cheap": 40.8,
-  "pbr_cheap": 32.9
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 27.167369805414353,
- "fcf_yield": 3.618323143781949,
- "per_band_pos": 0.21661945116258532,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.1263420317335966,
- "per_vs_sector": 1.5069856647398843,
- "pbr_vs_sector": 1.74296856,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": 0.17302031522510308,
-  "w": 2.1970059009308596,
-  "m": 2.2227787919727238,
-  "3m": 23.757534019503158,
-  "6m": 40.35497888342125,
-  "9m": 9.774841550898428,
-  "y": 16.44996249698709
+  "d": -0.12954581029949175,
+  "w": 1.298293125520389,
+  "m": 1.5588249004227839,
+  "3m": 22.142580285921266,
+  "6m": 36.85544355028545,
+  "9m": 9.045593429892506,
+  "y": 17.391148009984512
  },
- "div_yield": 3.5007093816750143,
- "implied_fcf_growth": 0.1211,
+ "div_yield": 3.505250286561766,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "lev_roe": true,
@@ -67,7 +67,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:28:34Z"
+  "fetched": "2027-01-02T02:29:31Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -98,5 +98,5 @@
   "fcf_positive": 1,
   "fcf_payout": 93.78576879053796
  },
- "_generated_at": "2027-01-01T03:03:06"
+ "_generated_at": "2027-01-02T03:03:04"
 }

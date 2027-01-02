@@ -2,15 +2,15 @@
  "code": "XOM",
  "name": "ExxonMobil",
  "jp_sector": null,
- "gics_sector": "Energy",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 163.72999572753906,
  "price_date": "2026-12-31",
- "mcap": 667891073024,
- "q_score": 90.9,
+ "mcap": null,
+ "q_score": 86.4,
  "groups": {
-  "業績": 70.87628966715283,
+  "業績": 59.489010207665686,
   "財務": 107.37644767596927,
   "キャッシュフロー": 98.6775086114405,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 60.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 48.91701356686193,
-  "fcf_yield": 67.13742695215717,
-  "per_cheap": 73.4,
-  "pbr_cheap": 53.9
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 20.64786001013613,
- "fcf_yield": 3.5353070214117874,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.296976131289958,
- "per_vs_sector": 0.7798448148148147,
- "pbr_vs_sector": 1.3225545263157896,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": 1.186575735686568,
   "w": 2.8584013450894563,
@@ -46,8 +46,8 @@
   "9m": 1.8348034398803836,
   "y": 35.325232348456815
  },
- "div_yield": 2.614059800699129,
- "implied_fcf_growth": 0.1242,
+ "div_yield": 2.5407684044178453,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:57:25Z"
+  "fetched": "2027-01-02T02:57:51Z"
  },
  "etf_top": [
   {
@@ -76,8 +76,8 @@
  "metric_scores": {
   "rev_cagr": 56.93781534979567,
   "eps_cagr": 21.99509773737626,
-  "op_margin": 100.79627256963204,
-  "earnings_stability": 103.77597301180734,
+  "op_margin": 91.30150595302415,
+  "earnings_stability": 67.72162179046666,
   "equity_ratio": null,
   "de": 108.32153624328221,
   "net_de": 103.97669881951994,
@@ -101,5 +101,5 @@
   "fcf_positive": 1,
   "fcf_payout": 72.97560562425886
  },
- "_generated_at": "2027-01-01T03:19:55"
+ "_generated_at": "2027-01-02T03:17:58"
 }

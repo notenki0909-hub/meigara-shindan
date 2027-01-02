@@ -2,15 +2,15 @@
  "code": "INTU",
  "name": "Intuit",
  "jp_sector": null,
- "gics_sector": "Information Technology",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 274.989990234375,
  "price_date": "2026-12-31",
- "mcap": 72451440640,
- "q_score": 107.1,
+ "mcap": null,
+ "q_score": 107.2,
  "groups": {
-  "業績": 109.69997202536368,
+  "業績": 110.0,
   "財務": 106.45732818768346,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 110.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 110.0,
-  "fcf_yield": 110.0,
-  "per_cheap": 110.0,
-  "pbr_cheap": 110.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 12.330814414764449,
- "fcf_yield": 11.89348330948523,
- "per_band_pos": 1.0,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.49009596243101944,
- "per_vs_sector": 0.39926301020408156,
- "pbr_vs_sector": 0.2977257462686567,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.257534255066727,
   "w": -1.4372794858870996,
@@ -46,8 +46,8 @@
   "9m": -35.42865348879405,
   "y": -58.94936582224436
  },
- "div_yield": 2.0073457929487843,
- "implied_fcf_growth": -0.0433,
+ "div_yield": 1.8109750088559684,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,13 +66,13 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:37:47Z"
+  "fetched": "2027-01-02T02:38:32Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 110.0,
   "eps_cagr": 110.0,
-  "op_margin": 108.79988810145468,
+  "op_margin": 110.0,
   "earnings_stability": 110.0,
   "equity_ratio": null,
   "de": 105.56602780117944,
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 15.631890449112221
  },
- "_generated_at": "2027-01-01T03:09:40"
+ "_generated_at": "2027-01-02T03:08:48"
 }

@@ -2,30 +2,33 @@
  "code": "FRT",
  "name": "Federal Realty Investment Trust",
  "jp_sector": null,
- "gics_sector": "Real Estate",
- "is_simple": true,
- "is_reit": true,
- "price": 109.41000366210938,
- "price_date": "2026-12-30",
- "mcap": 9317754880,
- "q_score": 82.6,
+ "gics_sector": "Industrials",
+ "is_simple": false,
+ "is_reit": false,
+ "price": 107.66000366210938,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 79.8,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
+  "業績": 101.21854099620064,
+  "財務": 58.14574764988467,
+  "キャッシュフロー": 79.01159980666989,
   "金融品質": null,
-  "REIT品質": 82.6
+  "REIT品質": null
  },
  "is_fin_simple": false,
- "is_reit_us": true,
- "current_pfo": 11.962418274557432,
+ "is_reit_us": false,
+ "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 106.7,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ffo_cheap": 106.7
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
@@ -35,16 +38,16 @@
  "per_vs_sector": null,
  "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.15638156207869,
-  "w": 0.4314312558932665,
-  "m": -2.936477575184593,
-  "3m": 1.0342623853662136,
-  "6m": -9.13545358811535,
-  "9m": 3.012903309688997,
-  "y": 7.191147241335161
+  "d": -1.5994881102504355,
+  "w": -1.6713802514975673,
+  "m": -4.378712884034552,
+  "3m": -0.34249293841369655,
+  "6m": -11.529294517067923,
+  "9m": 1.5085858385313289,
+  "y": 5.746003579018688
  },
- "div_yield": 4.240928475178284,
- "implied_fcf_growth": 0.1235,
+ "div_yield": 4.2262677366054735,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -54,26 +57,31 @@
    "roe": 12.65346376785274,
    "roa": 4.502259469950035,
    "leverage": 2.8104696880104876,
-   "shares_chg_pct": 6.052214058256711
+   "ocf_ni": 1.5140180550115916,
+   "accrual": -2.3936380957537935,
+   "capex_da": 0.7920193996335383,
+   "shares_chg_pct": 6.052214058256711,
+   "sbc_rev_pct": 1.142164624015325,
+   "fcf_less_sbc_pct": 24.741062178697785
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:34:16Z"
+  "fetched": "2027-01-02T02:35:05Z"
  },
  "etf_top": [],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
-  "op_margin": null,
-  "earnings_stability": null,
+  "rev_cagr": 103.31411207836972,
+  "eps_cagr": 83.96071815306844,
+  "op_margin": 110.0,
+  "earnings_stability": 107.59933375336443,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
-  "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "de": 78.08897073965188,
+  "net_de": 60.46062908871187,
+  "debt_to_ocf": 32.27753337468011,
+  "interest_coverage": 61.75585739649482,
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 37.03479942000966
  },
  "metric_raw": {
   "rev_cagr": 5.982700870532742,
@@ -89,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 117.22390043499276
  },
- "_generated_at": "2027-01-01T03:07:18"
+ "_generated_at": "2027-01-02T03:06:44"
 }

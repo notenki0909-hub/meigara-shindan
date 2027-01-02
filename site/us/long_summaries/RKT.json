@@ -1,0 +1,103 @@
+{
+ "code": "RKT",
+ "name": "Rocket Companies",
+ "jp_sector": null,
+ "gics_sector": "Financials",
+ "is_simple": false,
+ "is_reit": false,
+ "price": 14.380000114440918,
+ "price_date": "2026-12-31",
+ "mcap": 40808951808,
+ "q_score": 85.0,
+ "groups": {
+  "業績": 101.85405102755043,
+  "財務": 103.57687716540018,
+  "キャッシュフロー": 20.0,
+  "金融品質": null,
+  "REIT品質": null
+ },
+ "is_fin_simple": false,
+ "is_reit_us": false,
+ "current_pfo": null,
+ "quarter_decel_factor": null,
+ "quarter_decel_detail": null,
+ "q_cov": "高",
+ "bt_score": 62.0,
+ "bt_cov": "中",
+ "bt_components": {
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": 20.0,
+  "per_cheap": null,
+  "pbr_cheap": 108.2
+ },
+ "ev_ebit": null,
+ "fcf_yield": -11.193622471588476,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": 0.67117856,
+ "price_chg": {
+  "d": -1.5742611063731982,
+  "w": -6.3802054957098004,
+  "m": -4.578630354055557,
+  "3m": 20.133665778190647,
+  "6m": -8.814206106369815,
+  "9m": -0.34650166096621415,
+  "y": -28.3150523565312
+ },
+ "div_yield": 0.0,
+ "implied_fcf_growth": null,
+ "insight": {
+  "flags": {
+   "cutoff": [
+    "営業CFが2期連続マイナス"
+   ],
+   "value_trap": []
+  },
+  "raw": {
+   "roe": -0.29696916761289194,
+   "roa": -0.11205404960039549,
+   "leverage": 2.6502314612629925,
+   "ocf_ni": -90.6896551724138,
+   "accrual": 9.059217090204823,
+   "capex_da": 2.2103448275862068,
+   "shares_chg_pct": 2182.063969594824,
+   "sbc_rev_pct": 5.123226288274832,
+   "fcf_less_sbc_pct": -73.35324869305452
+  }
+ },
+ "data_asof": {
+  "fetched": "2027-01-02T03:13:38Z"
+ },
+ "etf_top": [],
+ "metric_scores": {
+  "rev_cagr": 101.85405102755043,
+  "eps_cagr": null,
+  "op_margin": null,
+  "earnings_stability": null,
+  "equity_ratio": null,
+  "de": 103.20420997467028,
+  "net_de": 97.52642152153027,
+  "debt_to_ocf": 110.0,
+  "interest_coverage": null,
+  "ocf_positive": 20.0,
+  "fcf_positive": 20.0,
+  "fcf_payout": null
+ },
+ "metric_raw": {
+  "rev_cagr": 4.668645924795389,
+  "eps_cagr": null,
+  "op_margin": null,
+  "earnings_stability": null,
+  "equity_ratio": null,
+  "de": 0.6795790025329723,
+  "net_de": 0.5618394619617434,
+  "debt_to_ocf": -3.962566844919786,
+  "interest_coverage": null,
+  "ocf_positive": 0,
+  "fcf_positive": 0,
+  "fcf_payout": null
+ },
+ "_generated_at": "2027-01-02T03:13:40"
+}

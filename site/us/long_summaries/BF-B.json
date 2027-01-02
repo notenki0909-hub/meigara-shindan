@@ -2,12 +2,12 @@
  "code": "BF-B",
  "name": "Brown–Forman",
  "jp_sector": null,
- "gics_sector": "Consumer Staples",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 26.979999542236328,
- "price_date": "2026-12-30",
- "mcap": 12380156928,
+ "price_date": "2026-12-31",
+ "mcap": null,
  "q_score": 97.4,
  "groups": {
   "業績": 91.77064938501937,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 106.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 106.78996281442554,
-  "fcf_yield": 104.0438524647001,
-  "per_cheap": 108.9,
-  "pbr_cheap": 106.5
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 12.651177888888888,
- "fcf_yield": 7.213155739410027,
- "per_band_pos": 0.9620692429697066,
- "pbr_band_pos": 0.7174562746068713,
- "ev_ebit_vs_sector": 0.612351301495106,
- "per_vs_sector": 0.7297414345991562,
- "pbr_vs_sector": 0.45310113636363636,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.9622125964572912,
-  "w": -0.6993026629521171,
-  "m": -4.6979863963122925,
-  "3m": 2.9770944907765218,
-  "6m": 4.452185915319484,
-  "9m": 2.042356268045964,
-  "y": 3.332052514544359
+  "d": 0.0,
+  "w": -1.3528366876516817,
+  "m": -5.763184306311009,
+  "3m": 3.8891037950950835,
+  "6m": 3.1345554266329234,
+  "9m": 1.7729132753550259,
+  "y": 2.468665478213894
  },
- "div_yield": 3.4840623274602356,
- "implied_fcf_growth": 0.027,
+ "div_yield": 3.4432913853303817,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:26:11Z"
+  "fetched": "2027-01-02T02:27:09Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 47.816349384098544
  },
- "_generated_at": "2027-01-01T03:01:41"
+ "_generated_at": "2027-01-02T03:01:50"
 }

@@ -2,16 +2,16 @@
  "code": "DTE",
  "name": "DTE Energy",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 135.0,
- "price_date": "2026-12-30",
- "mcap": 27935485952,
- "q_score": 79.9,
+ "price": 134.1999969482422,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 67.7,
  "groups": {
-  "業績": 91.51072936116356,
-  "財務": 78.93640122274259,
+  "業績": 92.58215793259212,
+  "財務": 46.19317567588467,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,31 +22,31 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 64.2,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 89.32739751466013,
-  "fcf_yield": 20.0,
-  "per_cheap": 83.4,
-  "pbr_cheap": 101.1
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 21.367676405063293,
- "fcf_yield": -3.651269935853665,
- "per_band_pos": 0.2991655417960419,
- "pbr_band_pos": 0.6099739279046137,
- "ev_ebit_vs_sector": 0.9433852717467238,
- "per_vs_sector": 0.9695410900473933,
- "pbr_vs_sector": 0.9189715833333334,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.5891476834625329,
-  "w": 0.2004039790864054,
-  "m": -1.7753218845048213,
-  "3m": 10.837435646559857,
-  "6m": -10.34070968110683,
-  "9m": -7.673369666963525,
-  "y": 4.134526871017208
+  "d": -0.5925948531539382,
+  "w": -1.4177682107862744,
+  "m": -2.5842027443004123,
+  "3m": 8.866715829338489,
+  "6m": -12.89108199732263,
+  "9m": -8.781945757035924,
+  "y": 3.4057622210814875
  },
- "div_yield": 3.5111111111111115,
+ "div_yield": 3.5320418090829824,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -65,19 +65,19 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:30:58Z"
+  "fetched": "2027-01-02T02:31:52Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 58.63114045257399,
   "eps_cagr": 102.60000561869943,
-  "op_margin": 101.40833619396918,
+  "op_margin": 105.69405047968347,
   "earnings_stability": 103.4034351794116,
   "equity_ratio": null,
-  "de": 82.10409385244792,
-  "net_de": 78.28615341417098,
-  "debt_to_ocf": 82.880610149604,
-  "interest_coverage": 72.47474747474747,
+  "de": 54.52491262293749,
+  "net_de": 36.114768755588074,
+  "debt_to_ocf": 37.174146866138656,
+  "interest_coverage": 56.958874458874455,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -96,5 +96,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T03:05:20"
+ "_generated_at": "2027-01-02T03:05:01"
 }

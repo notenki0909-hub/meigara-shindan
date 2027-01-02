@@ -2,12 +2,12 @@
  "code": "UNH",
  "name": "UnitedHealth Group",
  "jp_sector": null,
- "gics_sector": "Health Care",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 350.1000061035156,
  "price_date": "2026-12-31",
- "mcap": 313697501184,
+ "mcap": null,
  "q_score": 81.3,
  "groups": {
   "業績": 62.8423116439145,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 98.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 101.0371043452304,
-  "fcf_yield": 88.32484559946035,
-  "per_cheap": 107.1,
-  "pbr_cheap": 109.8
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 19.39050312086058,
- "fcf_yield": 5.1243634199595265,
- "per_band_pos": 1.0,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.8137013479169358,
- "per_vs_sector": 0.8467320338983051,
- "pbr_vs_sector": 0.6149588269230769,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": 0.17167556609889445,
   "w": 1.0943976701916158,
@@ -46,8 +46,8 @@
   "9m": 27.78304696140259,
   "y": 5.4010122361558555
  },
- "div_yield": 2.6506711905786546,
- "implied_fcf_growth": 0.0738,
+ "div_yield": 2.619251596724813,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:54:24Z"
+  "fetched": "2027-01-02T02:54:54Z"
  },
  "etf_top": [
   {
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 49.244167962674965
  },
- "_generated_at": "2027-01-01T03:18:15"
+ "_generated_at": "2027-01-02T03:16:30"
 }

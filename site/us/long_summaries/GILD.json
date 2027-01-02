@@ -2,12 +2,12 @@
  "code": "GILD",
  "name": "Gilead Sciences",
  "jp_sector": null,
- "gics_sector": "Health Care",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 163.83999633789062,
  "price_date": "2026-12-31",
- "mcap": 203217059840,
+ "mcap": null,
  "q_score": 100.0,
  "groups": {
   "業績": 101.282233368043,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 81.2,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 101.6825675882334,
-  "fcf_yield": 82.04203529923485,
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
   "per_cheap": null,
-  "pbr_cheap": 30.0
+  "pbr_cheap": null
  },
- "ev_ebit": 18.85215450303393,
- "fcf_yield": 4.653152647442614,
+ "ev_ebit": null,
+ "fcf_yield": null,
  "per_band_pos": null,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 0.791110134411831,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
  "per_vs_sector": null,
- "pbr_vs_sector": 2.9984478846153846,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.45567775483772444,
   "w": 1.1545317670519806,
@@ -47,7 +47,7 @@
   "y": 33.00860199056712
  },
  "div_yield": 2.00195316974714,
- "implied_fcf_growth": 0.0869,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:35:02Z"
+  "fetched": "2027-01-02T02:35:51Z"
  },
  "etf_top": [
   {
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 42.332910321489
  },
- "_generated_at": "2027-01-01T03:07:47"
+ "_generated_at": "2027-01-02T03:07:09"
 }

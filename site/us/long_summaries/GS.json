@@ -2,18 +2,18 @@
  "code": "GS",
  "name": "Goldman Sachs",
  "jp_sector": null,
- "gics_sector": "Financials",
+ "gics_sector": "Industrials",
  "is_simple": true,
  "is_reit": false,
  "price": 797.02001953125,
  "price_date": "2026-12-31",
- "mcap": 229888147456,
- "q_score": 97.3,
+ "mcap": null,
+ "q_score": 84.8,
  "groups": {
   "業績": null,
   "財務": null,
   "キャッシュフロー": null,
-  "金融品質": 97.3,
+  "金融品質": 84.8,
   "REIT品質": null
  },
  "is_fin_simple": true,
@@ -21,22 +21,22 @@
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
- "q_cov": "高",
- "bt_score": 89.9,
- "bt_cov": "高",
+ "q_cov": "中",
+ "bt_score": 60.0,
+ "bt_cov": "中",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 108.2,
-  "pbr_cheap": 71.6
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
- "per_band_pos": 0.8595634080119894,
- "pbr_band_pos": 0.0,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.662408612716763,
- "pbr_vs_sector": 0.86885948,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.7718870792577159,
   "w": -2.2792714844337536,
@@ -46,7 +46,7 @@
   "9m": -7.345880753225509,
   "y": -9.882178723655633
  },
- "div_yield": 2.5093472572699698,
+ "div_yield": 2.3838798944064714,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -61,7 +61,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:35:27Z"
+  "fetched": "2027-01-02T02:36:15Z"
  },
  "etf_top": [
   {
@@ -98,5 +98,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T03:08:20"
+ "_generated_at": "2027-01-02T03:07:38"
 }

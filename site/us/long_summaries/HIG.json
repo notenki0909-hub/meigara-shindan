@@ -2,41 +2,41 @@
  "code": "HIG",
  "name": "Hartford (The)",
  "jp_sector": null,
- "gics_sector": "Financials",
- "is_simple": true,
+ "gics_sector": "Industrials",
+ "is_simple": false,
  "is_reit": false,
  "price": 128.14999389648438,
  "price_date": "2026-12-31",
- "mcap": 34269024256,
- "q_score": 105.9,
+ "mcap": null,
+ "q_score": 106.8,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "金融品質": 105.9,
+  "業績": 108.4166136540765,
+  "財務": 107.00090409031871,
+  "キャッシュフロー": 103.33333333333333,
+  "金融品質": null,
   "REIT品質": null
  },
- "is_fin_simple": true,
+ "is_fin_simple": false,
  "is_reit_us": false,
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 91.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 110.0,
-  "pbr_cheap": 73.2
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
- "per_band_pos": 1.0,
- "pbr_band_pos": 0.0,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.49815161849710987,
- "pbr_vs_sector": 0.7419629999999999,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.24909108833042204,
   "w": 0.30525340774341103,
@@ -46,8 +46,8 @@
   "9m": -4.827330333930091,
   "y": -7.699512189117552
  },
- "div_yield": 2.0912993582854336,
- "implied_fcf_growth": -0.0941,
+ "div_yield": 1.9274288861809776,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -57,26 +57,29 @@
    "roe": 20.211813056536172,
    "roa": 4.4606207193274185,
    "leverage": 4.53116602560725,
+   "ocf_ni": 1.5437956204379562,
+   "accrual": -2.4994907557185138,
+   "capex_da": 0.42676767676767674,
    "shares_chg_pct": -12.118845722701721
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:36:04Z"
+  "fetched": "2027-01-02T02:36:51Z"
  },
  "etf_top": [],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
-  "op_margin": null,
-  "earnings_stability": null,
+  "rev_cagr": 105.83650537772732,
+  "eps_cagr": 110.0,
+  "op_margin": 107.82994923857868,
+  "earnings_stability": 110.0,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
-  "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "de": 107.69692818378208,
+  "net_de": 102.76700563781021,
+  "debt_to_ocf": 107.53968253968254,
+  "interest_coverage": 110.0,
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 110.0
  },
  "metric_raw": {
   "rev_cagr": 8.252854839954594,
@@ -92,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 10.655310272901094
  },
- "_generated_at": "2027-01-01T03:08:29"
+ "_generated_at": "2027-01-02T03:07:46"
 }

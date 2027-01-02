@@ -2,12 +2,12 @@
  "code": "HD",
  "name": "Home Depot (The)",
  "jp_sector": null,
- "gics_sector": "Consumer Discretionary",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 319.8599853515625,
  "price_date": "2026-12-31",
- "mcap": 319173001216,
+ "mcap": null,
  "q_score": 78.7,
  "groups": {
   "業績": 90.99073796735868,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 80.2,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 73.26210216911117,
-  "fcf_yield": 72.82819433064279,
-  "per_cheap": 94.6,
-  "pbr_cheap": 20.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 18.34054577386309,
- "fcf_yield": 3.9621145747982087,
- "per_band_pos": 0.41584515237633124,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 1.0839566060202772,
- "per_vs_sector": 0.7583214189189189,
- "pbr_vs_sector": 1.9134499999999999,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -1.4268559962260507,
   "w": -3.4851145659208105,
@@ -47,7 +47,7 @@
   "y": -7.648338468351545
  },
  "div_yield": 2.9137749099051136,
- "implied_fcf_growth": 0.1087,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:35:56Z"
+  "fetched": "2027-01-02T02:36:43Z"
  },
  "etf_top": [
   {
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 72.37071010596236
  },
- "_generated_at": "2027-01-01T03:08:29"
+ "_generated_at": "2027-01-02T03:07:46"
 }

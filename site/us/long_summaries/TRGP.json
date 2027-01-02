@@ -2,15 +2,15 @@
  "code": "TRGP",
  "name": "Targa Resources",
  "jp_sector": null,
- "gics_sector": "Energy",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 311.30999755859375,
  "price_date": "2026-12-31",
- "mcap": 66764918784,
- "q_score": 72.3,
+ "mcap": null,
+ "q_score": 72.0,
  "groups": {
-  "業績": 96.78281302965438,
+  "業績": 95.87357236782856,
   "財務": 46.398411481922565,
   "キャッシュフロー": 73.33333333333333,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 31.4,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 31.66480861782516,
-  "per_cheap": 44.0,
-  "pbr_cheap": 30.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 25.252407175792506,
- "fcf_yield": 0.8748606463368869,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.586206480891489,
- "per_vs_sector": 1.2754424537037037,
- "pbr_vs_sector": 9.210081578947367,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -2.312663263013681,
   "w": 0.04498638198371374,
@@ -46,8 +46,8 @@
   "9m": 27.1743151668403,
   "y": 67.6955389905872
  },
- "div_yield": 1.606116102666737,
- "implied_fcf_growth": 0.3182,
+ "div_yield": 1.5258102975334003,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:53:12Z"
+  "fetched": "2027-01-02T02:53:45Z"
  },
  "etf_top": [
   {
@@ -79,7 +79,7 @@
   "rev_cagr": 57.1312521186175,
   "eps_cagr": 110.0,
   "op_margin": 110.0,
-  "earnings_stability": 110.0,
+  "earnings_stability": 106.36303735269674,
   "equity_ratio": null,
   "de": 20.0,
   "net_de": 20.0,
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 140.0958739941791
  },
- "_generated_at": "2027-01-01T03:17:21"
+ "_generated_at": "2027-01-02T03:15:42"
 }

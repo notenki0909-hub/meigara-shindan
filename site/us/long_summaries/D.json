@@ -2,16 +2,16 @@
  "code": "D",
  "name": "Dominion Energy",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 66.26000213623047,
- "price_date": "2026-12-30",
- "mcap": 57743515648,
- "q_score": 88.7,
+ "price": 65.6500015258789,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 75.6,
  "groups": {
   "業績": 107.44983696307548,
-  "財務": 85.27887493758729,
+  "財務": 51.27386829228208,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,31 +22,31 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 68.5,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 88.23198740103174,
-  "fcf_yield": 20.0,
-  "per_cheap": 97.3,
-  "pbr_cheap": 97.4
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 21.58477299695802,
- "fcf_yield": -12.60747621322248,
- "per_band_pos": 0.8790309092635571,
- "pbr_band_pos": 0.5091327617004636,
- "ev_ebit_vs_sector": 0.9529701102409722,
- "per_vs_sector": 1.0268563033175355,
- "pbr_vs_sector": 0.8427557499999999,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.20768982000794,
-  "w": 0.12088520804740543,
-  "m": -2.7590215295827725,
-  "3m": 9.484470646150589,
-  "6m": -2.256968223386513,
-  "9m": 7.182145686386954,
-  "y": 11.831227234144247
+  "d": -0.9206166475778321,
+  "w": -1.4855910456735621,
+  "m": -4.39783999358273,
+  "3m": 8.048063428949593,
+  "6m": -5.878134013076841,
+  "9m": 5.801776523903945,
+  "y": 11.158144258980872
  },
- "div_yield": 4.029580310774038,
+ "div_yield": 4.07006845071696,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -65,7 +65,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:30:12Z"
+  "fetched": "2027-01-02T02:31:08Z"
  },
  "etf_top": [
   {
@@ -80,10 +80,10 @@
   "op_margin": 110.0,
   "earnings_stability": 106.68964630826216,
   "equity_ratio": null,
-  "de": 97.23985375190547,
-  "net_de": 94.21030092556414,
-  "debt_to_ocf": 68.70919604551389,
-  "interest_coverage": 80.95614902736564,
+  "de": 72.68782450228656,
+  "net_de": 53.63133101812055,
+  "debt_to_ocf": 20.0,
+  "interest_coverage": 58.77631764872121,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -102,5 +102,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T03:04:21"
+ "_generated_at": "2027-01-02T03:04:09"
 }

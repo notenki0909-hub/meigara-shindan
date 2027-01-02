@@ -2,30 +2,33 @@
  "code": "VMRK",
  "name": "Vivmark Residential",
  "jp_sector": null,
- "gics_sector": "Real Estate",
- "is_simple": true,
- "is_reit": true,
+ "gics_sector": "Industrials",
+ "is_simple": false,
+ "is_reit": false,
  "price": 66.08000183105469,
  "price_date": "2026-12-31",
- "mcap": 51198689280,
- "q_score": 73.0,
+ "mcap": null,
+ "q_score": 92.2,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
+  "業績": 98.31050354229126,
+  "財務": 81.60654144337272,
+  "キャッシュフロー": 99.74654748023129,
   "金融品質": null,
-  "REIT品質": 73.0
+  "REIT品質": null
  },
  "is_fin_simple": false,
- "is_reit_us": true,
- "current_pfo": 26.059596198255488,
+ "is_reit_us": false,
+ "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 65.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ffo_cheap": 65.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
@@ -43,8 +46,8 @@
   "9m": 10.96557964341709,
   "y": 4.062995009534931
  },
- "div_yield": 4.252421189672885,
- "implied_fcf_growth": 0.1586,
+ "div_yield": 4.240314652478086,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -54,11 +57,16 @@
    "roe": 9.054088503135729,
    "roa": 4.737267979194613,
    "leverage": 1.9112468500620945,
-   "shares_chg_pct": 0.11706455493987189
+   "ocf_ni": 1.589559032094519,
+   "accrual": -2.869936369596522,
+   "capex_da": 0.290068931086431,
+   "shares_chg_pct": 0.11706455493987189,
+   "sbc_rev_pct": 0.8701214348551743,
+   "fcf_less_sbc_pct": 45.374211742265416
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:55:21Z"
+  "fetched": "2027-01-02T02:55:51Z"
  },
  "etf_top": [
   {
@@ -68,18 +76,18 @@
   }
  ],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
-  "op_margin": null,
-  "earnings_stability": null,
+  "rev_cagr": 102.71864157409217,
+  "eps_cagr": 75.11578318748343,
+  "op_margin": 110.0,
+  "earnings_stability": 105.4075894075894,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
-  "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "de": 101.82372404907616,
+  "net_de": 88.50899896136019,
+  "debt_to_ocf": 64.2517017183241,
+  "interest_coverage": 71.84174104473045,
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 99.23964244069381
  },
  "metric_raw": {
   "rev_cagr": 5.4467774166829575,
@@ -95,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 70.57026816947965
  },
- "_generated_at": "2027-01-01T03:18:40"
+ "_generated_at": "2027-01-02T03:16:52"
 }

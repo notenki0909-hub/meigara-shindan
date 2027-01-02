@@ -2,12 +2,12 @@
  "code": "TPR",
  "name": "Tapestry, Inc.",
  "jp_sector": null,
- "gics_sector": "Consumer Discretionary",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 132.14999389648438,
  "price_date": "2026-12-31",
- "mcap": 25969653760,
+ "mcap": null,
  "q_score": 91.2,
  "groups": {
   "業績": 106.92575256563104,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 93.3,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 95.00734453876153,
-  "fcf_yield": 103.26433275738316,
-  "per_cheap": 81.7,
-  "pbr_cheap": 20.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 15.121162641036356,
- "fcf_yield": 6.9792998272149465,
- "per_band_pos": 0.1348053485347459,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 0.8936857352858366,
- "per_vs_sector": 0.5738466216216216,
- "pbr_vs_sector": 8.259994565217392,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.19636716141818722,
   "w": 7.649064513564885,
@@ -46,8 +46,8 @@
   "9m": -8.451688043769412,
   "y": 2.0226936940311857
  },
- "div_yield": 1.3999243930719667,
- "implied_fcf_growth": 0.0315,
+ "div_yield": 1.3060916229417376,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:58:18Z"
+  "fetched": "2027-01-02T02:58:45Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 17.991724137931033
  },
- "_generated_at": "2027-01-01T03:17:21"
+ "_generated_at": "2027-01-02T03:15:42"
 }

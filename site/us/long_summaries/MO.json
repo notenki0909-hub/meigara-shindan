@@ -2,12 +2,12 @@
  "code": "MO",
  "name": "Altria",
  "jp_sector": null,
- "gics_sector": "Consumer Staples",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 76.61000061035156,
  "price_date": "2026-12-31",
- "mcap": 127435907072,
+ "mcap": null,
  "q_score": 100.1,
  "groups": {
   "業績": 98.13312891371034,
@@ -22,20 +22,20 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 95.3,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 107.20203007305307,
-  "fcf_yield": 103.73480705840436,
-  "per_cheap": 75.0,
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
   "pbr_cheap": null
  },
- "ev_ebit": 12.353212054175321,
- "fcf_yield": 7.120442117521305,
- "per_band_pos": 0.0,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 0.5979289474431424,
- "per_vs_sector": 0.6664926793248945,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
  "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.8413169918540464,
@@ -46,8 +46,8 @@
   "9m": 16.997551439861724,
   "y": 32.612082401422235
  },
- "div_yield": 5.795587997162953,
- "implied_fcf_growth": 0.0288,
+ "div_yield": 5.665056735965589,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [
@@ -67,7 +67,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:42:26Z"
+  "fetched": "2027-01-02T02:43:08Z"
  },
  "etf_top": [
   {
@@ -104,5 +104,5 @@
   "fcf_positive": 1,
   "fcf_payout": 76.70266696054662
  },
- "_generated_at": "2027-01-01T03:12:08"
+ "_generated_at": "2027-01-02T03:11:00"
 }

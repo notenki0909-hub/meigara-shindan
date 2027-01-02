@@ -2,12 +2,12 @@
  "code": "BMY",
  "name": "Bristol Myers Squibb",
  "jp_sector": null,
- "gics_sector": "Health Care",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 56.040000915527344,
- "price_date": "2026-12-30",
- "mcap": 113037950976,
+ "price": 55.29999923706055,
+ "price_date": "2026-12-31",
+ "mcap": null,
  "q_score": 84.2,
  "groups": {
   "業績": 93.81063716650999,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 110.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 110.0,
-  "fcf_yield": 110.0,
-  "per_cheap": 110.0,
-  "pbr_cheap": 102.5
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 10.927422834159136,
- "fcf_yield": 11.363440233207363,
- "per_band_pos": 1.0,
- "pbr_band_pos": 0.7252002057297628,
- "ev_ebit_vs_sector": 0.4585573996709667,
- "per_vs_sector": 0.5195610169491525,
- "pbr_vs_sector": 0.9287873653846154,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -0.6559101806162149,
-  "w": -0.03567687704909561,
-  "m": -9.831054642544768,
-  "3m": -10.192308421200769,
-  "6m": -0.7087131837603344,
-  "9m": -7.600990097888971,
-  "y": 3.566808877112737
+  "d": -1.3204883411444768,
+  "w": -1.426023634260143,
+  "m": -10.329169970840791,
+  "3m": -10.022778944310762,
+  "6m": -4.868401477816187,
+  "9m": -10.416329747056462,
+  "y": 2.010699448434594
  },
- "div_yield": 4.532476728236859,
- "implied_fcf_growth": -0.0367,
+ "div_yield": 5.705244201677322,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:26:43Z"
+  "fetched": "2027-01-02T02:27:41Z"
  },
  "etf_top": [
   {
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 39.275982872713115
  },
- "_generated_at": "2027-01-01T03:01:50"
+ "_generated_at": "2027-01-02T03:01:58"
 }

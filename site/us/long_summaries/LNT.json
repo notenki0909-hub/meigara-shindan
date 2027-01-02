@@ -2,16 +2,16 @@
  "code": "LNT",
  "name": "Alliant Energy",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 69.6500015258789,
  "price_date": "2026-12-31",
- "mcap": 18064539648,
- "q_score": 93.5,
+ "mcap": null,
+ "q_score": 82.5,
  "groups": {
   "業績": 101.09199012310881,
-  "財務": 80.363004463809,
+  "財務": 51.803312092679725,
   "キャッシュフロー": 102.82577701739378,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 85.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 51.311309237526025,
-  "fcf_yield": 101.57080524937751,
-  "per_cheap": 102.0,
-  "pbr_cheap": 81.9
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 28.901989900487806,
- "fcf_yield": 6.471241574813255,
- "per_band_pos": 0.7148336382144752,
- "pbr_band_pos": 0.22923985092977894,
- "ev_ebit_vs_sector": 1.2760260441716471,
- "per_vs_sector": 0.9194841232227488,
- "pbr_vs_sector": 0.9639872083333334,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.8258604632366495,
   "w": -1.0653408860002656,
@@ -47,7 +47,7 @@
   "y": 6.4659178772976
  },
  "div_yield": 3.072505316751313,
- "implied_fcf_growth": 0.0419,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -63,7 +63,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:40:44Z"
+  "fetched": "2027-01-02T02:41:26Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -72,10 +72,10 @@
   "op_margin": 110.0,
   "earnings_stability": 102.58933099727973,
   "equity_ratio": null,
-  "de": 98.26561221707118,
-  "net_de": 97.22835114163175,
-  "debt_to_ocf": 56.355859709153115,
-  "interest_coverage": 69.60219478737997,
+  "de": 73.91873466048541,
+  "net_de": 56.95118625579493,
+  "debt_to_ocf": 20.0,
+  "interest_coverage": 56.343327454438565,
   "ocf_positive": 100.0,
   "fcf_positive": 100.0,
   "fcf_payout": 108.47733105218136
@@ -94,5 +94,5 @@
   "fcf_positive": 1,
   "fcf_payout": 44.56800684345594
  },
- "_generated_at": "2027-01-01T03:11:04"
+ "_generated_at": "2027-01-02T03:10:05"
 }

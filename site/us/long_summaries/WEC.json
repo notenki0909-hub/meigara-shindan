@@ -2,16 +2,16 @@
  "code": "WEC",
  "name": "WEC Energy Group",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 116.0,
  "price_date": "2026-12-31",
- "mcap": 38163107840,
- "q_score": 88.7,
+ "mcap": null,
+ "q_score": 76.1,
  "groups": {
   "業績": 99.93330736431653,
-  "財務": 93.02929100477255,
+  "財務": 60.38742615731292,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 56.4,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 68.71104235177742,
-  "fcf_yield": 20.0,
-  "per_cheap": 80.5,
-  "pbr_cheap": 85.5
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 25.453580293907113,
- "fcf_yield": -2.6693318695923063,
- "per_band_pos": 0.2892598194305211,
- "pbr_band_pos": 0.40181658804922793,
- "ev_ebit_vs_sector": 1.1237783794219476,
- "per_vs_sector": 0.9995691943127962,
- "pbr_vs_sector": 1.0909720416666666,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.5060437056544242,
   "w": -0.5401674254086553,
@@ -46,7 +46,7 @@
   "9m": -0.14633569047499684,
   "y": 9.341129233850264
  },
- "div_yield": 3.517241379310345,
+ "div_yield": 3.2862068965517235,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:56:06Z"
+  "fetched": "2027-01-02T02:56:35Z"
  },
  "etf_top": [
   {
@@ -79,10 +79,10 @@
   "op_margin": 110.0,
   "earnings_stability": 106.84243531595646,
   "equity_ratio": null,
-  "de": 98.81803967555946,
-  "net_de": 96.13922869859545,
-  "debt_to_ocf": 93.96993549150736,
-  "interest_coverage": 83.18996015342793,
+  "de": 74.58164761067135,
+  "net_de": 55.753151568454996,
+  "debt_to_ocf": 51.95991398867649,
+  "interest_coverage": 59.254991461448846,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -101,5 +101,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T03:19:24"
+ "_generated_at": "2027-01-02T03:17:31"
 }

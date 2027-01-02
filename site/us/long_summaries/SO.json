@@ -2,16 +2,16 @@
  "code": "SO",
  "name": "Southern Company",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 92.62999725341797,
  "price_date": "2026-12-31",
- "mcap": 107845492736,
- "q_score": 84.9,
+ "mcap": null,
+ "q_score": 72.3,
  "groups": {
   "業績": 101.40060955902453,
-  "財務": 81.65397853990243,
+  "財務": 48.890544697509576,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 59.5,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 72.27653216332727,
-  "fcf_yield": 20.0,
-  "per_cheap": 86.3,
-  "pbr_cheap": 101.2
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 24.746944781880575,
- "fcf_yield": -2.721486012572378,
- "per_band_pos": 0.42508733730545584,
- "pbr_band_pos": 0.9683779949625049,
- "ev_ebit_vs_sector": 1.0925803435708863,
- "per_vs_sector": 1.0115316113744075,
- "pbr_vs_sector": 1.0684854166666666,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.6861792780990861,
   "w": -0.8562592841107941,
@@ -46,7 +46,7 @@
   "9m": -4.44605434231693,
   "y": 5.778231787401533
  },
- "div_yield": 3.2818742201655704,
+ "div_yield": 3.260282942401323,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -67,7 +67,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:51:20Z"
+  "fetched": "2027-01-02T02:51:57Z"
  },
  "etf_top": [
   {
@@ -82,10 +82,10 @@
   "op_margin": 110.0,
   "earnings_stability": 106.55225019069412,
   "equity_ratio": null,
-  "de": 84.77584036724419,
-  "net_de": 82.90860627599855,
-  "debt_to_ocf": 84.42868802285247,
-  "interest_coverage": 74.50277949351451,
+  "de": 57.73100844069303,
+  "net_de": 41.1994669035984,
+  "debt_to_ocf": 39.238250697136635,
+  "interest_coverage": 57.393452748610244,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -104,5 +104,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T03:16:05"
+ "_generated_at": "2027-01-02T03:14:37"
 }

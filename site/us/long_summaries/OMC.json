@@ -2,16 +2,16 @@
  "code": "OMC",
  "name": "Omnicom Group",
  "jp_sector": null,
- "gics_sector": "Communication Services",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 89.81999969482422,
  "price_date": "2026-12-31",
- "mcap": 24507158528,
- "q_score": 79.0,
+ "mcap": null,
+ "q_score": 77.8,
  "groups": {
   "業績": 54.83750778106804,
-  "財務": 90.49767055774772,
+  "財務": 87.53373291973281,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 53.3,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 110.0,
-  "per_cheap": 30.0,
-  "pbr_cheap": 108.1
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 63.77233759388352,
- "fcf_yield": 11.377900040162501,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.8506656210543647,
- "ev_ebit_vs_sector": 3.9487515538008373,
- "per_vs_sector": 4.382959903381643,
- "pbr_vs_sector": 0.41743152542372874,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -1.921819284823001,
   "w": 0.33512406502200776,
@@ -47,7 +47,7 @@
   "y": 11.259749733566583
  },
  "div_yield": 3.5626809294950337,
- "implied_fcf_growth": -0.0369,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:45:37Z"
+  "fetched": "2027-01-02T02:46:16Z"
  },
  "etf_top": [
   {
@@ -81,8 +81,8 @@
   "op_margin": 40.59761809644567,
   "earnings_stability": 20.0,
   "equity_ratio": null,
-  "de": 106.08942535987647,
-  "net_de": 110.0,
+  "de": 101.08942535987647,
+  "net_de": 103.14424944794037,
   "debt_to_ocf": 91.29217434710594,
   "interest_coverage": 54.609082524008464,
   "ocf_positive": 100.0,
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 19.710228087792284
  },
- "_generated_at": "2027-01-01T03:13:44"
+ "_generated_at": "2027-01-02T03:12:25"
 }

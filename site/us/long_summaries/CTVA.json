@@ -2,15 +2,15 @@
  "code": "CTVA",
  "name": "Corteva",
  "jp_sector": null,
- "gics_sector": "Materials",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 7.420000076293945,
- "price_date": "2026-12-30",
- "mcap": 5004922368,
- "q_score": 101.9,
+ "price": 7.5,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 101.0,
  "groups": {
-  "業績": 97.47126616204491,
+  "業績": 95.1885615581712,
   "財務": 105.68751613794477,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,38 +22,36 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 109.5,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 110.0,
-  "fcf_yield": 110.0,
-  "per_cheap": 108.6,
-  "pbr_cheap": 75.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 1.169882538373425,
- "fcf_yield": 56.244628647954286,
- "per_band_pos": 0.8885651559538025,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 0.046627442741069156,
- "per_vs_sector": 0.22803284584980238,
- "pbr_vs_sector": 0.1694873172413793,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -3.636360258532445,
-  "w": -2.496715556990592,
-  "m": -8.620687427718355,
-  "3m": -36.31126761912301,
-  "6m": -40.80165307869015,
-  "9m": -40.921872623576306,
-  "y": -26.896822970330227
+  "d": 1.0781660765967649,
+  "w": -2.2164286128154465,
+  "m": -9.200971039013128,
+  "3m": -40.3341274297073,
+  "6m": -41.7395072225181,
+  "9m": -40.35616477835071,
+  "y": -25.801547027630345
  },
- "div_yield": 7.951482398025611,
- "implied_fcf_growth": -0.3122,
+ "div_yield": 1.7469466666666666,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
-   "value_trap": [
-    "PBR 0.49倍（1倍割れ）かつROE 4.5%（5%未満）。PBR＝PER×ROEなので、低PBRの理由が「稼ぐ力の弱さ」の可能性（資産を使って稼げていない）"
-   ]
+   "value_trap": []
   },
   "raw": {
    "roe": 4.531146454605699,
@@ -66,14 +64,14 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:29:39Z"
+  "fetched": "2027-01-02T02:30:35Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 86.20787182315934,
   "eps_cagr": 85.25909424831013,
-  "op_margin": 108.41809857671015,
-  "earnings_stability": 110.0,
+  "op_margin": 104.3583702086087,
+  "earnings_stability": 104.92890995260663,
   "equity_ratio": null,
   "de": 108.93141153081511,
   "net_de": 105.80392644135189,
@@ -97,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 16.873889875666073
  },
- "_generated_at": "2027-01-01T03:04:16"
+ "_generated_at": "2027-01-02T03:04:06"
 }

@@ -2,16 +2,16 @@
  "code": "CMS",
  "name": "CMS Energy",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 69.86000061035156,
- "price_date": "2026-12-30",
- "mcap": 21765619712,
- "q_score": 83.5,
+ "price": 69.4000015258789,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 70.7,
  "groups": {
-  "業績": 100.14880225549958,
-  "財務": 79.21979065613866,
+  "業績": 100.78278415368104,
+  "財務": 45.56215608917079,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,31 +22,31 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 50.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 79.82424403262266,
-  "fcf_yield": 20.0,
-  "per_cheap": 52.0,
-  "pbr_cheap": 105.6
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 23.2510826357846,
- "fcf_yield": -8.28370624800522,
- "per_band_pos": 0.0,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 1.0265378647145518,
- "per_vs_sector": 1.1746784360189573,
- "pbr_vs_sector": 0.9543454166666667,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.1741431636569266,
-  "w": 0.2871044182143345,
-  "m": -1.3694778986689804,
-  "3m": 10.748253935463637,
-  "6m": -7.982083383495864,
-  "9m": -9.951019642297643,
-  "y": -0.3849945153865608
+  "d": -0.6584584604262034,
+  "w": -1.0973302880990743,
+  "m": -1.6021512448255781,
+  "3m": 9.050914820039079,
+  "6m": -10.71658493671176,
+  "9m": -10.934287529875753,
+  "y": -1.4484474149222826
  },
- "div_yield": 3.263670169023959,
+ "div_yield": 3.2853025214268903,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -65,19 +65,19 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:28:43Z"
+  "fetched": "2027-01-02T02:29:39Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 85.68211821136384,
   "eps_cagr": 101.84089109446572,
-  "op_margin": 107.46407240727419,
+  "op_margin": 110.0,
   "earnings_stability": 105.60812730889457,
   "equity_ratio": null,
-  "de": 84.44298629337999,
-  "net_de": 81.95339218961266,
-  "debt_to_ocf": 75.44519015659955,
-  "interest_coverage": 75.0375939849624,
+  "de": 57.331583552055996,
+  "net_de": 40.14873140857393,
+  "debt_to_ocf": 27.260253542132727,
+  "interest_coverage": 57.50805585392051,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -96,5 +96,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T03:03:10"
+ "_generated_at": "2027-01-02T03:03:08"
 }

@@ -2,16 +2,16 @@
  "code": "AEE",
  "name": "Ameren",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 107.98999786376953,
- "price_date": "2026-12-30",
- "mcap": 29718163456,
- "q_score": 92.2,
+ "price": 107.30999755859375,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 80.0,
  "groups": {
   "業績": 104.38487016729546,
-  "財務": 97.40573833014008,
+  "財務": 65.78404759265928,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,31 +22,31 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 65.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 73.77617069300605,
-  "fcf_yield": 20.0,
-  "per_cheap": 103.7,
-  "pbr_cheap": 96.1
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 24.44973517077986,
- "fcf_yield": -2.76262024473872,
- "per_band_pos": 0.7935317665652666,
- "pbr_band_pos": 0.4896944040269271,
- "ev_ebit_vs_sector": 1.079458506436197,
- "per_vs_sector": 0.8844838862559241,
- "pbr_vs_sector": 0.8714697916666668,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.1804547309088531,
-  "w": 0.157668493254004,
-  "m": -5.26361971439867,
-  "3m": 8.66371588680581,
-  "6m": -3.7436531653792127,
-  "9m": -1.7558227231858181,
-  "y": 7.709949693633322
+  "d": -0.6296882291206396,
+  "w": -1.1878461635841941,
+  "m": -5.785780402986084,
+  "3m": 7.697709971826994,
+  "6m": -6.7031814549591395,
+  "9m": -3.1410807186353806,
+  "y": 6.521738965796708
  },
- "div_yield": 2.7780350581954174,
+ "div_yield": 2.795638867070079,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:22:50Z"
+  "fetched": "2027-01-02T02:23:55Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -75,10 +75,10 @@
   "op_margin": 110.0,
   "earnings_stability": 104.04532008706815,
   "equity_ratio": null,
-  "de": 101.00216401761062,
-  "net_de": 100.19299780884737,
-  "debt_to_ocf": 100.21473307485833,
-  "interest_coverage": 88.21305841924398,
+  "de": 80.810387284531,
+  "net_de": 60.84919035892844,
+  "debt_to_ocf": 61.145243065911124,
+  "interest_coverage": 60.331369661266564,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -97,5 +97,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T02:59:55"
+ "_generated_at": "2027-01-02T03:00:18"
 }

@@ -2,12 +2,12 @@
  "code": "ABBV",
  "name": "AbbVie",
  "jp_sector": null,
- "gics_sector": "Health Care",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 291.989990234375,
- "price_date": "2026-12-30",
- "mcap": 513987444736,
+ "price": 290.7799987792969,
+ "price_date": "2026-12-31",
+ "mcap": null,
  "q_score": 87.3,
  "groups": {
   "業績": 74.13176726035898,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 59.9,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 59.586508510311376,
-  "fcf_yield": 66.21643370854672,
-  "per_cheap": 53.8,
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
   "pbr_cheap": null
  },
- "ev_ebit": 28.68221814424369,
- "fcf_yield": 3.466232528141004,
- "per_band_pos": 0.4751892175241922,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 1.2036180505347753,
- "per_vs_sector": 2.1170422033898304,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
  "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.0337643106739791,
-  "w": 1.3255983026140061,
-  "m": 0.30573140233562945,
-  "3m": 11.621237173464882,
-  "6m": 16.302873047797583,
-  "9m": 34.25444059936471,
-  "y": 26.490207445236848
+  "d": -0.41439484076385424,
+  "w": 0.01376093632308173,
+  "m": 2.0889697319568024,
+  "3m": 11.868582684875385,
+  "6m": 11.380086038830871,
+  "9m": 35.25909598948225,
+  "y": 26.569161585551136
  },
- "div_yield": 2.36994425543336,
- "implied_fcf_growth": 0.1269,
+ "div_yield": 2.379806048920272,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [
@@ -69,7 +69,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:22:13Z"
+  "fetched": "2027-01-02T02:23:19Z"
  },
  "etf_top": [
   {
@@ -106,5 +106,5 @@
   "fcf_positive": 1,
   "fcf_payout": 65.42995060619667
  },
- "_generated_at": "2027-01-01T02:59:34"
+ "_generated_at": "2027-01-02T03:00:00"
 }

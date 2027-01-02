@@ -2,12 +2,12 @@
  "code": "PM",
  "name": "Philip Morris International",
  "jp_sector": null,
- "gics_sector": "Consumer Staples",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 183.75,
  "price_date": "2026-12-31",
- "mcap": 286402969600,
+ "mcap": null,
  "q_score": 101.8,
  "groups": {
   "業績": 105.84808583125124,
@@ -22,20 +22,20 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 66.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 74.76302032728624,
-  "fcf_yield": 69.64566773356063,
-  "per_cheap": 55.5,
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
   "pbr_cheap": null
  },
- "ev_ebit": 22.123215000334827,
- "fcf_yield": 3.7234250800170474,
- "per_band_pos": 0.0,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 1.0708235721362453,
- "per_vs_sector": 1.1318488607594936,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
  "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.39570454490751583,
@@ -46,8 +46,8 @@
   "9m": 16.792727300236,
   "y": 13.460946874068114
  },
- "div_yield": 3.4829931972789114,
- "implied_fcf_growth": 0.1172,
+ "div_yield": 3.341496598639456,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [
@@ -67,7 +67,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:47:28Z"
+  "fetched": "2027-01-02T02:48:06Z"
  },
  "etf_top": [
   {
@@ -104,5 +104,5 @@
   "fcf_positive": 1,
   "fcf_payout": 80.8702175543886
  },
- "_generated_at": "2027-01-01T03:14:24"
+ "_generated_at": "2027-01-02T03:12:58"
 }

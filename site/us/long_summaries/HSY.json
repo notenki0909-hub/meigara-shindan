@@ -2,15 +2,15 @@
  "code": "HSY",
  "name": "Hershey Company (The)",
  "jp_sector": null,
- "gics_sector": "Consumer Staples",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 176.3800048828125,
  "price_date": "2026-12-31",
- "mcap": 35448922112,
- "q_score": 80.7,
+ "mcap": null,
+ "q_score": 82.1,
  "groups": {
-  "業績": 62.562423368621715,
+  "業績": 65.86179494056128,
   "財務": 88.38524178622386,
   "キャッシュフロー": 100.88365306995178,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 78.7,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 44.81846319440693,
-  "fcf_yield": 85.79035960430089,
-  "per_cheap": 105.4,
-  "pbr_cheap": 94.1
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 27.536442316031085,
- "fcf_yield": 4.934276970322567,
- "per_band_pos": 0.8560897009765088,
- "pbr_band_pos": 0.5843395014085262,
- "ev_ebit_vs_sector": 1.3328384470489392,
- "per_vs_sector": 0.8418771308016877,
- "pbr_vs_sector": 1.1015309696969697,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": 0.3641739897825014,
   "w": 2.5465144667514483,
@@ -46,8 +46,8 @@
   "9m": -13.066190835716707,
   "y": -3.188977156121553
  },
- "div_yield": 3.294024174599714,
- "implied_fcf_growth": 0.0789,
+ "div_yield": 3.292890259221194,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,13 +66,13 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:36:57Z"
+  "fetched": "2027-01-02T02:37:44Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 101.01996185563773,
   "eps_cagr": 27.882969281176948,
-  "op_margin": 87.52351919713843,
+  "op_margin": 100.7210054848967,
   "earnings_stability": 33.82324314053376,
   "equity_ratio": null,
   "de": 90.49485091928614,
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 62.04712237043406
  },
- "_generated_at": "2027-01-01T03:08:58"
+ "_generated_at": "2027-01-02T03:08:11"
 }

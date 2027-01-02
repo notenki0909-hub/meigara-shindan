@@ -2,15 +2,15 @@
  "code": "WMB",
  "name": "Williams Companies",
  "jp_sector": null,
- "gics_sector": "Energy",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 72.6500015258789,
  "price_date": "2026-12-31",
- "mcap": 90827210752,
- "q_score": 78.3,
+ "mcap": null,
+ "q_score": 76.0,
  "groups": {
-  "業績": 105.01810248529807,
+  "業績": 99.42324271098676,
   "財務": 53.294971686405,
   "キャッシュフロー": 73.33333333333333,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 31.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 33.1972198280929,
-  "per_cheap": 40.1,
-  "pbr_cheap": 30.6
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 27.258895361161525,
- "fcf_yield": 0.9897914871069672,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.011704911049118527,
- "ev_ebit_vs_sector": 1.7122421709272315,
- "per_vs_sector": 1.3241835185185185,
- "pbr_vs_sector": 3.0472459473684212,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -1.8773627396821535,
   "w": -1.5982666611277896,
@@ -47,7 +47,7 @@
   "y": 20.761306034152316
  },
  "div_yield": 2.8905711712228275,
- "implied_fcf_growth": 0.3005,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:56:46Z"
+  "fetched": "2027-01-02T02:57:15Z"
  },
  "etf_top": [
   {
@@ -79,7 +79,7 @@
   "rev_cagr": 99.59527301410746,
   "eps_cagr": 102.61644990418408,
   "op_margin": 110.0,
-  "earnings_stability": 107.86068702290076,
+  "earnings_stability": 85.4812479256555,
   "equity_ratio": null,
   "de": 48.19707972202701,
   "net_de": 28.49379245724995,
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 271.63515016685204
  },
- "_generated_at": "2027-01-01T03:19:29"
+ "_generated_at": "2027-01-02T03:17:35"
 }

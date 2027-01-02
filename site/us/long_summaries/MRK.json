@@ -2,12 +2,12 @@
  "code": "MRK",
  "name": "Merck & Co.",
  "jp_sector": null,
- "gics_sector": "Health Care",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 137.38999938964844,
  "price_date": "2026-12-31",
- "mcap": 338700107776,
+ "mcap": null,
  "q_score": 93.7,
  "groups": {
   "業績": 83.1890805227208,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 67.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 104.030417988935,
-  "fcf_yield": 68.656612801845,
-  "per_cheap": 30.0,
-  "pbr_cheap": 47.4
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 16.893929876328766,
- "fcf_yield": 3.6492459601383747,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 0.7089353703872752,
- "per_vs_sector": 5.8216101694915245,
- "pbr_vs_sector": 1.4517915384615385,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": 0.1384857475455581,
   "w": -0.35538546258431225,
@@ -46,8 +46,8 @@
   "9m": 13.695799034519162,
   "y": 29.539885491460783
  },
- "div_yield": 2.5620496510936097,
- "implied_fcf_growth": 0.1199,
+ "div_yield": 2.4965426997872386,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:42:35Z"
+  "fetched": "2027-01-02T02:43:16Z"
  },
  "etf_top": [
   {
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 66.14886731391586
  },
- "_generated_at": "2027-01-01T03:12:16"
+ "_generated_at": "2027-01-02T03:11:08"
 }

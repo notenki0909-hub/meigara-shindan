@@ -2,30 +2,33 @@
  "code": "SPG",
  "name": "Simon Property Group",
  "jp_sector": null,
- "gics_sector": "Real Estate",
- "is_simple": true,
- "is_reit": true,
+ "gics_sector": "Industrials",
+ "is_simple": false,
+ "is_reit": false,
  "price": 218.39999389648438,
  "price_date": "2026-12-31",
- "mcap": 82671861760,
- "q_score": 97.2,
+ "mcap": null,
+ "q_score": 77.5,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
+  "業績": 107.52469365506822,
+  "財務": 41.536785914112976,
+  "キャッシュフロー": 86.23339577294742,
   "金融品質": null,
-  "REIT品質": 97.2
+  "REIT品質": null
  },
  "is_fin_simple": false,
- "is_reit_us": true,
- "current_pfo": 13.18935006063263,
+ "is_reit_us": false,
+ "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 91.3,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ffo_cheap": 91.3
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
@@ -43,8 +46,8 @@
   "9m": 16.114624992678483,
   "y": 16.8977100872576
  },
- "div_yield": 4.212454330177567,
- "implied_fcf_growth": 0.1118,
+ "div_yield": 4.120879236043272,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -54,11 +57,14 @@
    "roe": 88.85126495026753,
    "roa": 11.396244135108926,
    "leverage": 7.7965392717886255,
+   "ocf_ni": 0.893884578050191,
+   "accrual": 1.345148589432853,
+   "capex_da": 0.6011184125027503,
    "shares_chg_pct": -0.5291025972535723
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:51:28Z"
+  "fetched": "2027-01-02T02:52:05Z"
  },
  "etf_top": [
   {
@@ -68,18 +74,18 @@
   }
  ],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
-  "op_margin": null,
-  "earnings_stability": null,
+  "rev_cagr": 103.72019960131014,
+  "eps_cagr": 110.0,
+  "op_margin": 110.0,
+  "earnings_stability": 106.37857501896272,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
-  "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "de": 20.0,
+  "net_de": 20.0,
+  "debt_to_ocf": 45.92254594064798,
+  "interest_coverage": 80.22459771580392,
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 58.70018731884229
  },
  "metric_raw": {
   "rev_cagr": 6.34817964117913,
@@ -95,5 +101,5 @@
   "fcf_positive": 1,
   "fcf_payout": 100.97485951086828
  },
- "_generated_at": "2027-01-01T03:16:09"
+ "_generated_at": "2027-01-02T03:14:40"
 }

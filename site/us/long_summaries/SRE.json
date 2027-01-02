@@ -2,16 +2,16 @@
  "code": "SRE",
  "name": "Sempra",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 76.54000091552734,
  "price_date": "2026-12-31",
- "mcap": 50066317312,
- "q_score": 80.1,
+ "mcap": null,
+ "q_score": 72.2,
  "groups": {
   "業績": 85.11098482847044,
-  "財務": 86.16028699001873,
+  "財務": 65.51462781342003,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 61.7,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 57.79836372318943,
-  "fcf_yield": 20.0,
-  "per_cheap": 107.3,
-  "pbr_cheap": 109.7
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 27.61633678961039,
- "fcf_yield": -12.077980416088327,
- "per_band_pos": 0.9154600568919645,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 1.2192643174220923,
- "per_vs_sector": 0.7834747393364929,
- "pbr_vs_sector": 0.6257807916666668,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -1.7205911468259782,
   "w": -2.8310217374312385,
@@ -46,7 +46,7 @@
   "9m": -21.424907054695108,
   "y": -14.086873878370199
  },
- "div_yield": 3.4361117958472134,
+ "div_yield": 3.4387248086197206,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:51:36Z"
+  "fetched": "2027-01-02T02:52:13Z"
  },
  "etf_top": [
   {
@@ -81,10 +81,10 @@
   "op_margin": 110.0,
   "earnings_stability": 85.5815041887022,
   "equity_ratio": null,
-  "de": 104.10192741612366,
-  "net_de": 103.57407822771269,
-  "debt_to_ocf": 83.28368017524645,
-  "interest_coverage": 53.68146214099217,
+  "de": 95.68925159739356,
+  "net_de": 75.72594420193585,
+  "debt_to_ocf": 37.711573566995256,
+  "interest_coverage": 52.931741887355464,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -103,5 +103,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T03:16:14"
+ "_generated_at": "2027-01-02T03:14:44"
 }

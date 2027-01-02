@@ -2,15 +2,15 @@
  "code": "DG",
  "name": "Dollar General",
  "jp_sector": null,
- "gics_sector": "Consumer Staples",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 141.9199981689453,
- "price_date": "2026-12-30",
- "mcap": 30749143040,
- "q_score": 81.7,
+ "price": 140.8000030517578,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 82.9,
  "groups": {
-  "業績": 65.41454900534247,
+  "業績": 68.27169186248533,
   "財務": 86.67171341730396,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 93.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 83.35538267257874,
-  "fcf_yield": 105.9447664052147,
-  "per_cheap": 92.1,
-  "pbr_cheap": 108.7
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 20.569930697364576,
- "fcf_yield": 7.78342992156441,
- "per_band_pos": 0.36408425781306425,
- "pbr_band_pos": 0.8943836659260183,
- "ev_ebit_vs_sector": 0.9956404016149359,
- "per_vs_sector": 0.7529694092827005,
- "pbr_vs_sector": 0.5058288939393939,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.4239098662055305,
-  "w": 1.0250587166866998,
-  "m": 2.8629389818759066,
-  "3m": 18.682050506616555,
-  "6m": 23.19444611852557,
-  "9m": 19.531705682089886,
-  "y": 3.1995300754695366
+  "d": -0.7891735707706404,
+  "w": 0.10665422096203248,
+  "m": 4.7385336033899605,
+  "3m": 18.38897056290536,
+  "6m": 19.1503810048798,
+  "9m": 20.16728279601132,
+  "y": 3.6666142386895917
  },
- "div_yield": 1.6629087024018936,
- "implied_fcf_growth": 0.0165,
+ "div_yield": 1.6761363273070868,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,13 +66,13 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:30:29Z"
+  "fetched": "2027-01-02T02:31:24Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 101.25032648245643,
   "eps_cagr": 42.12036908148849,
-  "op_margin": 49.47355073033044,
+  "op_margin": 60.90212215890187,
   "earnings_stability": 68.81394972709451,
   "equity_ratio": null,
   "de": 66.13380557854934,
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 21.706503636343886
  },
- "_generated_at": "2027-01-01T03:04:46"
+ "_generated_at": "2027-01-02T03:04:31"
 }

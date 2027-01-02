@@ -2,41 +2,41 @@
  "code": "PNC",
  "name": "PNC Financial Services",
  "jp_sector": null,
- "gics_sector": "Financials",
- "is_simple": true,
+ "gics_sector": "Industrials",
+ "is_simple": false,
  "is_reit": false,
  "price": 199.64999389648438,
  "price_date": "2026-12-31",
- "mcap": 79216730112,
- "q_score": 91.8,
+ "mcap": null,
+ "q_score": 90.3,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "金融品質": 91.8,
+  "業績": 100.47766434497707,
+  "財務": 74.23501416742319,
+  "キャッシュフロー": 100.31883617193836,
+  "金融品質": null,
   "REIT品質": null
  },
- "is_fin_simple": true,
+ "is_fin_simple": false,
  "is_reit_us": false,
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 96.3,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 109.0,
-  "pbr_cheap": 83.7
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
- "per_band_pos": 0.9169252633676369,
- "pbr_band_pos": 0.1734410903647866,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.6145080924855492,
- "pbr_vs_sector": 0.5617732400000001,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.38419532955581426,
   "w": -0.9033639316976982,
@@ -46,10 +46,11 @@
   "9m": -4.583259101946924,
   "y": -5.406047471853004
  },
- "div_yield": 4.007012393973768,
- "implied_fcf_growth": 0.0633,
+ "div_yield": 3.706486464425735,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
+   "lev_roe": true,
    "cutoff": [],
    "value_trap": []
   },
@@ -57,26 +58,28 @@
    "roe": 11.448378311463234,
    "roa": 1.2092640505464003,
    "leverage": 9.467227861681934,
+   "ocf_ni": 0.6320645905420992,
+   "accrual": 0.450243028907649,
    "shares_chg_pct": -2.6399314214463843
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:47:32Z"
+  "fetched": "2027-01-02T02:48:10Z"
  },
  "etf_top": [],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
+  "rev_cagr": 100.03405079844539,
+  "eps_cagr": 100.92127789150875,
   "op_margin": null,
   "earnings_stability": null,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
+  "de": 100.57505983329207,
+  "net_de": 102.12998266897748,
+  "debt_to_ocf": 20.0,
   "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 100.95650851581509
  },
  "metric_raw": {
   "rev_cagr": 3.030645718600855,
@@ -92,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 67.13047445255475
  },
- "_generated_at": "2027-01-01T03:14:24"
+ "_generated_at": "2027-01-02T03:12:58"
 }

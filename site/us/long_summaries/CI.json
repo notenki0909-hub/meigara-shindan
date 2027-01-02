@@ -2,12 +2,12 @@
  "code": "CI",
  "name": "Cigna",
  "jp_sector": null,
- "gics_sector": "Health Care",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 264.25,
- "price_date": "2026-12-30",
- "mcap": 69598928896,
+ "price": 264.1300048828125,
+ "price_date": "2026-12-31",
+ "mcap": null,
  "q_score": 89.9,
  "groups": {
   "業績": 78.6943283215722,
@@ -26,32 +26,32 @@
   "gap": -9.407762922774253
  },
  "q_cov": "高",
- "bt_score": 110.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 110.0,
-  "fcf_yield": 110.0,
-  "per_cheap": 110.0,
-  "pbr_cheap": 109.9
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 11.452775189600196,
- "fcf_yield": 12.053346413614324,
- "per_band_pos": 1.0,
- "pbr_band_pos": 0.994526162312483,
- "ev_ebit_vs_sector": 0.4806032391775156,
- "per_vs_sector": 0.4934722033898305,
- "pbr_vs_sector": 0.30886590384615387,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -0.8070547844380993,
-  "w": 1.0168598567788845,
-  "m": -2.595012098927396,
-  "3m": -2.78850272107507,
-  "6m": -4.626992090564741,
-  "9m": -0.9372071227741308,
-  "y": -4.260718578870037
+  "d": -0.045409694299902714,
+  "w": 0.5213864615127406,
+  "m": -1.252432318647867,
+  "3m": -1.4293128431106528,
+  "6m": -8.214888637930983,
+  "9m": -1.1933272310355902,
+  "y": -4.466871243044879
  },
- "div_yield": 2.3614001892147587,
- "implied_fcf_growth": -0.0452,
+ "div_yield": 2.3624729809733367,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -68,7 +68,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:28:13Z"
+  "fetched": "2027-01-02T02:29:10Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -99,5 +99,5 @@
   "fcf_positive": 1,
   "fcf_payout": 19.203719156037668
  },
- "_generated_at": "2027-01-01T03:03:01"
+ "_generated_at": "2027-01-02T03:03:00"
 }

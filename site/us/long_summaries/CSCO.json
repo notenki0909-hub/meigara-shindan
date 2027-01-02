@@ -2,15 +2,15 @@
  "code": "CSCO",
  "name": "Cisco",
  "jp_sector": null,
- "gics_sector": "Information Technology",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 134.30999755859375,
  "price_date": "2026-12-31",
- "mcap": 529510203392,
- "q_score": 100.6,
+ "mcap": null,
+ "q_score": 101.1,
  "groups": {
-  "業績": 97.89258527840565,
+  "業績": 99.051882554363,
   "財務": 102.61149394046083,
   "キャッシュフロー": 102.07470649156244,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 54.7,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 41.07615256466789,
-  "fcf_yield": 52.14794834475489,
-  "per_cheap": 70.8,
-  "pbr_cheap": 72.9
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 34.35808501288836,
- "fcf_yield": 2.4110961258566164,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.3655836650591557,
- "per_vs_sector": 0.9112434948979592,
- "pbr_vs_sector": 0.7642497014925372,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -2.234682788690767,
   "w": 2.456328713598732,
@@ -46,8 +46,8 @@
   "9m": 72.34697424949637,
   "y": 73.50470379106282
  },
- "div_yield": 1.2508376372109509,
- "implied_fcf_growth": 0.1764,
+ "div_yield": 1.2433921750846952,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:57:58Z"
+  "fetched": "2027-01-02T02:58:24Z"
  },
  "etf_top": [
   {
@@ -78,7 +78,7 @@
  "metric_scores": {
   "rev_cagr": 100.63453922242266,
   "eps_cagr": 93.67030720005499,
-  "op_margin": 105.36281089617054,
+  "op_margin": 110.0,
   "earnings_stability": 91.9026837949744,
   "equity_ratio": null,
   "de": 104.1268768022273,
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 51.32764157593797
  },
- "_generated_at": "2027-01-01T03:04:04"
+ "_generated_at": "2027-01-02T03:03:54"
 }

@@ -2,30 +2,33 @@
  "code": "MAA",
  "name": "Mid-America Apartment Communities",
  "jp_sector": null,
- "gics_sector": "Real Estate",
- "is_simple": true,
- "is_reit": true,
+ "gics_sector": "Industrials",
+ "is_simple": false,
+ "is_reit": false,
  "price": 118.41000366210938,
  "price_date": "2026-12-31",
- "mcap": 14081697792,
- "q_score": 77.8,
+ "mcap": null,
+ "q_score": 85.5,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
+  "業績": 90.41089580628432,
+  "財務": 79.60298768942171,
+  "キャッシュフロー": 86.99012432691013,
   "金融品質": null,
-  "REIT品質": 77.8
+  "REIT品質": null
  },
  "is_fin_simple": false,
- "is_reit_us": true,
- "current_pfo": 14.112576108525454,
+ "is_reit_us": false,
+ "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 107.2,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ffo_cheap": 107.2
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
@@ -43,8 +46,8 @@
   "9m": -3.3782123921285767,
   "y": -15.367021254551405
  },
- "div_yield": 5.185372696652292,
- "implied_fcf_growth": 0.0745,
+ "div_yield": 5.168482231842351,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -54,26 +57,31 @@
    "roe": 7.863612617632894,
    "roa": 3.731897343074539,
    "leverage": 2.107135297337634,
-   "shares_chg_pct": 1.210371435012103
+   "ocf_ni": 2.412515747053651,
+   "accrual": -5.307487651628452,
+   "capex_da": 0.5782599134146322,
+   "shares_chg_pct": 1.210371435012103,
+   "sbc_rev_pct": 0.7622471511357886,
+   "fcf_less_sbc_pct": 31.736442375853617
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:41:21Z"
+  "fetched": "2027-01-02T02:42:02Z"
  },
  "etf_top": [],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
-  "op_margin": null,
-  "earnings_stability": null,
+  "rev_cagr": 100.03393334002828,
+  "eps_cagr": 48.86245557753174,
+  "op_margin": 110.0,
+  "earnings_stability": 102.74719430757723,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
-  "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "de": 100.44622683522975,
+  "net_de": 82.37989756922664,
+  "debt_to_ocf": 72.85380697320318,
+  "interest_coverage": 62.73201938002728,
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 60.97037298073044
  },
  "metric_raw": {
   "rev_cagr": 3.0305400060254506,
@@ -89,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 99.27222026445217
  },
- "_generated_at": "2027-01-01T03:11:33"
+ "_generated_at": "2027-01-02T03:10:30"
 }

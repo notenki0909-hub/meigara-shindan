@@ -5,9 +5,9 @@
  "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 51.849998474121094,
- "price_date": "2026-12-30",
- "mcap": 58317336576,
+ "price": 50.83000183105469,
+ "price_date": "2026-12-31",
+ "mcap": null,
  "q_score": 102.9,
  "groups": {
   "業績": 104.40722840905975,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 35.4,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 44.02030137598031,
-  "per_cheap": 47.6,
-  "pbr_cheap": 30.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 35.32187991544362,
- "fcf_yield": 1.8015226031985236,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.5712580033560328,
- "per_vs_sector": 1.229916755952381,
- "pbr_vs_sector": 2.097474925373134,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.0496241140111051,
-  "w": 1.2299828941888524,
-  "m": -1.9107115485592296,
-  "3m": 4.6840293801782895,
-  "6m": 8.586384238997047,
-  "9m": 11.745682691847614,
-  "y": 25.575193326340173
+  "d": -1.967206698329027,
+  "w": -2.362657529370271,
+  "m": -4.972891688060899,
+  "3m": 1.194509843293634,
+  "6m": 4.588484417589123,
+  "9m": 9.007078418900871,
+  "y": 24.369961241666726
  },
- "div_yield": 2.0057859799534525,
- "implied_fcf_growth": 0.2164,
+ "div_yield": 1.967342049925027,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:33:01Z"
+  "fetched": "2027-01-02T02:33:53Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 95.58347610889015
  },
- "_generated_at": "2027-01-01T03:06:33"
+ "_generated_at": "2027-01-02T03:06:04"
 }

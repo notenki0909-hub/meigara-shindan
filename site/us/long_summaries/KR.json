@@ -2,15 +2,15 @@
  "code": "KR",
  "name": "Kroger",
  "jp_sector": null,
- "gics_sector": "Consumer Staples",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 68.0999984741211,
  "price_date": "2026-12-31",
- "mcap": 39695192064,
- "q_score": 59.0,
+ "mcap": null,
+ "q_score": 59.3,
  "groups": {
-  "業績": 41.714520170264386,
+  "業績": 42.44601933716811,
   "財務": 52.408596123397274,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 79.7,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 109.02114689715184,
-  "per_cheap": 110.0,
-  "pbr_cheap": 65.4
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 32.303276224338624,
- "fcf_yield": 8.706344069145553,
- "per_band_pos": 1.0,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.5635661289612113,
- "per_vs_sector": 0.5828433755274262,
- "pbr_vs_sector": 1.0921022727272727,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": 0.014689582564875181,
   "w": -0.2636208383037575,
@@ -46,8 +46,8 @@
   "9m": -3.4590337535268634,
   "y": 8.647093399100946
  },
- "div_yield": 2.2907489500059546,
- "implied_fcf_growth": 0.0009,
+ "div_yield": 2.173274644877444,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "lev_roe": true,
@@ -67,7 +67,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:39:47Z"
+  "fetched": "2027-01-02T02:40:29Z"
  },
  "etf_top": [
   {
@@ -79,7 +79,7 @@
  "metric_scores": {
   "rev_cagr": 86.05026860766071,
   "eps_cagr": 21.13862337972302,
-  "op_margin": 27.314991669037266,
+  "op_margin": 30.240988336652173,
   "earnings_stability": 32.35419702463655,
   "equity_ratio": null,
   "de": 20.0,
@@ -104,5 +104,5 @@
   "fcf_positive": 1,
   "fcf_payout": 25.60763888888889
  },
- "_generated_at": "2027-01-01T03:10:31"
+ "_generated_at": "2027-01-02T03:09:33"
 }

@@ -2,15 +2,15 @@
  "code": "MCHP",
  "name": "Microchip Technology",
  "jp_sector": null,
- "gics_sector": "Information Technology",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 65.04000091552734,
  "price_date": "2026-12-31",
- "mcap": 35396304896,
- "q_score": 58.3,
+ "mcap": null,
+ "q_score": 61.4,
  "groups": {
-  "業績": 31.24100910228936,
+  "業績": 38.915727288984804,
   "財務": 76.95667885361976,
   "キャッシュフロー": 75.36420461793595,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 44.1,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 52.80945106404514,
-  "per_cheap": 59.6,
-  "pbr_cheap": 105.8
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 76.80484125330314,
- "fcf_yield": 2.4607088298033855,
+ "ev_ebit": null,
+ "fcf_yield": null,
  "per_band_pos": null,
- "pbr_band_pos": 0.6603104570638533,
- "ev_ebit_vs_sector": 3.052656647587565,
- "per_vs_sector": 1.2023070408163266,
- "pbr_vs_sector": 0.3977816417910448,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -1.3050084832150421,
   "w": -2.707550635613598,
@@ -47,7 +47,7 @@
   "y": 0.556587211893933
  },
  "div_yield": 2.798277943390222,
- "implied_fcf_growth": 0.1736,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,13 +66,13 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:41:45Z"
+  "fetched": "2027-01-02T02:42:27Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 20.0,
   "eps_cagr": 20.0,
-  "op_margin": 64.96403640915744,
+  "op_margin": 95.66290915593922,
   "earnings_stability": 20.0,
   "equity_ratio": null,
   "de": 101.39481375536347,
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 125.4305396096441
  },
- "_generated_at": "2027-01-01T03:11:38"
+ "_generated_at": "2027-01-02T03:10:34"
 }

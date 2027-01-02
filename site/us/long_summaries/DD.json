@@ -2,15 +2,15 @@
  "code": "DD",
  "name": "DuPont",
  "jp_sector": null,
- "gics_sector": "Materials",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 151.80999755859375,
- "price_date": "2026-12-30",
- "mcap": 19916959744,
- "q_score": 72.0,
+ "price": 150.27999877929688,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 66.0,
  "groups": {
-  "業績": 61.76849101890207,
+  "業績": 46.93170362027129,
   "財務": 81.77646311268188,
   "キャッシュフロー": 73.33333333333333,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 46.7,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 78.52160266098524,
-  "fcf_yield": 31.51447491389444,
-  "per_cheap": 30.0,
-  "pbr_cheap": 75.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 26.041813655813954,
- "fcf_yield": 0.8635856185420827,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 1.0379359767163792,
- "per_vs_sector": 2.069658893280632,
- "pbr_vs_sector": 0.5062987586206897,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -0.8555365728631137,
-  "w": 0.9509194236930751,
-  "m": -1.791955129802858,
-  "3m": 16.875816669448863,
-  "6m": 9.633852979193968,
-  "9m": 10.487630496523682,
-  "y": 23.75478912905489
+  "d": -1.0078379579094188,
+  "w": -0.5492699541408297,
+  "m": -4.5538255369431795,
+  "3m": 16.315791276294988,
+  "6m": 7.411903970949507,
+  "9m": 8.403659731767599,
+  "y": 23.139952189378032
  },
- "div_yield": 1.5809235482489734,
- "implied_fcf_growth": 0.32,
+ "div_yield": 1.5970189110293183,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,14 +66,14 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:30:24Z"
+  "fetched": "2027-01-02T02:31:20Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 20.0,
   "eps_cagr": null,
-  "op_margin": 104.26096267094952,
-  "earnings_stability": 61.04451038575667,
+  "op_margin": 100.79511086081388,
+  "earnings_stability": 20.0,
   "equity_ratio": null,
   "de": 107.70529492061212,
   "net_de": 103.22544723040448,
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 347.09302325581393
  },
- "_generated_at": "2027-01-01T03:04:29"
+ "_generated_at": "2027-01-02T03:04:16"
 }

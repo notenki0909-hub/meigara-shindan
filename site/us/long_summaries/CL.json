@@ -2,15 +2,15 @@
  "code": "CL",
  "name": "Colgate-Palmolive",
  "jp_sector": null,
- "gics_sector": "Consumer Staples",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 94.19999694824219,
- "price_date": "2026-12-30",
- "mcap": 74770219008,
- "q_score": 87.2,
+ "price": 94.05999755859375,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 87.4,
  "groups": {
-  "業績": 103.68763673221555,
+  "業績": 104.38503517201538,
   "財務": 61.679443777018335,
   "キャッシュフロー": 102.20387696447135,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 68.2,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 89.93688060726804,
-  "fcf_yield": 84.80298436487006,
-  "per_cheap": 30.0,
-  "pbr_cheap": 20.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 19.38016040822112,
- "fcf_yield": 4.860223827365254,
- "per_band_pos": 0.0,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 0.9380522946864046,
- "per_vs_sector": 1.5442708860759495,
- "pbr_vs_sector": 39.36882727272727,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.670152455685403,
-  "w": -0.9567907226049721,
-  "m": -4.559270657687842,
-  "3m": 10.407873048734494,
-  "6m": 1.5523876442961937,
-  "9m": 10.524455283362212,
-  "y": 18.208048766850915
+  "d": -0.1486193144203174,
+  "w": -1.8265317238211676,
+  "m": -3.150746603635135,
+  "3m": 11.274102587152735,
+  "6m": -1.1247763331410976,
+  "9m": 10.12761213628397,
+  "y": 18.299578708894604
  },
- "div_yield": 2.250530858472135,
- "implied_fcf_growth": 0.081,
+ "div_yield": 2.243249048231791,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [
@@ -68,7 +68,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:28:21Z"
+  "fetched": "2027-01-02T02:29:19Z"
  },
  "etf_top": [
   {
@@ -80,7 +80,7 @@
  "metric_scores": {
   "rev_cagr": 101.43717799083336,
   "eps_cagr": 101.85956476570892,
-  "op_margin": 107.21040624080071,
+  "op_margin": 110.0,
   "earnings_stability": 104.24339793151923,
   "equity_ratio": null,
   "de": 20.0,
@@ -105,5 +105,5 @@
   "fcf_positive": 1,
   "fcf_payout": 50.16510731975784
  },
- "_generated_at": "2027-01-01T03:03:06"
+ "_generated_at": "2027-01-02T03:03:04"
 }

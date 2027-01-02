@@ -2,15 +2,15 @@
  "code": "OXY",
  "name": "Occidental Petroleum",
  "jp_sector": null,
- "gics_sector": "Energy",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 53.130001068115234,
  "price_date": "2026-12-31",
- "mcap": 53124407296,
- "q_score": 78.7,
+ "mcap": null,
+ "q_score": 74.5,
  "groups": {
-  "業績": 52.41291620929381,
+  "業績": 41.870381274354784,
   "財務": 92.32409322617637,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 91.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 53.43782839892253,
-  "fcf_yield": 105.75715011198557,
-  "per_cheap": 104.5,
-  "pbr_cheap": 102.8
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 20.01811050403009,
- "fcf_yield": 7.7271450335956695,
- "per_band_pos": 0.5890393897894384,
- "pbr_band_pos": 0.6284689522443757,
- "ev_ebit_vs_sector": 1.2574190015094278,
- "per_vs_sector": 0.547822361111111,
- "pbr_vs_sector": 0.8015351578947368,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": 0.5488283775357594,
   "w": 2.3108044596330313,
@@ -46,8 +46,8 @@
   "9m": -14.623169759056164,
   "y": 28.147617562329263
  },
- "div_yield": 2.108036848266022,
- "implied_fcf_growth": 0.0175,
+ "div_yield": 2.0327498179708066,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:46:02Z"
+  "fetched": "2027-01-02T02:46:40Z"
  },
  "etf_top": [
   {
@@ -76,8 +76,8 @@
  "metric_scores": {
   "rev_cagr": 20.0,
   "eps_cagr": 20.0,
-  "op_margin": 110.0,
-  "earnings_stability": 59.65166483717526,
+  "op_margin": 107.48152509741914,
+  "earnings_stability": 20.0,
   "equity_ratio": null,
   "de": 103.5197313648221,
   "net_de": 98.43259144141643,
@@ -101,5 +101,5 @@
   "fcf_positive": 1,
   "fcf_payout": 38.830694275274055
  },
- "_generated_at": "2027-01-01T03:13:57"
+ "_generated_at": "2027-01-02T03:12:36"
 }

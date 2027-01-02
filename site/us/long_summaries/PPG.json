@@ -2,15 +2,15 @@
  "code": "PPG",
  "name": "PPG Industries",
  "jp_sector": null,
- "gics_sector": "Materials",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 113.73999786376953,
  "price_date": "2026-12-31",
- "mcap": 25125165056,
- "q_score": 99.6,
+ "mcap": null,
+ "q_score": 98.5,
  "groups": {
-  "業績": 103.62599649062543,
+  "業績": 100.93719751701943,
   "財務": 94.24008090390485,
   "キャッシュフロー": 101.77796885449509,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 99.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 108.08471361440381,
-  "fcf_yield": 81.71767083760354,
-  "per_cheap": 109.7,
-  "pbr_cheap": 104.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 14.226908739511295,
- "fcf_yield": 4.628825312820265,
- "per_band_pos": 0.9745367501927091,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.5670350234958667,
- "per_vs_sector": 0.6261354150197629,
- "pbr_vs_sector": 1.0209466551724138,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -1.515282736487944,
   "w": -1.9820777607819307,
@@ -46,8 +46,8 @@
   "9m": 6.828211289296715,
   "y": 9.702929715454056
  },
- "div_yield": 2.6024266358306933,
- "implied_fcf_growth": 0.0876,
+ "div_yield": 2.549674744563855,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:48:01Z"
+  "fetched": "2027-01-02T02:48:38Z"
  },
  "etf_top": [
   {
@@ -78,8 +78,8 @@
  "metric_scores": {
   "rev_cagr": 89.12940508911313,
   "eps_cagr": 109.26959399674813,
-  "op_margin": 106.10498687664042,
-  "earnings_stability": 110.0,
+  "op_margin": 102.37570303712036,
+  "earnings_stability": 102.9740879450961,
   "equity_ratio": null,
   "de": 100.05666792595392,
   "net_de": 94.08386853041179,
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 53.99828030954428
  },
- "_generated_at": "2027-01-01T03:14:29"
+ "_generated_at": "2027-01-02T03:13:02"
 }

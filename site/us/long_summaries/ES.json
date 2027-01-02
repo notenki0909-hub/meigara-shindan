@@ -2,16 +2,16 @@
  "code": "ES",
  "name": "Eversource Energy",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 69.12999725341797,
- "price_date": "2026-12-30",
- "mcap": 25888856064,
- "q_score": 87.1,
+ "price": 68.7300033569336,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 74.9,
  "groups": {
   "業績": 104.13890416259719,
-  "財務": 84.54812089593199,
+  "財務": 52.75284367034817,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,31 +22,31 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 74.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 100.70462767579326,
-  "fcf_yield": 20.0,
-  "per_cheap": 103.0,
-  "pbr_cheap": 107.8
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 18.693906410014893,
- "fcf_yield": -0.17419464146471142,
- "per_band_pos": 0.697675290230837,
- "pbr_band_pos": 0.8835509287129337,
- "ev_ebit_vs_sector": 0.8253380313472359,
- "per_vs_sector": 0.8594580568720378,
- "pbr_vs_sector": 0.6573813333333334,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.6363140948398414,
-  "w": 0.6112620790883261,
-  "m": -4.384516825082995,
-  "3m": 7.746248920873566,
-  "6m": -4.252077319373015,
-  "9m": -0.21651490837458764,
-  "y": 2.8720243940818513
+  "d": -0.578611185268918,
+  "w": -0.7795485957871273,
+  "m": -4.195699186598468,
+  "3m": 6.872968381491096,
+  "6m": -7.670605718970991,
+  "9m": -1.3208875072364235,
+  "y": 1.7468545549459868
  },
- "div_yield": 4.556632612688634,
+ "div_yield": 4.586061175685977,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -65,7 +65,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:32:20Z"
+  "fetched": "2027-01-02T02:33:13Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -74,10 +74,10 @@
   "op_margin": 110.0,
   "earnings_stability": 109.19663934611378,
   "equity_ratio": null,
-  "de": 91.35808248191933,
-  "net_de": 87.23995935095262,
-  "debt_to_ocf": 86.79136769697965,
-  "interest_coverage": 72.80307405387637,
+  "de": 65.6296989783032,
+  "net_de": 45.96395528604788,
+  "debt_to_ocf": 42.388490262639536,
+  "interest_coverage": 57.02923015440207,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -96,5 +96,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T03:06:08"
+ "_generated_at": "2027-01-02T03:05:42"
 }

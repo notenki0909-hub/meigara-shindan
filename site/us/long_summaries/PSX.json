@@ -2,15 +2,15 @@
  "code": "PSX",
  "name": "Phillips 66",
  "jp_sector": null,
- "gics_sector": "Energy",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 260.2799987792969,
  "price_date": "2026-12-31",
- "mcap": 101528035328,
- "q_score": 71.9,
+ "mcap": null,
+ "q_score": 69.4,
  "groups": {
-  "業績": 38.94966164880427,
+  "業績": 32.887711811234674,
   "財務": 90.4403879811008,
   "キャッシュフロー": 99.80945401245879,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 53.5,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 55.83903357246561,
-  "per_cheap": 96.1,
-  "pbr_cheap": 42.2
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 35.53032692339544,
- "fcf_yield": 2.687927517934921,
- "per_band_pos": 0.4221909015694296,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 2.231804454987151,
- "per_vs_sector": 0.38646569444444445,
- "pbr_vs_sector": 1.5564863157894737,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": 0.05381107210613578,
   "w": 3.3841771760245276,
@@ -46,8 +46,8 @@
   "9m": 48.189478298664135,
   "y": 100.89534091075043
  },
- "div_yield": 2.0439526759453646,
- "implied_fcf_growth": 0.1615,
+ "div_yield": 1.974796382398341,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:48:26Z"
+  "fetched": "2027-01-02T02:49:03Z"
  },
  "etf_top": [
   {
@@ -76,8 +76,8 @@
  "metric_scores": {
   "rev_cagr": 51.118140409862846,
   "eps_cagr": 20.0,
-  "op_margin": 45.54088354384481,
-  "earnings_stability": 39.13962264150944,
+  "op_margin": 40.43270683507585,
+  "earnings_stability": 20.0,
   "equity_ratio": null,
   "de": 103.22311208881861,
   "net_de": 94.42683807101365,
@@ -101,5 +101,5 @@
   "fcf_positive": 1,
   "fcf_payout": 70.42872847196774
  },
- "_generated_at": "2027-01-01T03:14:37"
+ "_generated_at": "2027-01-02T03:13:10"
 }

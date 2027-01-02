@@ -2,41 +2,41 @@
  "code": "HBAN",
  "name": "Huntington Bancshares",
  "jp_sector": null,
- "gics_sector": "Financials",
- "is_simple": true,
+ "gics_sector": "Industrials",
+ "is_simple": false,
  "is_reit": false,
  "price": 13.220000267028809,
  "price_date": "2026-12-31",
- "mcap": 26643421184,
- "q_score": 78.8,
+ "mcap": null,
+ "q_score": 90.0,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "金融品質": 78.8,
+  "業績": 90.67299137145226,
+  "財務": 82.1496269042675,
+  "キャッシュフロー": 102.68121394532231,
+  "金融品質": null,
   "REIT品質": null
  },
- "is_fin_simple": true,
+ "is_fin_simple": false,
  "is_reit_us": false,
  "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 102.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
   "ev_ebit_vs_sector": null,
   "fcf_yield": null,
-  "per_cheap": 94.0,
-  "pbr_cheap": 110.0
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
- "per_band_pos": 0.37942903410044015,
- "pbr_band_pos": 1.0,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.6263621387283237,
- "pbr_vs_sector": 0.36376144,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.30165883229702484,
   "w": -1.269604719455586,
@@ -47,7 +47,7 @@
   "y": -24.327413928842468
  },
  "div_yield": 4.689863747932773,
- "implied_fcf_growth": 0.0073,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -57,26 +57,31 @@
    "roe": 9.08306630515159,
    "roa": 0.9822039394774017,
    "leverage": 9.247637827623038,
-   "shares_chg_pct": 8.638849097202229
+   "ocf_ni": 1.122568973315242,
+   "accrual": -0.12624145191644773,
+   "capex_da": 0.35039370078740156,
+   "shares_chg_pct": 8.638849097202229,
+   "sbc_rev_pct": 1.3897429590456278,
+   "fcf_less_sbc_pct": 25.851678760300086
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:35:52Z"
+  "fetched": "2027-01-02T02:36:38Z"
  },
  "etf_top": [],
  "metric_scores": {
-  "rev_cagr": null,
-  "eps_cagr": null,
+  "rev_cagr": 100.9751721099569,
+  "eps_cagr": 80.37081063294761,
   "op_margin": null,
   "earnings_stability": null,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
+  "de": 102.41639963848492,
+  "net_de": 103.19981924246159,
+  "debt_to_ocf": 40.83266183185603,
   "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 108.0436418359669
  },
  "metric_raw": {
   "rev_cagr": 3.8776548989612136,
@@ -92,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 45.86907449209932
  },
- "_generated_at": "2027-01-01T03:08:25"
+ "_generated_at": "2027-01-02T03:07:42"
 }

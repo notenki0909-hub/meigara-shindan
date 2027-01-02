@@ -2,12 +2,12 @@
  "code": "GPC",
  "name": "Genuine Parts Company",
  "jp_sector": null,
- "gics_sector": "Consumer Discretionary",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 116.58999633789062,
  "price_date": "2026-12-31",
- "mcap": 16073643008,
+ "mcap": null,
  "q_score": 67.3,
  "groups": {
   "業績": 67.7019167415273,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 53.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 74.06819331616052,
-  "fcf_yield": 54.916291205464105,
-  "per_cheap": 30.0,
-  "pbr_cheap": 110.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 18.221203979542437,
- "fcf_yield": 2.618721840409808,
- "per_band_pos": 0.0,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 1.0769033084835955,
- "per_vs_sector": 15.14942804054054,
- "pbr_vs_sector": 0.37581405434782617,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -1.245130654838067,
   "w": -1.5619774277114251,
@@ -46,8 +46,8 @@
   "9m": 10.848066171904524,
   "y": -5.998550765646016
  },
- "div_yield": 3.645252709060075,
- "implied_fcf_growth": 0.1651,
+ "div_yield": 3.6469681220996324,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:35:19Z"
+  "fetched": "2027-01-02T02:36:07Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 133.9533977630166
  },
- "_generated_at": "2027-01-01T03:08:12"
+ "_generated_at": "2027-01-02T03:07:31"
 }

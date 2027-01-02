@@ -2,16 +2,16 @@
  "code": "XEL",
  "name": "Xcel Energy",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 78.55999755859375,
  "price_date": "2026-12-31",
- "mcap": 50425655296,
- "q_score": 84.3,
+ "mcap": null,
+ "q_score": 73.2,
  "groups": {
-  "業績": 95.39769164260994,
-  "財務": 86.27615429864467,
+  "業績": 96.24539768937522,
+  "財務": 56.66608917280611,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 57.6,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 48.29013622652053,
-  "fcf_yield": 20.0,
-  "per_cheap": 104.4,
-  "pbr_cheap": 107.3
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 29.50074862660646,
- "fcf_yield": -13.534777009712734,
- "per_band_pos": 0.8177817059268987,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 1.3024613080179452,
- "per_vs_sector": 0.867884028436019,
- "pbr_vs_sector": 0.8152354166666668,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.3551481383850641,
   "w": -1.0579394850658397,
@@ -46,7 +46,7 @@
   "9m": -1.4427318267312916,
   "y": 5.8902749337942595
  },
- "div_yield": 3.0168025377449155,
+ "div_yield": 3.0193483626712823,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:57:20Z"
+  "fetched": "2027-01-02T02:57:47Z"
  },
  "etf_top": [
   {
@@ -78,13 +78,13 @@
  "metric_scores": {
   "rev_cagr": 80.37535495157329,
   "eps_cagr": 92.78243364209453,
-  "op_margin": 106.60917581293884,
+  "op_margin": 110.0,
   "earnings_stability": 101.82380216383308,
   "equity_ratio": null,
-  "de": 101.05658858909737,
-  "net_de": 100.69484287579083,
-  "debt_to_ocf": 74.81508694587313,
-  "interest_coverage": 68.53809878381733,
+  "de": 81.07162522766743,
+  "net_de": 63.05730865347961,
+  "debt_to_ocf": 26.42011592783085,
+  "interest_coverage": 56.11530688224657,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -103,5 +103,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T03:19:55"
+ "_generated_at": "2027-01-02T03:17:58"
 }

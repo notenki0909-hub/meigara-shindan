@@ -2,12 +2,12 @@
  "code": "BLK",
  "name": "BlackRock",
  "jp_sector": null,
- "gics_sector": "Financials",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 1121.93994140625,
- "price_date": "2026-12-30",
- "mcap": 170574561280,
+ "price": 1104.5899658203125,
+ "price_date": "2026-12-31",
+ "mcap": null,
  "q_score": 99.5,
  "groups": {
   "業績": 102.97405204623136,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 62.9,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 92.83951412611034,
-  "fcf_yield": 47.76498420667666,
-  "per_cheap": 49.8,
-  "pbr_cheap": 61.2
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 22.01322054368441,
- "fcf_yield": 2.0823738155007496,
- "per_band_pos": 0.3951118512941204,
- "pbr_band_pos": 0.0,
- "ev_ebit_vs_sector": 0.9126542513965344,
- "per_vs_sector": 1.4537598265895952,
- "pbr_vs_sector": 1.17511452,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.492616017927173,
-  "w": 0.30127710192533463,
-  "m": -3.5968470240249184,
-  "3m": 6.014410038304341,
-  "6m": 14.439292500703193,
-  "9m": 16.660938928860357,
-  "y": 3.08157995588465
+  "d": -1.5464264124682936,
+  "w": -2.2244454851206963,
+  "m": -5.303269573582203,
+  "3m": 3.7797343964844687,
+  "6m": 10.932681297826896,
+  "9m": 15.373922879971879,
+  "y": 1.9643413312515623
  },
- "div_yield": 2.0428901008080573,
- "implied_fcf_growth": 0.1965,
+ "div_yield": 2.0749781103595937,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:26:39Z"
+  "fetched": "2027-01-02T02:27:37Z"
  },
  "etf_top": [
   {
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 94.2286036036036
  },
- "_generated_at": "2027-01-01T03:01:50"
+ "_generated_at": "2027-01-02T03:01:58"
 }

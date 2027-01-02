@@ -2,12 +2,12 @@
  "code": "LEN",
  "name": "Lennar",
  "jp_sector": null,
- "gics_sector": "Consumer Discretionary",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 60.540000915527344,
  "price_date": "2026-12-31",
- "mcap": 14402481152,
+ "mcap": null,
  "q_score": 66.9,
  "groups": {
   "業績": 53.64861341695791,
@@ -26,21 +26,21 @@
   "gap": -9.181658028907902
  },
  "q_cov": "高",
- "bt_score": 74.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 110.0,
-  "fcf_yield": 22.60908748546532,
-  "per_cheap": 91.8,
-  "pbr_cheap": 110.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 6.006809592907523,
- "fcf_yield": 0.19568156140989892,
- "per_band_pos": 0.33598097707602026,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.3550123872876786,
- "per_vs_sector": 0.39031875,
- "pbr_vs_sector": 0.07261409782608697,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.1484416147160883,
   "w": -4.390396071849811,
@@ -51,7 +51,7 @@
   "y": -41.72682522745348
  },
  "div_yield": 3.303600875048944,
- "implied_fcf_growth": 0.5458,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -70,7 +70,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:40:19Z"
+  "fetched": "2027-01-02T02:41:01Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -101,5 +101,5 @@
   "fcf_positive": 1,
   "fcf_payout": 1848.4866763651848
  },
- "_generated_at": "2027-01-01T03:10:42"
+ "_generated_at": "2027-01-02T03:09:43"
 }

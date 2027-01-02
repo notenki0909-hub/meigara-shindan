@@ -2,12 +2,12 @@
  "code": "SBUX",
  "name": "Starbucks",
  "jp_sector": null,
- "gics_sector": "Consumer Discretionary",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 105.70999908447266,
  "price_date": "2026-12-31",
- "mcap": 120519966720,
+ "mcap": null,
  "q_score": 88.0,
  "groups": {
   "業績": 73.80021977229708,
@@ -22,20 +22,20 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 41.7,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 20.0,
-  "fcf_yield": 61.20810962002894,
-  "per_cheap": 44.0,
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
   "pbr_cheap": null
  },
- "ev_ebit": 34.089859413939145,
- "fcf_yield": 3.090608221502171,
- "per_band_pos": 0.2793503270816025,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 2.014767104842739,
- "per_vs_sector": 1.6159654391891891,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
  "pbr_vs_sector": null,
  "price_chg": {
   "d": -1.5460590664483465,
@@ -46,8 +46,8 @@
   "9m": 16.89704603309874,
   "y": 23.999998926067633
  },
- "div_yield": 2.3838804482310825,
- "implied_fcf_growth": 0.1425,
+ "div_yield": 2.3555009190854745,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [
@@ -69,7 +69,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:50:03Z"
+  "fetched": "2027-01-02T02:50:40Z"
  },
  "etf_top": [
   {
@@ -106,5 +106,5 @@
   "fcf_positive": 1,
   "fcf_payout": 75.8349441580756
  },
- "_generated_at": "2027-01-01T03:15:40"
+ "_generated_at": "2027-01-02T03:14:12"
 }

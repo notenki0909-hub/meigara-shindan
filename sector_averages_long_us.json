@@ -1,50 +1,50 @@
 {
  "_meta": {
   "説明": "業種ごとの EV/EBIT 中央値（と米国REITのみ P/FFO 中央値）。calib_long.py が生成。analyze_long.py の買い時スコア『EV/EBIT 対業種』『P/FFO 対業種』の基準。",
-  "算出": "site/us/long_summaries の 510 銘柄、0<EV/EBIT<80 または 0<P/FFO<100 の中央値、それぞれ n>=3 の業種のみ"
+  "算出": "site/us/long_summaries の 514 銘柄、0<EV/EBIT<80 または 0<P/FFO<100 の中央値、それぞれ n>=3 の業種のみ"
  },
  "Communication Services": {
-  "ev_ebit": 16.08,
-  "n": 22
+  "ev_ebit": 16.25,
+  "n": 19
  },
  "Consumer Discretionary": {
-  "ev_ebit": 16.66,
-  "n": 50
+  "ev_ebit": 16.95,
+  "n": 33
  },
  "Consumer Staples": {
-  "ev_ebit": 20.49,
-  "n": 32
+  "ev_ebit": 25.19,
+  "n": 8
  },
  "Energy": {
-  "ev_ebit": 16.03,
-  "n": 21
+  "ev_ebit": 13.46,
+  "n": 9
  },
  "Financials": {
-  "ev_ebit": 23.98,
-  "n": 21
+  "ev_ebit": 25.06,
+  "n": 15
  },
  "Health Care": {
-  "ev_ebit": 23.72,
-  "n": 52
+  "ev_ebit": 26.82,
+  "n": 38
  },
  "Industrials": {
-  "ev_ebit": 22.41,
-  "n": 71
+  "ev_ebit": 23.28,
+  "n": 45
  },
  "Information Technology": {
-  "ev_ebit": 24.81,
-  "n": 67
+  "ev_ebit": 25.56,
+  "n": 51
  },
  "Materials": {
-  "ev_ebit": 24.78,
-  "n": 18
+  "ev_ebit": 25.46,
+  "n": 12
  },
  "Real Estate": {
-  "pfo": 16.62,
-  "n_pfo": 27
+  "pfo": 15.43,
+  "n_pfo": 6
  },
  "Utilities": {
-  "ev_ebit": 22.54,
-  "n": 31
+  "ev_ebit": 21.89,
+  "n": 4
  }
 }

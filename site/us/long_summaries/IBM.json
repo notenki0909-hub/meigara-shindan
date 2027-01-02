@@ -2,15 +2,15 @@
  "code": "IBM",
  "name": "IBM",
  "jp_sector": null,
- "gics_sector": "Information Technology",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 279.2200012207031,
  "price_date": "2026-12-31",
- "mcap": 263896645632,
- "q_score": 89.8,
+ "mcap": null,
+ "q_score": 91.3,
  "groups": {
-  "業績": 103.30249585819062,
+  "業績": 107.12580440719695,
   "財務": 69.05317496206946,
   "キャッシュフロー": 101.7105582229982,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 86.3,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 82.63245192544396,
-  "fcf_yield": 77.87619352552049,
-  "per_cheap": 98.4,
-  "pbr_cheap": 84.6
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 25.209465708613514,
- "fcf_yield": 4.340714514414037,
- "per_band_pos": 0.4679040882073065,
- "pbr_band_pos": 0.19287948853531578,
- "ev_ebit_vs_sector": 1.0019660456523654,
- "per_vs_sector": 0.6077610204081632,
- "pbr_vs_sector": 0.554183880597015,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -2.2304685734338414,
   "w": -0.30704991173676754,
@@ -46,8 +46,8 @@
   "9m": 14.839188089835442,
   "y": -7.558347126275589
  },
- "div_yield": 2.42103000159244,
- "implied_fcf_growth": 0.0963,
+ "div_yield": 2.4174485962646406,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:37:14Z"
+  "fetched": "2027-01-02T02:38:00Z"
  },
  "etf_top": [
   {
@@ -78,7 +78,7 @@
  "metric_scores": {
   "rev_cagr": 100.79740887542292,
   "eps_cagr": 110.0,
-  "op_margin": 93.98830236173836,
+  "op_margin": 109.2815365577637,
   "earnings_stability": 108.4242721956012,
   "equity_ratio": null,
   "de": 60.84415584415584,
@@ -103,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 54.60497599301615
  },
- "_generated_at": "2027-01-01T03:09:15"
+ "_generated_at": "2027-01-02T03:08:26"
 }

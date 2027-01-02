@@ -2,12 +2,12 @@
  "code": "AMGN",
  "name": "Amgen",
  "jp_sector": null,
- "gics_sector": "Health Care",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 472.8900146484375,
- "price_date": "2026-12-30",
- "mcap": 254406885376,
+ "price": 470.3299865722656,
+ "price_date": "2026-12-31",
+ "mcap": null,
  "q_score": 79.4,
  "groups": {
   "業績": 102.67602143290165,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 61.7,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 38.75120504243001,
-  "fcf_yield": 62.451681227252045,
-  "per_cheap": 83.8,
-  "pbr_cheap": 20.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 33.02663935859031,
- "fcf_yield": 3.1838760920439033,
- "per_band_pos": 0.6213637546664308,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 1.3859269558787373,
- "per_vs_sector": 1.1553180932203388,
- "pbr_vs_sector": 3.4087615384615386,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -0.776344807462126,
-  "w": 1.269921042888722,
-  "m": 1.3654346619173419,
-  "3m": 12.18951002169122,
-  "6m": 30.874832486082624,
-  "9m": 34.401024995097316,
-  "y": 43.46085236280468
+  "d": -0.5413580318618272,
+  "w": -0.7491386583033388,
+  "m": 0.7929155113765907,
+  "3m": 15.483585645805299,
+  "6m": 25.706266001541422,
+  "9m": 33.132356260591166,
+  "y": 43.09227024819799
  },
- "div_yield": 2.233077390701655,
- "implied_fcf_growth": 0.1384,
+ "div_yield": 2.143176129054068,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [
@@ -68,7 +68,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:23:59Z"
+  "fetched": "2027-01-02T02:25:02Z"
  },
  "etf_top": [
   {
@@ -105,5 +105,5 @@
   "fcf_positive": 1,
   "fcf_payout": 63.25925925925926
  },
- "_generated_at": "2027-01-01T03:00:28"
+ "_generated_at": "2027-01-02T03:00:48"
 }

@@ -2,12 +2,12 @@
  "code": "NKE",
  "name": "Nike, Inc.",
  "jp_sector": null,
- "gics_sector": "Consumer Discretionary",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 32.439998626708984,
  "price_date": "2026-12-31",
- "mcap": 48267034624,
+ "mcap": null,
  "q_score": 79.8,
  "groups": {
   "業績": 60.45463682674139,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 97.2,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 101.27699038247815,
-  "fcf_yield": 80.33103178358621,
-  "per_cheap": 110.0,
-  "pbr_cheap": 110.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 13.625766295496444,
- "fcf_yield": 4.524827383768966,
- "per_band_pos": 1.0,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.8053053366132649,
- "per_vs_sector": 0.6156999324324324,
- "pbr_vs_sector": 0.33700532608695655,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.09240096355466187,
   "w": -1.7267486331630444,
@@ -47,7 +47,7 @@
   "y": -46.984802492626365
  },
  "div_yield": 5.055487267036228,
- "implied_fcf_growth": 0.0907,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,7 +66,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:43:53Z"
+  "fetched": "2027-01-02T02:44:33Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 110.21062271062272
  },
- "_generated_at": "2027-01-01T03:13:07"
+ "_generated_at": "2027-01-02T03:11:52"
 }

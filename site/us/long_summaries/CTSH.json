@@ -2,15 +2,15 @@
  "code": "CTSH",
  "name": "Cognizant",
  "jp_sector": null,
- "gics_sector": "Information Technology",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 61.02000045776367,
- "price_date": "2026-12-30",
- "mcap": 27519193088,
- "q_score": 101.4,
+ "price": 61.560001373291016,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 103.6,
  "groups": {
-  "業績": 93.67863993059667,
+  "業績": 99.2603421964945,
   "財務": 108.34991396047587,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 110.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 110.0,
-  "fcf_yield": 110.0,
-  "per_cheap": 110.0,
-  "pbr_cheap": 110.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 8.04634598376916,
- "fcf_yield": 9.42978230394253,
- "per_band_pos": 1.0,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.3198070740766757,
- "per_vs_sector": 0.2865708418367347,
- "pbr_vs_sector": 0.13975937313432835,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -0.6350747282486302,
-  "w": 1.615322619528814,
-  "m": -3.7387584077998692,
-  "3m": 6.232593866027747,
-  "6m": 48.575604848260134,
-  "9m": -0.5378940905705565,
-  "y": -28.21176416733686
+  "d": 0.8849572459461275,
+  "w": 3.081045068615995,
+  "m": -1.81818082261056,
+  "3m": 1.1169518614412732,
+  "6m": 46.6063322518514,
+  "9m": 0.5061246910873729,
+  "y": -26.836223175841134
  },
- "div_yield": 2.1632251558465114,
- "implied_fcf_growth": -0.0103,
+ "div_yield": 2.1442494648362813,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -60,17 +60,19 @@
    "ocf_ni": 1.2928251121076233,
    "accrual": -3.212159968517881,
    "capex_da": 0.5236363636363637,
-   "shares_chg_pct": -5.893909626719052
+   "shares_chg_pct": -5.893909626719052,
+   "sbc_rev_pct": 0.8574947887057041,
+   "fcf_less_sbc_pct": 11.43642220958878
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:29:36Z"
+  "fetched": "2027-01-02T02:30:31Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 99.12501444559896,
   "eps_cagr": 88.05741855770687,
-  "op_margin": 83.04718590108016,
+  "op_margin": 105.37399496467148,
   "earnings_stability": 104.48494081800071,
   "equity_ratio": null,
   "de": 109.23276723276723,
@@ -95,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 23.50674373795761
  },
- "_generated_at": "2027-01-01T03:04:16"
+ "_generated_at": "2027-01-02T03:04:06"
 }

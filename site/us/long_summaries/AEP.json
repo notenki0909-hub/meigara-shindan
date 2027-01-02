@@ -2,16 +2,16 @@
  "code": "AEP",
  "name": "American Electric Power",
  "jp_sector": null,
- "gics_sector": "Utilities",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 124.86000061035156,
- "price_date": "2026-12-30",
- "mcap": 67396022272,
- "q_score": 90.7,
+ "price": 123.7699966430664,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 78.1,
  "groups": {
   "業績": 105.71957942357673,
-  "財務": 92.22196565317532,
+  "財務": 59.48527912913861,
   "キャッシュフロー": 60.0,
   "金融品質": null,
   "REIT品質": null
@@ -22,31 +22,31 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 62.2,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 87.78876954760922,
-  "fcf_yield": 20.0,
-  "per_cheap": 78.9,
-  "pbr_cheap": 87.6
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 21.672613235283194,
- "fcf_yield": -7.5553420340587305,
- "per_band_pos": 0.19105219865537434,
- "pbr_band_pos": 0.3170198661070286,
- "ev_ebit_vs_sector": 0.9568482664584192,
- "per_vs_sector": 0.9584765876777251,
- "pbr_vs_sector": 0.8567721666666667,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -1.2261711944103193,
-  "w": 0.0400633384632032,
-  "m": -1.7005165247992893,
-  "3m": 5.242752235925785,
-  "6m": -7.545355210026128,
-  "9m": -4.745194639774198,
-  "y": 7.851778725804737
+  "d": -0.8729809081826856,
+  "w": -1.3470448379872546,
+  "m": -3.2820227690653736,
+  "3m": 3.3569909336671477,
+  "6m": -10.641829794486101,
+  "9m": -5.999849347413555,
+  "y": 6.70747385342183
  },
- "div_yield": 3.107480362833129,
+ "div_yield": 3.0863699633250303,
  "implied_fcf_growth": null,
  "insight": {
   "flags": {
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:22:54Z"
+  "fetched": "2027-01-02T02:23:59Z"
  },
  "etf_top": [
   {
@@ -79,10 +79,10 @@
   "op_margin": 110.0,
   "earnings_stability": 105.14185777617672,
   "equity_ratio": null,
-  "de": 100.08371336202282,
-  "net_de": 97.75077514174438,
-  "debt_to_ocf": 88.70391705069125,
-  "interest_coverage": 82.34945705824283,
+  "de": 76.40182413770955,
+  "net_de": 57.52585265591882,
+  "debt_to_ocf": 44.93855606758832,
+  "interest_coverage": 59.07488365533775,
   "ocf_positive": 100.0,
   "fcf_positive": 20.0,
   "fcf_payout": null
@@ -101,5 +101,5 @@
   "fcf_positive": 0,
   "fcf_payout": null
  },
- "_generated_at": "2027-01-01T02:59:55"
+ "_generated_at": "2027-01-02T03:00:18"
 }

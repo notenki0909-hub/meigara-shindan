@@ -2,12 +2,12 @@
  "code": "DPZ",
  "name": "Domino's",
  "jp_sector": null,
- "gics_sector": "Consumer Discretionary",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 378.2300109863281,
- "price_date": "2026-12-30",
- "mcap": 12438327296,
+ "price": 378.1099853515625,
+ "price_date": "2026-12-31",
+ "mcap": null,
  "q_score": 97.8,
  "groups": {
   "業績": 105.76265307460524,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 91.9,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 73.70004312721372,
-  "fcf_yield": 91.98224048619427,
-  "per_cheap": 109.9,
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
   "pbr_cheap": null
  },
- "ev_ebit": 18.27570861501601,
- "fcf_yield": 5.398668036464571,
- "per_band_pos": 1.0,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
  "pbr_band_pos": null,
- "ev_ebit_vs_sector": 1.08012462263688,
- "per_vs_sector": 0.7038008783783783,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
  "pbr_vs_sector": null,
  "price_chg": {
-  "d": -0.9920889315580106,
-  "w": 3.5906047448682976,
-  "m": 8.096604053735712,
-  "3m": 26.24078951925213,
-  "6m": 24.34414494495538,
-  "9m": 5.418211761315606,
-  "y": -10.212460299981451
+  "d": -0.03173350376206585,
+  "w": 1.601502499751728,
+  "m": 7.512292850735203,
+  "3m": 28.17287639036017,
+  "6m": 21.321305560111536,
+  "9m": 4.58316546302282,
+  "y": -10.383491344782003
  },
- "div_yield": 2.1045395047427187,
- "implied_fcf_growth": 0.0667,
+ "div_yield": 2.105207560863245,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [
@@ -69,7 +69,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:30:49Z"
+  "fetched": "2027-01-02T02:31:44Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -100,5 +100,5 @@
   "fcf_positive": 1,
   "fcf_payout": 35.27320760561366
  },
- "_generated_at": "2027-01-01T03:05:20"
+ "_generated_at": "2027-01-02T03:05:00"
 }

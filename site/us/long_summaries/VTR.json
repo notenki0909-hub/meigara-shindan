@@ -2,30 +2,33 @@
  "code": "VTR",
  "name": "Ventas",
  "jp_sector": null,
- "gics_sector": "Real Estate",
- "is_simple": true,
- "is_reit": true,
+ "gics_sector": "Industrials",
+ "is_simple": false,
+ "is_reit": false,
  "price": 89.38999938964844,
  "price_date": "2026-12-31",
- "mcap": 47271219200,
- "q_score": 91.4,
+ "mcap": null,
+ "q_score": 86.6,
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
+  "業績": 103.38793113984902,
+  "財務": 65.61336036407172,
+  "キャッシュフロー": 92.96674497912683,
   "金融品質": null,
-  "REIT品質": 91.4
+  "REIT品質": null
  },
  "is_fin_simple": false,
- "is_reit_us": true,
- "current_pfo": 29.103055033953716,
+ "is_reit_us": false,
+ "current_pfo": null,
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 30.0,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ffo_cheap": 30.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
  "fcf_yield": null,
@@ -44,7 +47,7 @@
   "y": 13.367154241590274
  },
  "div_yield": 2.326882217476409,
- "implied_fcf_growth": 0.194,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -54,11 +57,16 @@
    "roe": 2.0066729713210067,
    "roa": 0.9110666174494042,
    "leverage": 2.202553504746811,
-   "shares_chg_pct": 18.82150729177352
+   "ocf_ni": 6.550717834681221,
+   "accrual": -5.189196028007367,
+   "capex_da": 0.45669827442067407,
+   "shares_chg_pct": 18.82150729177352,
+   "sbc_rev_pct": 0.6639206853640225,
+   "fcf_less_sbc_pct": 16.513220820091945
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:55:33Z"
+  "fetched": "2027-01-02T02:56:03Z"
  },
  "etf_top": [
   {
@@ -68,18 +76,18 @@
   }
  ],
  "metric_scores": {
-  "rev_cagr": null,
+  "rev_cagr": 110.0,
   "eps_cagr": null,
-  "op_margin": null,
-  "earnings_stability": null,
+  "op_margin": 103.85540280514209,
+  "earnings_stability": 96.30839061440498,
   "equity_ratio": null,
-  "de": null,
-  "net_de": null,
-  "debt_to_ocf": null,
-  "interest_coverage": null,
-  "ocf_positive": null,
-  "fcf_positive": null,
-  "fcf_payout": null
+  "de": 97.78925196130388,
+  "net_de": 80.82158155503046,
+  "debt_to_ocf": 32.962415524298926,
+  "interest_coverage": 50.88019241565365,
+  "ocf_positive": 100.0,
+  "fcf_positive": 100.0,
+  "fcf_payout": 78.90023493738052
  },
  "metric_raw": {
   "rev_cagr": 12.210436341766595,
@@ -95,5 +103,5 @@
   "fcf_positive": 1,
   "fcf_payout": 85.82482379696461
  },
- "_generated_at": "2027-01-01T03:19:00"
+ "_generated_at": "2027-01-02T03:17:10"
 }

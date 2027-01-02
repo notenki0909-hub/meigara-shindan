@@ -2,15 +2,15 @@
  "code": "APA",
  "name": "APA Corporation",
  "jp_sector": null,
- "gics_sector": "Energy",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
- "price": 42.95000076293945,
- "price_date": "2026-12-30",
- "mcap": 14316635136,
- "q_score": 90.0,
+ "price": 42.63999938964844,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "q_score": 85.9,
  "groups": {
-  "業績": 72.0419214079149,
+  "業績": 61.90226396390963,
   "財務": 101.11921921829617,
   "キャッシュフロー": 103.33333333333333,
   "金融品質": null,
@@ -22,32 +22,32 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 98.5,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 110.0,
-  "fcf_yield": 110.0,
-  "per_cheap": 75.0,
-  "pbr_cheap": 99.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 6.687503685818182,
- "fcf_yield": 12.426104200466789,
- "per_band_pos": 0.0,
- "pbr_band_pos": 0.7669698548698856,
- "ev_ebit_vs_sector": 0.42006932699862953,
- "per_vs_sector": 0.32098763888888887,
- "pbr_vs_sector": 1.0623984210526316,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
-  "d": -0.3711432269701498,
-  "w": 3.844294316064256,
-  "m": -8.16762808945004,
-  "3m": 3.3943182867987476,
-  "6m": 34.76623668633883,
-  "9m": 1.2017015851397916,
-  "y": 76.16900016984636
+  "d": -0.721772684014732,
+  "w": 2.573970898915934,
+  "m": -10.420166477881887,
+  "3m": -1.615137887574869,
+  "6m": 31.767609967252074,
+  "9m": 3.1197121236526515,
+  "y": 72.63157114402459
  },
- "div_yield": 2.328288666441367,
- "implied_fcf_growth": -0.0496,
+ "div_yield": 2.345215793419468,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,14 +64,14 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:24:19Z"
+  "fetched": "2027-01-02T02:25:22Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 55.73714647384774,
   "eps_cagr": 20.0,
   "op_margin": 110.0,
-  "earnings_stability": 102.43053915781188,
+  "earnings_stability": 61.87190938179079,
   "equity_ratio": null,
   "de": 102.46676514032497,
   "net_de": 93.89135073034629,
@@ -95,5 +95,5 @@
   "fcf_positive": 1,
   "fcf_payout": 20.236087689713322
  },
- "_generated_at": "2027-01-01T03:00:45"
+ "_generated_at": "2027-01-02T03:01:02"
 }

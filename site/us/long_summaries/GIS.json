@@ -2,15 +2,15 @@
  "code": "GIS",
  "name": "General Mills",
  "jp_sector": null,
- "gics_sector": "Consumer Staples",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 30.139999389648438,
  "price_date": "2026-12-31",
- "mcap": 16121587712,
- "q_score": 77.6,
+ "mcap": null,
+ "q_score": 78.2,
  "groups": {
-  "業績": 89.92315227057394,
+  "業績": 91.3657803459783,
   "財務": 55.03212438022216,
   "キャッシュフロー": 95.16585022580227,
   "金融品質": null,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 93.2,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 109.69958331853776,
-  "fcf_yield": 110.0,
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
   "per_cheap": null,
-  "pbr_cheap": 110.0
+  "pbr_cheap": null
  },
- "ev_ebit": 10.547231302365347,
- "fcf_yield": 10.08771610496821,
+ "ev_ebit": null,
+ "fcf_yield": null,
  "per_band_pos": null,
- "pbr_band_pos": 1.0,
- "ev_ebit_vs_sector": 0.5105145838511784,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
  "per_vs_sector": null,
- "pbr_vs_sector": 0.28946924242424243,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.13254113692133807,
   "w": -0.36363838132748016,
@@ -47,7 +47,7 @@
   "y": -35.418897424118825
  },
  "div_yield": 8.095554244894963,
- "implied_fcf_growth": -0.0198,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -66,13 +66,13 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:35:06Z"
+  "fetched": "2027-01-02T02:35:55Z"
  },
  "etf_top": [],
  "metric_scores": {
   "rev_cagr": 73.99964630067981,
   "eps_cagr": null,
-  "op_margin": 100.29518958349163,
+  "op_margin": 104.62307380970474,
   "earnings_stability": 95.47462092755035,
   "equity_ratio": null,
   "de": 64.32332663807611,
@@ -97,5 +97,5 @@
   "fcf_positive": 1,
   "fcf_payout": 80.8768369919449
  },
- "_generated_at": "2027-01-01T03:07:47"
+ "_generated_at": "2027-01-02T03:07:09"
 }

@@ -2,16 +2,16 @@
  "code": "VZ",
  "name": "Verizon",
  "jp_sector": null,
- "gics_sector": "Communication Services",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 51.15999984741211,
  "price_date": "2026-12-31",
- "mcap": 212037648384,
- "q_score": 90.1,
+ "mcap": null,
+ "q_score": 85.1,
  "groups": {
   "業績": 90.92317492689139,
-  "財務": 82.93724108565586,
+  "財務": 69.97238478765769,
   "キャッシュフロー": 101.2944139504416,
   "金融品質": null,
   "REIT品質": null
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 96.8,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
-  "ev_ebit_vs_sector": 101.63376542368582,
-  "fcf_yield": 110.0,
-  "per_cheap": 78.9,
-  "pbr_cheap": 84.0
+  "ev_ebit_vs_sector": null,
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
- "ev_ebit": 12.804014094261595,
- "fcf_yield": 9.279484162344028,
- "per_band_pos": 0.0780966055098782,
- "pbr_band_pos": 0.1805093202192375,
- "ev_ebit_vs_sector": 0.7928182101709966,
- "per_vs_sector": 0.6304840579710145,
- "pbr_vs_sector": 0.33908908474576266,
+ "ev_ebit": null,
+ "fcf_yield": null,
+ "per_band_pos": null,
+ "pbr_band_pos": null,
+ "ev_ebit_vs_sector": null,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.13663809379210745,
   "w": 0.5898529953998644,
@@ -46,8 +46,8 @@
   "9m": 3.5837223722149814,
   "y": 25.700242969030374
  },
- "div_yield": 5.5316653800638225,
- "implied_fcf_growth": -0.008,
+ "div_yield": 5.500390946819645,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [],
@@ -64,7 +64,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:55:42Z"
+  "fetched": "2027-01-02T02:56:11Z"
  },
  "etf_top": [
   {
@@ -79,8 +79,8 @@
   "op_margin": 110.0,
   "earnings_stability": 102.72146199523077,
   "equity_ratio": null,
-  "de": 90.44495500670112,
-  "net_de": 98.59425191992682,
+  "de": 70.44495500670112,
+  "net_de": 66.73482672793413,
   "debt_to_ocf": 74.78453653588963,
   "interest_coverage": 67.92522088010585,
   "ocf_positive": 100.0,
@@ -101,5 +101,5 @@
   "fcf_positive": 1,
   "fcf_payout": 58.350274446025615
  },
- "_generated_at": "2027-01-01T03:19:04"
+ "_generated_at": "2027-01-02T03:17:13"
 }

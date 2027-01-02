@@ -2,12 +2,12 @@
  "code": "HPQ",
  "name": "HP Inc.",
  "jp_sector": null,
- "gics_sector": "Information Technology",
+ "gics_sector": "Industrials",
  "is_simple": false,
  "is_reit": false,
  "price": 31.829999923706055,
  "price_date": "2026-12-31",
- "mcap": 28195446784,
+ "mcap": null,
  "q_score": 97.2,
  "groups": {
   "業績": 84.83638149438228,
@@ -22,21 +22,21 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "q_cov": "高",
- "bt_score": 81.7,
- "bt_cov": "高",
+ "bt_score": 60.0,
+ "bt_cov": "低",
  "bt_components": {
   "ev_ebit_vs_sector": null,
-  "fcf_yield": 110.0,
-  "per_cheap": 75.0,
-  "pbr_cheap": 20.0
+  "fcf_yield": null,
+  "per_cheap": null,
+  "pbr_cheap": null
  },
  "ev_ebit": null,
- "fcf_yield": 9.930681437503978,
- "per_band_pos": 0.0,
+ "fcf_yield": null,
+ "per_band_pos": null,
  "pbr_band_pos": null,
  "ev_ebit_vs_sector": null,
- "per_vs_sector": 0.3099197704081632,
- "pbr_vs_sector": 4.005688358208955,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "price_chg": {
   "d": -0.5623192979240632,
   "w": -0.5933807974432659,
@@ -46,8 +46,8 @@
   "9m": 67.96833056574879,
   "y": 38.99563517001015
  },
- "div_yield": 3.8956958937234685,
- "implied_fcf_growth": -0.0176,
+ "div_yield": 3.8014451866172556,
+ "implied_fcf_growth": null,
  "insight": {
   "flags": {
    "cutoff": [
@@ -68,7 +68,7 @@
   }
  },
  "data_asof": {
-  "fetched": "2027-01-01T02:36:45Z"
+  "fetched": "2027-01-02T02:37:31Z"
  },
  "etf_top": [],
  "metric_scores": {
@@ -99,5 +99,5 @@
   "fcf_positive": 1,
   "fcf_payout": 38.857142857142854
  },
- "_generated_at": "2027-01-01T03:08:50"
+ "_generated_at": "2027-01-02T03:08:03"
 }
