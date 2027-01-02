@@ -1,73 +1,82 @@
 {
  "code": "LNC",
- "name": "Lincoln National Corporation",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:40:40",
- "gics_sector": "Financials",
- "industry": "Insurance - Life",
- "is_simple": true,
+ "name": "LNC",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:41:22",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
  "is_reit": false,
  "price": 38.7599983215332,
  "price_date": "2026-12-31",
- "mcap": 7380797952,
- "sel_score": 62.5,
- "tim_score": 88.5,
- "sel_label": "選定スコア下位（質に不安）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定スコアが基準未達の水準。",
+ "mcap": null,
+ "sel_score": 70.1,
+ "tim_score": 81.9,
+ "sel_label": "選定スコア中位（一部に弱点）",
+ "tim_label": "買い時スコア下位（やや割高水準）",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定は中位、買い時は下位（やや割高水準）。",
  "cov_sel": [
-  6,
-  6,
-  "高"
+  13,
+  17,
+  "中"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 82.7,
+  "業績": 68.4,
+  "財務": 98.8,
+  "キャッシュフロー": 20.0,
+  "配当の持続力": 70.8,
   "配当利回りセオリー": 86.2,
   "利回り水準とChowder": 75.2,
-  "株価バリュエーション": 108.9,
-  "金利スプレッド": null,
-  "金融品質": 53.8
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
  "div_yield": 4.64396304939984,
- "total_yield": 4.64396304939984,
+ "total_yield": null,
  "streak_up": 0,
  "streak_flat": 17,
- "payout_ni": 10.99,
- "roe": 33.337002999999996,
+ "payout_ni": 30.303030303030305,
+ "roe": null,
  "chowder": 6.033384450866291,
  "dgr5": 1.3894214014664508,
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
  "interest_coverage": 6.894273127753304,
- "per_vs_sector": 0.1367803641618497,
- "pbr_vs_sector": 0.33287528,
- "per_band_pos": 0.8625841501845667,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
  "yield_band_pos": 0.4620014943084515,
  "next_earn": "2027-02-18",
  "earn_disc_date": "2026-11-05",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。",
-  "⚠ バリュートラップ注意：買い時が高い（88）のに質が低め（選定62）。安さの理由を確認"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ ROEは高いがROAが低い（借入に頼って高く見えている可能性）",
+  "⚠ 営業キャッシュフローが2期連続マイナス",
+  "⚠ 自己資本比率が10%未満（2.6%）"
  ],
  "roa": 0.28,
  "leverage": 38.25,
  "insight_flags": [
   {
-   "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（88）のに質が低め（選定62）。安さの理由を確認"
+   "k": "lev_roe",
+   "t": "ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
+  },
+  {
+   "k": "ocf_neg",
+   "t": "営業キャッシュフローが2期連続マイナス"
+  },
+  {
+   "k": "low_equity",
+   "t": "自己資本比率が10%未満（2.6%）"
   }
  ],
- "kind": "fin",
- "_generated_at": "2027-01-01T02:40:42"
+ "kind": "gen",
+ "_generated_at": "2027-01-02T02:41:24"
 }

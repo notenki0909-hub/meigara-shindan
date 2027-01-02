@@ -1,62 +1,64 @@
 {
  "code": "KR",
- "name": "The Kroger Co.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:39:47",
- "gics_sector": "Consumer Staples",
- "industry": "Grocery Stores",
+ "name": "KR",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:40:29",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
  "price": 68.0999984741211,
  "price_date": "2026-12-31",
- "mcap": 39695192064,
- "sel_score": 73.1,
- "tim_score": 92.2,
- "sel_label": "選定スコア中位（一部に弱点）",
+ "mcap": null,
+ "sel_score": 67.8,
+ "tim_score": 92.8,
+ "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定・買い時とも中位水準。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定スコアが基準未達の水準。",
  "cov_sel": [
-  17,
+  15,
   17,
   "高"
  ],
  "cov_tim": [
-  7,
-  7,
-  "高"
+  3,
+  6,
+  "低"
  ],
  "groups": {
-  "業績": 41.7,
+  "業績": 42.4,
   "財務": 52.4,
   "キャッシュフロー": 103.3,
-  "配当の持続力": 105.8,
-  "配当利回りセオリー": 104.7,
-  "利回り水準とChowder": 95.5,
-  "株価バリュエーション": 103.6,
-  "金利スプレッド": 49.1
+  "配当の持続力": 87.6,
+  "配当利回りセオリー": 92.2,
+  "利回り水準とChowder": 93.8,
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
- "div_yield": 2.2907489500059546,
- "total_yield": 9.09006105724665,
+ "div_yield": 2.173274644877444,
+ "total_yield": null,
  "streak_up": 20,
  "streak_flat": 20,
- "payout_ni": 29.209998,
- "roe": 48.894,
- "chowder": 15.957493681555363,
+ "payout_ni": 95.48387096774194,
+ "roe": null,
+ "chowder": 15.840019376426852,
  "dgr5": 13.666744731549407,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 25.60763888888889,
  "interest_coverage": 2.8779342723004695,
- "per_vs_sector": 0.5828433755274262,
- "pbr_vs_sector": 1.0921022727272727,
- "per_band_pos": 1.0,
- "yield_band_pos": 0.7860807133944504,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
+ "yield_band_pos": 0.5222174515004766,
  "next_earn": "2027-03-04",
  "earn_disc_date": "2026-12-03",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "⚠ ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ ROEは高いがROAが低い（借入に頼って高く見えている可能性）",
+  "⚠ バリュートラップ注意：買い時が高い（93）のに質が低め（選定68）。安さの理由を確認"
  ],
  "roa": 2.03,
  "leverage": 8.43,
@@ -64,8 +66,12 @@
   {
    "k": "lev_roe",
    "t": "ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
+  },
+  {
+   "k": "trap",
+   "t": "バリュートラップ注意：買い時が高い（93）のに質が低め（選定68）。安さの理由を確認"
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:39:49"
+ "_generated_at": "2027-01-02T02:40:31"
 }

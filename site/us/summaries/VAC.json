@@ -1,71 +1,72 @@
 {
  "code": "VAC",
- "name": "Marriott Vacations Worldwide Corporation",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:55:01",
- "gics_sector": "Consumer Discretionary",
- "industry": "Resorts & Casinos",
+ "name": "VAC",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:55:31",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
  "price": 122.19000244140625,
  "price_date": "2026-12-31",
- "mcap": 4205652736,
- "sel_score": 62.4,
- "tim_score": 98.7,
+ "mcap": null,
+ "sel_score": 64.0,
+ "tim_score": 93.6,
  "sel_label": "選定スコア下位（質に不安）",
- "tim_label": "買い時スコア上位（割安水準）",
- "comment": "買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
+ "tim_label": "買い時スコア中位（妥当水準）",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定スコアが基準未達の水準。",
  "cov_sel": [
-  15,
+  12,
   17,
-  "高"
+  "中"
  ],
  "cov_tim": [
-  4,
+  3,
   6,
-  "中"
+  "低"
  ],
  "groups": {
   "業績": 89.2,
   "財務": 26.1,
   "キャッシュフロー": 60.0,
-  "配当の持続力": 71.4,
-  "配当利回りセオリー": 91.2,
-  "利回り水準とChowder": 101.2,
-  "株価バリュエーション": 110.0,
+  "配当の持続力": 76.7,
+  "配当利回りセオリー": 89.4,
+  "利回り水準とChowder": 100.2,
+  "株価バリュエーション": null,
   "金利スプレッド": null
  },
- "div_yield": 2.717079903154956,
- "total_yield": 4.167508738561304,
+ "div_yield": 2.643424122647744,
+ "total_yield": null,
  "streak_up": 5,
  "streak_flat": 5,
- "payout_ni": 69.15,
- "roe": -10.908,
- "chowder": 27.213181782407265,
+ "payout_ni": null,
+ "roe": null,
+ "chowder": 27.13952600190005,
  "dgr5": 24.496101879252308,
  "ocf_positive": 1,
  "fcf_positive": 0,
  "fcf_payout": null,
  "interest_coverage": -0.7692307692307693,
  "per_vs_sector": null,
- "pbr_vs_sector": 0.21573170652173915,
+ "pbr_vs_sector": null,
  "per_band_pos": null,
- "yield_band_pos": 0.5123832099376215,
+ "yield_band_pos": 0.4938666953648105,
  "next_earn": "2027-02-24",
  "earn_disc_date": "2026-11-04",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "⚠ バリュートラップ注意：買い時が高い（99）のに質が低め（選定62）。安さの理由を確認"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ バリュートラップ注意：買い時が高い（94）のに質が低め（選定64）。安さの理由を確認"
  ],
  "roa": -3.16,
  "leverage": 4.9,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（99）のに質が低め（選定62）。安さの理由を確認"
+   "t": "バリュートラップ注意：買い時が高い（94）のに質が低め（選定64）。安さの理由を確認"
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:55:03"
+ "_generated_at": "2027-01-02T02:55:33"
 }

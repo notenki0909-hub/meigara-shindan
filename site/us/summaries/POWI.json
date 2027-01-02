@@ -1,54 +1,54 @@
 {
  "code": "POWI",
- "name": "Power Integrations, Inc.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:47:57",
- "gics_sector": "Information Technology",
- "industry": "Semiconductors",
+ "name": "POWI",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:48:34",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
  "price": 44.720001220703125,
  "price_date": "2026-12-31",
- "mcap": 2499044864,
- "sel_score": 59.3,
- "tim_score": 96.6,
+ "mcap": null,
+ "sel_score": 57.5,
+ "tim_score": 99.9,
  "sel_label": "選定スコア下位（質に不安）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定スコアが基準未達の水準。",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "※データ不足（銘柄選定 と 買い時のカバレッジ低）。点数は目安、参考程度に。　買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
  "cov_sel": [
-  13,
+  11,
   17,
-  "中"
+  "低"
  ],
  "cov_tim": [
-  5,
+  3,
   6,
-  "中"
+  "低"
  ],
  "groups": {
-  "業績": 25.6,
+  "業績": 27.9,
   "財務": null,
   "キャッシュフロー": 101.8,
-  "配当の持続力": 69.6,
+  "配当の持続力": 63.0,
   "配当利回りセオリー": 110.0,
-  "利回り水準とChowder": 101.4,
-  "株価バリュエーション": 65.5,
+  "利回り水準とChowder": 84.0,
+  "株価バリュエーション": null,
   "金利スプレッド": null
  },
  "div_yield": 1.9230768705834986,
- "total_yield": 5.848496594460853,
+ "total_yield": null,
  "streak_up": 1,
  "streak_flat": 18,
- "payout_ni": 108.23001000000001,
- "roe": 6.534999599999999,
+ "payout_ni": 220.5128205128205,
+ "roe": null,
  "chowder": 11.677223739705225,
  "dgr5": 9.754146869121726,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 54.14246688551686,
  "interest_coverage": null,
- "per_vs_sector": 1.4440712755102039,
- "pbr_vs_sector": 0.26745580597014923,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-02-04",
@@ -56,21 +56,23 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "⚠ 配当性向が100%超（108%：純利益を上回る配当）",
-  "⚠ バリュートラップ注意：買い時が高い（97）のに質が低め（選定59）。安さの理由を確認"
+  "銘柄選定スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ 配当性向が100%超（221%：純利益を上回る配当）",
+  "⚠ バリュートラップ注意：買い時が高い（100）のに質が低め（選定58）。安さの理由を確認"
  ],
  "roa": 2.86,
  "leverage": 1.15,
  "insight_flags": [
   {
    "k": "payout",
-   "t": "配当性向が100%超（108%：純利益を上回る配当）"
+   "t": "配当性向が100%超（221%：純利益を上回る配当）"
   },
   {
    "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（97）のに質が低め（選定59）。安さの理由を確認"
+   "t": "バリュートラップ注意：買い時が高い（100）のに質が低め（選定58）。安さの理由を確認"
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:47:59"
+ "_generated_at": "2027-01-02T02:48:36"
 }

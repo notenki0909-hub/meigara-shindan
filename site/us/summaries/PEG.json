@@ -1,55 +1,55 @@
 {
  "code": "PEG",
- "name": "Public Service Enterprise Group Incorporated",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:46:38",
- "gics_sector": "Utilities",
- "industry": "Utilities - Regulated Electric",
+ "name": "PEG",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:47:16",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
  "price": 73.5999984741211,
  "price_date": "2026-12-31",
- "mcap": 36690735104,
- "sel_score": 89.1,
- "tim_score": 100.5,
- "sel_label": "選定スコア上位（質・持続力とも高水準）",
+ "mcap": null,
+ "sel_score": 79.9,
+ "tim_score": 100.0,
+ "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "選定・買い時とも上位水準。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  16,
+  15,
   17,
   "高"
  ],
  "cov_tim": [
-  7,
-  7,
-  "高"
+  3,
+  6,
+  "低"
  ],
  "groups": {
   "業績": 78.8,
-  "財務": 97.0,
+  "財務": 62.9,
   "キャッシュフロー": 73.3,
   "配当の持続力": 99.5,
   "配当利回りセオリー": 107.3,
-  "利回り水準とChowder": 104.2,
-  "株価バリュエーション": 96.9,
-  "金利スプレッド": 85.1
+  "利回り水準とChowder": 88.4,
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
  "div_yield": 3.641304423317794,
  "total_yield": null,
  "streak_up": 15,
  "streak_flat": 47,
- "payout_ni": 74.58,
- "roe": 10.276,
+ "payout_ni": 63.35697399527187,
+ "roe": null,
  "chowder": 9.250303199116097,
  "dgr5": 5.608998775798302,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 4838.461538461539,
  "interest_coverage": 3.470343392299688,
- "per_vs_sector": 0.9853535545023695,
- "pbr_vs_sector": 0.879633625,
- "per_band_pos": 0.5320781361615803,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
  "yield_band_pos": 0.891085416473633,
  "next_earn": "2027-02-25",
  "earn_disc_date": "2026-11-02",
@@ -60,6 +60,7 @@
   "gap": -13.866454350513813
  },
  "warnings": [
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
   "直近四半期の増収率が年次トレンドから大きく下振れ（年率+7.5%に対し直近四半期は-6.4%）、かつ営業利益/純利益も前年同期比マイナス（-27.3%）だったため、業績スコアを18%減点しています。年次決算にはまだ反映されていない直近の変化のため、最新の決算内容もあわせてご確認ください。",
   "⚠ FCF配当性向が100%超（4838%：フリーCFで配当を賄えていない）"
  ],
@@ -72,5 +73,5 @@
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:46:41"
+ "_generated_at": "2027-01-02T02:47:18"
 }

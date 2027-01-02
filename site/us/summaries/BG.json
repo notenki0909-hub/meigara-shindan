@@ -1,71 +1,72 @@
 {
  "code": "BG",
- "name": "Bunge Global SA",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:26:19",
- "gics_sector": "Consumer Staples",
- "industry": "Farm Products",
+ "name": "BG",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:27:17",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
- "price": 87.87999725341797,
- "price_date": "2026-12-30",
- "mcap": 17515696128,
- "sel_score": 66.6,
- "tim_score": 94.6,
+ "price": 91.16000366210938,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "sel_score": 67.4,
+ "tim_score": 99.2,
  "sel_label": "選定スコア下位（質に不安）",
- "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定スコアが基準未達の水準。",
+ "tim_label": "買い時スコア上位（割安水準）",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
  "cov_sel": [
-  16,
+  14,
   17,
-  "高"
+  "中"
  ],
  "cov_tim": [
-  7,
-  7,
-  "高"
+  3,
+  6,
+  "低"
  ],
  "groups": {
-  "業績": 45.2,
+  "業績": 46.2,
   "財務": 66.5,
   "キャッシュフロー": 60.0,
-  "配当の持続力": 90.1,
-  "配当利回りセオリー": 107.8,
-  "利回り水準とChowder": 91.7,
-  "株価バリュエーション": 90.0,
-  "金利スプレッド": 75.4
+  "配当の持続力": 91.7,
+  "配当利回りセオリー": 104.6,
+  "利回り水準とChowder": 90.6,
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
- "div_yield": 3.2771962790292264,
- "total_yield": 6.422946216533509,
+ "div_yield": 3.1373408129740543,
+ "total_yield": null,
  "streak_up": 6,
  "streak_flat": 25,
- "payout_ni": 48.8,
- "roe": 6.92,
- "chowder": 10.163592440661029,
+ "payout_ni": 57.77777777777777,
+ "roe": null,
+ "chowder": 10.023736974605857,
  "dgr5": 6.886396161631803,
  "ocf_positive": 1,
  "fcf_positive": 0,
  "fcf_payout": null,
  "interest_coverage": 2.805732484076433,
- "per_vs_sector": 0.6608957805907173,
- "pbr_vs_sector": 0.16285574242424242,
- "per_band_pos": 0.09935277369208612,
- "yield_band_pos": 0.9123733166914484,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
+ "yield_band_pos": 0.7851817674950946,
  "next_earn": "2027-02-03",
  "earn_disc_date": "2026-10-29",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "⚠ バリュートラップ注意：買い時が高い（95）のに質が低め（選定67）。安さの理由を確認"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ バリュートラップ注意：買い時が高い（99）のに質が低め（選定67）。安さの理由を確認"
  ],
  "roa": 1.83,
  "leverage": 2.8,
  "insight_flags": [
   {
    "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（95）のに質が低め（選定67）。安さの理由を確認"
+   "t": "バリュートラップ注意：買い時が高い（99）のに質が低め（選定67）。安さの理由を確認"
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:26:21"
+ "_generated_at": "2027-01-02T02:27:19"
 }

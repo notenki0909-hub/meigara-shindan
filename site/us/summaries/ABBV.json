@@ -1,49 +1,49 @@
 {
  "code": "ABBV",
- "name": "AbbVie Inc.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:22:13",
- "gics_sector": "Health Care",
- "industry": "Drug Manufacturers - General",
+ "name": "ABBV",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:23:19",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
- "price": 291.989990234375,
- "price_date": "2026-12-30",
- "mcap": 513987444736,
- "sel_score": 85.9,
- "tim_score": 53.0,
+ "price": 290.7799987792969,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "sel_score": 86.7,
+ "tim_score": 52.8,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア最下位（割高水準）",
- "comment": "選定は上位水準だが、買い時は最下位（割高水準）。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定は上位水準だが、買い時は最下位（割高水準）。",
  "cov_sel": [
-  16,
+  15,
   17,
   "高"
  ],
  "cov_tim": [
-  5,
+  3,
   6,
-  "中"
+  "低"
  ],
  "groups": {
   "業績": 74.1,
   "財務": 93.6,
   "キャッシュフロー": 100.5,
-  "配当の持続力": 82.6,
+  "配当の持続力": 85.4,
   "配当利回りセオリー": 40.0,
-  "利回り水準とChowder": 72.9,
-  "株価バリュエーション": 53.8,
+  "利回り水準とChowder": 73.0,
+  "株価バリュエーション": null,
   "金利スプレッド": null
  },
- "div_yield": 2.36994425543336,
- "total_yield": 2.5606103913549014,
+ "div_yield": 2.379806048920272,
+ "total_yield": null,
  "streak_up": 50,
  "streak_flat": 50,
  "royalty": {
   "kind": "王",
   "years": 50,
   "asof": "2026-12-05",
-  "age": 27,
+  "age": 28,
   "fresh": true,
   "floored": true,
   "raw_up": 13,
@@ -51,25 +51,26 @@
   "warn": null,
   "hist_years": 14
  },
- "payout_ni": 117.35,
+ "payout_ni": 291.9831223628692,
  "roe": null,
- "chowder": 8.25155760762129,
+ "chowder": 8.261419401108203,
  "dgr5": 5.881613352187931,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 65.42995060619667,
  "interest_coverage": 3.2803318354649154,
- "per_vs_sector": 2.1170422033898304,
+ "per_vs_sector": null,
  "pbr_vs_sector": null,
- "per_band_pos": 0.4751892175241922,
+ "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-02-03",
  "earn_disc_date": "2026-10-30",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
   "⚠ 債務超過（自己資本がマイナス）",
-  "⚠ 配当性向が100%超（117%：純利益を上回る配当）"
+  "⚠ 配当性向が100%超（292%：純利益を上回る配当）"
  ],
  "roa": 3.15,
  "leverage": null,
@@ -80,9 +81,9 @@
   },
   {
    "k": "payout",
-   "t": "配当性向が100%超（117%：純利益を上回る配当）"
+   "t": "配当性向が100%超（292%：純利益を上回る配当）"
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:22:15"
+ "_generated_at": "2027-01-02T02:23:21"
 }

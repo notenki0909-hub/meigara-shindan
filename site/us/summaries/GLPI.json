@@ -1,67 +1,77 @@
 {
  "code": "GLPI",
- "name": "Gaming and Leisure Properties, Inc.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:35:11",
- "gics_sector": "Real Estate",
- "industry": "REIT - Specialty",
- "is_simple": true,
- "is_reit": true,
+ "name": "GLPI",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:35:59",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
+ "is_reit": false,
  "price": 36.380001068115234,
  "price_date": "2026-12-31",
- "mcap": 10892042240,
- "sel_score": 85.3,
- "tim_score": 109.8,
- "sel_label": "選定スコア上位（質・持続力とも高水準）",
+ "mcap": null,
+ "sel_score": 77.7,
+ "tim_score": 110.0,
+ "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "選定・買い時とも上位水準。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  6,
-  6,
+  15,
+  17,
   "高"
  ],
  "cov_tim": [
-  7,
-  7,
-  "高"
+  3,
+  6,
+  "低"
  ],
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 92.8,
+  "業績": 103.8,
+  "財務": 61.9,
+  "キャッシュフロー": 84.1,
+  "配当の持続力": 64.2,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 110.0,
-  "株価バリュエーション": 109.1,
-  "金利スプレッド": 110.0,
-  "REIT品質": 82.1
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
- "div_yield": 9.015942561020736,
- "total_yield": 9.015942561020736,
+ "div_yield": 8.905992041983898,
+ "total_yield": null,
  "streak_up": 6,
  "streak_flat": 6,
- "payout_ni": 97.56,
- "roe": 18.691999,
- "chowder": 25.05517779155017,
+ "payout_ni": 109.83050847457625,
+ "roe": null,
+ "chowder": 24.945227272513335,
  "dgr5": 16.039235230529435,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 105.68478521747353,
  "interest_coverage": 3.280364607990243,
- "per_vs_sector": 0.2597532552693208,
- "pbr_vs_sector": 0.7119931333333334,
- "per_band_pos": 1.0,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-02-18",
  "earn_disc_date": "2026-10-29",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "REITは業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「REIT品質」スコア（FFO成長率・増収率・FFOの安定度・利払い余裕度）を銘柄選定に使用しています。NAV倍率・LTV・分配金の内訳等は本ツールでは評価できないため、あくまで参考程度にご利用ください。"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ FCF配当性向が100%超（106%：フリーCFで配当を賄えていない）",
+  "⚠ 配当性向が100%超（110%：純利益を上回る配当）"
  ],
  "roa": 6.39,
  "leverage": 2.79,
- "insight_flags": [],
- "kind": "fin",
- "_generated_at": "2027-01-01T02:35:13"
+ "insight_flags": [
+  {
+   "k": "fcf_payout",
+   "t": "FCF配当性向が100%超（106%：フリーCFで配当を賄えていない）"
+  },
+  {
+   "k": "payout",
+   "t": "配当性向が100%超（110%：純利益を上回る配当）"
+  }
+ ],
+ "kind": "gen",
+ "_generated_at": "2027-01-02T02:36:01"
 }

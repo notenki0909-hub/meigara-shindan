@@ -1,71 +1,72 @@
 {
  "code": "RHI",
- "name": "Robert Half Inc.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:49:09",
+ "name": "RHI",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:49:48",
  "gics_sector": "Industrials",
- "industry": "Staffing & Employment Services",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
  "price": 34.060001373291016,
  "price_date": "2026-12-31",
- "mcap": 3486052352,
- "sel_score": 72.9,
- "tim_score": 104.3,
+ "mcap": null,
+ "sel_score": 69.6,
+ "tim_score": 109.9,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  16,
+  14,
   17,
-  "高"
+  "中"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
   "業績": 29.0,
   "財務": 107.4,
   "キャッシュフロー": 91.4,
-  "配当の持続力": 73.6,
+  "配当の持続力": 62.4,
   "配当利回りセオリー": 109.8,
   "利回り水準とChowder": 110.0,
-  "株価バリュエーション": 86.8,
+  "株価バリュエーション": null,
   "金利スプレッド": null
  },
  "div_yield": 6.928948634308194,
- "total_yield": 9.570704715428572,
+ "total_yield": null,
  "streak_up": 0,
  "streak_flat": 22,
- "payout_ni": 193.44001,
- "roe": 9.758,
+ "payout_ni": 177.4436090225564,
+ "roe": null,
  "chowder": 16.126696900360546,
  "dgr5": 9.197748266052352,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 89.28450957610285,
  "interest_coverage": null,
- "per_vs_sector": 0.830893869047619,
- "pbr_vs_sector": 0.42299737313432834,
- "per_band_pos": 0.05641862429617326,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
  "yield_band_pos": 0.992637243371248,
  "next_earn": "2027-01-28",
  "earn_disc_date": "2026-10-22",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "⚠ 配当性向が100%超（193%：純利益を上回る配当）"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ 配当性向が100%超（177%：純利益を上回る配当）"
  ],
  "roa": 4.66,
  "leverage": 2.24,
  "insight_flags": [
   {
    "k": "payout",
-   "t": "配当性向が100%超（193%：純利益を上回る配当）"
+   "t": "配当性向が100%超（177%：純利益を上回る配当）"
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:49:12"
+ "_generated_at": "2027-01-02T02:49:50"
 }

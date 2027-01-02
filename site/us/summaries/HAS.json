@@ -1,54 +1,54 @@
 {
  "code": "HAS",
- "name": "Hasbro, Inc.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:35:44",
- "gics_sector": "Consumer Discretionary",
- "industry": "Leisure",
+ "name": "HAS",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:36:31",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
  "price": 105.58000183105469,
  "price_date": "2026-12-31",
- "mcap": 14766692352,
- "sel_score": 68.7,
- "tim_score": 51.1,
- "sel_label": "選定スコア中位（一部に弱点）",
+ "mcap": null,
+ "sel_score": 63.6,
+ "tim_score": 45.9,
+ "sel_label": "選定スコア下位（質に不安）",
  "tim_label": "買い時スコア最下位（割高水準）",
- "comment": "選定は中位、買い時は最下位（割高水準）。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定は下位、買い時は最下位水準。",
  "cov_sel": [
-  15,
+  13,
   17,
-  "高"
+  "中"
  ],
  "cov_tim": [
-  5,
+  3,
   6,
-  "中"
+  "低"
  ],
  "groups": {
   "業績": 63.2,
   "財務": 44.0,
   "キャッシュフロー": 101.5,
-  "配当の持続力": 79.6,
+  "配当の持続力": 62.7,
   "配当利回りセオリー": 40.0,
   "利回り水準とChowder": 55.4,
-  "株価バリュエーション": 67.0,
+  "株価バリュエーション": null,
   "金利スプレッド": null
  },
  "div_yield": 2.652017381549641,
  "total_yield": null,
  "streak_up": 0,
  "streak_flat": 25,
- "payout_ni": 41.730000000000004,
- "roe": 139.78101,
+ "payout_ni": null,
+ "roe": null,
  "chowder": 3.2334519259910803,
  "dgr5": 0.5814345444414393,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 56.48294718664556,
  "interest_coverage": 0.37576499388004897,
- "per_vs_sector": 0.5315785135135135,
- "pbr_vs_sector": 1.760136195652174,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "per_band_pos": null,
  "yield_band_pos": 0.0,
  "next_earn": "2027-02-09",
@@ -56,6 +56,7 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
   "⚠ 自己資本比率が10%未満（9.7%）"
  ],
  "roa": -5.81,
@@ -67,5 +68,5 @@
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:35:46"
+ "_generated_at": "2027-01-02T02:36:33"
 }

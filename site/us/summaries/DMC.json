@@ -1,71 +1,66 @@
 {
  "code": "DMC",
- "name": "Del Monte Corporation",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:30:45",
- "gics_sector": "Consumer Staples",
- "industry": "Farm Products",
+ "name": "DMC",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:31:40",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
- "price": 26.540000915527344,
- "price_date": "2026-12-30",
- "mcap": 1251770496,
- "sel_score": 86.4,
- "tim_score": 105.7,
+ "price": 26.549999237060547,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "sel_score": 87.4,
+ "tim_score": 110.0,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "選定・買い時とも上位水準。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも上位水準。",
  "cov_sel": [
-  17,
+  15,
   17,
   "高"
  ],
  "cov_tim": [
-  7,
-  7,
-  "高"
+  3,
+  6,
+  "低"
  ],
  "groups": {
-  "業績": 77.0,
+  "業績": 79.5,
   "財務": 105.4,
   "キャッシュフロー": 103.3,
-  "配当の持続力": 69.5,
+  "配当の持続力": 70.6,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 110.0,
-  "株価バリュエーション": 95.6,
-  "金利スプレッド": 102.1
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
- "div_yield": 4.521476859851706,
- "total_yield": 6.90210494584871,
+ "div_yield": 4.519774141179435,
+ "total_yield": null,
  "streak_up": 0,
  "streak_flat": 7,
- "payout_ni": 70.589995,
- "roe": 4.103,
- "chowder": 23.657266676560866,
+ "payout_ni": 63.1578947368421,
+ "roe": null,
+ "chowder": 23.655563957888596,
  "dgr5": 19.13578981670916,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 31.66023166023166,
  "interest_coverage": 12.6875,
- "per_vs_sector": 0.6589724050632911,
- "pbr_vs_sector": 0.0943128787878788,
- "per_band_pos": 0.2667728329871746,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-02-17",
  "earn_disc_date": "2026-10-28",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "⚠ バリュートラップ注意：PBR 0.62倍（1倍割れ）かつROE 4.5%（5%未満）"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。"
  ],
  "roa": 2.97,
  "leverage": 1.52,
- "insight_flags": [
-  {
-   "k": "trap",
-   "t": "バリュートラップ注意：PBR 0.62倍（1倍割れ）かつROE 4.5%（5%未満）"
-  }
- ],
+ "insight_flags": [],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:30:47"
+ "_generated_at": "2027-01-02T02:31:42"
 }

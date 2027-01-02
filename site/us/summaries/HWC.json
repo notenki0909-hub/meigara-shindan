@@ -1,67 +1,72 @@
 {
  "code": "HWC",
- "name": "Hancock Whitney Corporation",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:37:10",
- "gics_sector": "Financials",
- "industry": "Banks - Regional",
- "is_simple": true,
+ "name": "HWC",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:37:56",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
  "is_reit": false,
  "price": 50.209999084472656,
  "price_date": "2026-12-31",
- "mcap": 3992123392,
- "sel_score": 74.8,
- "tim_score": 104.5,
- "sel_label": "選定スコア中位（一部に弱点）",
+ "mcap": null,
+ "sel_score": 96.2,
+ "tim_score": 109.3,
+ "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも上位水準。",
  "cov_sel": [
-  6,
-  6,
-  "高"
+  12,
+  17,
+  "中"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 92.4,
+  "業績": 89.7,
+  "財務": 104.2,
+  "キャッシュフロー": 103.3,
+  "配当の持続力": 91.3,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 108.3,
-  "株価バリュエーション": 89.4,
-  "金利スプレッド": null,
-  "金融品質": 67.2
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
  "div_yield": 3.9832703375182814,
- "total_yield": 10.16729762722386,
+ "total_yield": null,
  "streak_up": 4,
  "streak_flat": 25,
- "payout_ni": 39.160000000000004,
- "roe": 9.4160005,
+ "payout_ni": 35.08771929824561,
+ "roe": null,
  "chowder": 17.098543346571233,
  "dgr5": 13.115273009052952,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 29.404578459750162,
  "interest_coverage": null,
- "per_vs_sector": 0.5827935838150289,
- "pbr_vs_sector": 0.37704396,
- "per_band_pos": 0.08261223372758829,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-01-19",
  "earn_disc_date": "2026-10-20",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
  ],
  "roa": 1.37,
  "leverage": 7.95,
- "insight_flags": [],
- "kind": "fin",
- "_generated_at": "2027-01-01T02:37:12"
+ "insight_flags": [
+  {
+   "k": "lev_roe",
+   "t": "ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
+  }
+ ],
+ "kind": "gen",
+ "_generated_at": "2027-01-02T02:37:58"
 }

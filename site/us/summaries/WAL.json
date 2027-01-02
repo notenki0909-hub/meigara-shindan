@@ -1,67 +1,83 @@
 {
  "code": "WAL",
- "name": "Western Alliance Bancorporation",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:55:54",
- "gics_sector": "Financials",
- "industry": "Banks - Regional",
- "is_simple": true,
+ "name": "WAL",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:56:23",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
  "is_reit": false,
  "price": 61.54999923706055,
  "price_date": "2026-12-31",
- "mcap": 6619707392,
- "sel_score": 83.5,
- "tim_score": 104.8,
+ "mcap": null,
+ "sel_score": 82.0,
+ "tim_score": 100.7,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
+ "comment": "※データ不足（銘柄選定 と 買い時のカバレッジ低）。点数は目安、参考程度に。　買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  6,
-  6,
-  "高"
+  11,
+  17,
+  "低"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 89.4,
-  "配当利回りセオリー": 110.0,
-  "利回り水準とChowder": 92.1,
-  "株価バリュエーション": 110.0,
-  "金利スプレッド": null,
-  "金融品質": 80.9
+  "業績": 92.0,
+  "財務": 104.3,
+  "キャッシュフロー": 20.0,
+  "配当の持続力": 83.6,
+  "配当利回りセオリー": 108.3,
+  "利回り水準とChowder": 88.6,
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
- "div_yield": 2.989439517152906,
- "total_yield": 4.018185894708804,
+ "div_yield": 2.794476070382064,
+ "total_yield": null,
  "streak_up": 6,
  "streak_flat": 7,
- "payout_ni": 18.63,
- "roe": 13.153,
- "chowder": 10.455032686379587,
+ "payout_ni": 19.56769055745165,
+ "roe": null,
+ "chowder": 10.260069239608745,
  "dgr5": 7.465593169226681,
  "ocf_positive": 0,
  "fcf_positive": 0,
  "fcf_payout": null,
  "interest_coverage": null,
- "per_vs_sector": 0.39443495375722537,
- "pbr_vs_sector": 0.35665136,
- "per_band_pos": 1.0,
- "yield_band_pos": 1.0,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
+ "yield_band_pos": 0.9338146671433257,
  "next_earn": "2027-01-26",
  "earn_disc_date": "2026-10-19",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
+  "銘柄選定スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ ROEは高いがROAが低い（借入に頼って高く見えている可能性）",
+  "⚠ 営業キャッシュフローが2期連続マイナス",
+  "⚠ 自己資本比率が10%未満（8.2%）"
  ],
  "roa": 1.04,
  "leverage": 12.12,
- "insight_flags": [],
- "kind": "fin",
- "_generated_at": "2027-01-01T02:55:56"
+ "insight_flags": [
+  {
+   "k": "lev_roe",
+   "t": "ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
+  },
+  {
+   "k": "ocf_neg",
+   "t": "営業キャッシュフローが2期連続マイナス"
+  },
+  {
+   "k": "low_equity",
+   "t": "自己資本比率が10%未満（8.2%）"
+  }
+ ],
+ "kind": "gen",
+ "_generated_at": "2027-01-02T02:56:25"
 }

@@ -1,67 +1,72 @@
 {
  "code": "PFBC",
- "name": "Preferred Bank",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:46:47",
- "gics_sector": "Financials",
- "industry": "Banks - Regional",
- "is_simple": true,
+ "name": "PFBC",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:47:25",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
  "is_reit": false,
  "price": 85.66000366210938,
  "price_date": "2026-12-31",
- "mcap": 1015376960,
- "sel_score": 91.1,
- "tim_score": 104.6,
+ "mcap": null,
+ "sel_score": 98.8,
+ "tim_score": 109.0,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "選定・買い時とも上位水準。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも上位水準。",
  "cov_sel": [
-  6,
-  6,
-  "高"
+  12,
+  17,
+  "中"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 95.4,
+  "業績": 100.9,
+  "財務": 105.8,
+  "キャッシュフロー": 103.3,
+  "配当の持続力": 88.2,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 107.5,
-  "株価バリュエーション": 91.0,
-  "金利スプレッド": null,
-  "金融品質": 89.3
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
  "div_yield": 3.735699116500832,
- "total_yield": 12.905003095980533,
+ "total_yield": null,
  "streak_up": 6,
  "streak_flat": 12,
- "payout_ni": 29.599999999999998,
- "roe": 16.894000000000002,
+ "payout_ni": 30.160226201696517,
+ "roe": null,
  "chowder": 21.05176674768493,
  "dgr5": 17.316067631184097,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 22.934778698451908,
  "interest_coverage": null,
- "per_vs_sector": 0.46492445086705203,
- "pbr_vs_sector": 0.5125352000000001,
- "per_band_pos": 0.13055218343031172,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-01-21",
  "earn_disc_date": "2026-10-23",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
  ],
  "roa": 1.76,
  "leverage": 9.63,
- "insight_flags": [],
- "kind": "fin",
- "_generated_at": "2027-01-01T02:46:49"
+ "insight_flags": [
+  {
+   "k": "lev_roe",
+   "t": "ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
+  }
+ ],
+ "kind": "gen",
+ "_generated_at": "2027-01-02T02:47:27"
 }

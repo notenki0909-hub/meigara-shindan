@@ -1,67 +1,77 @@
 {
  "code": "ZION",
- "name": "Zions Bancorporation, National Association",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:57:41",
- "gics_sector": "Financials",
- "industry": "Banks - Regional",
- "is_simple": true,
+ "name": "ZION",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:58:08",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
  "is_reit": false,
  "price": 55.2400016784668,
  "price_date": "2026-12-31",
- "mcap": 8006815744,
- "sel_score": 82.5,
- "tim_score": 92.1,
- "sel_label": "選定スコア中位（一部に弱点）",
+ "mcap": null,
+ "sel_score": 94.3,
+ "tim_score": 82.6,
+ "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定・買い時とも中位水準。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定は上位水準、買い時は中位（妥当水準）。",
  "cov_sel": [
-  6,
-  6,
-  "高"
+  12,
+  17,
+  "中"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 90.9,
-  "配当利回りセオリー": 87.1,
-  "利回り水準とChowder": 85.2,
-  "株価バリュエーション": 110.0,
-  "金利スプレッド": null,
-  "金融品質": 78.9
+  "業績": 92.8,
+  "財務": 102.1,
+  "キャッシュフロー": 103.3,
+  "配当の持続力": 84.1,
+  "配当利回りセオリー": 81.6,
+  "利回り水準とChowder": 84.3,
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
- "div_yield": 3.4757421101752763,
- "total_yield": 3.9878058482564707,
+ "div_yield": 3.367125169232299,
+ "total_yield": null,
  "streak_up": 3,
  "streak_flat": 17,
- "payout_ni": 22.45,
- "roe": 16.660999,
- "chowder": 8.727677491601908,
+ "payout_ni": 30.948419301164726,
+ "roe": null,
+ "chowder": 8.61906055065893,
  "dgr5": 5.251935381426631,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 28.04621848739496,
  "interest_coverage": null,
- "per_vs_sector": 0.391786965317919,
- "pbr_vs_sector": 0.42040376,
- "per_band_pos": 1.0,
- "yield_band_pos": 0.4705617802801185,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
+ "yield_band_pos": 0.4158678495186189,
  "next_earn": "2027-01-19",
  "earn_disc_date": "2026-10-19",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ ROEは高いがROAが低い（借入に頼って高く見えている可能性）",
+  "⚠ 自己資本比率が10%未満（8.1%）"
  ],
  "roa": 1.01,
  "leverage": 12.39,
- "insight_flags": [],
- "kind": "fin",
- "_generated_at": "2027-01-01T02:57:43"
+ "insight_flags": [
+  {
+   "k": "lev_roe",
+   "t": "ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
+  },
+  {
+   "k": "low_equity",
+   "t": "自己資本比率が10%未満（8.1%）"
+  }
+ ],
+ "kind": "gen",
+ "_generated_at": "2027-01-02T02:58:10"
 }

@@ -1,46 +1,46 @@
 {
  "code": "PRGO",
- "name": "Perrigo Company plc",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:48:05",
- "gics_sector": "Health Care",
- "industry": "Drug Manufacturers - Specialty & Generic",
+ "name": "PRGO",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:48:43",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
  "price": 15.850000381469727,
  "price_date": "2026-12-31",
- "mcap": 2200009728,
- "sel_score": 65.8,
- "tim_score": 104.8,
- "sel_label": "選定スコア下位（質に不安）",
+ "mcap": null,
+ "sel_score": 71.9,
+ "tim_score": 103.1,
+ "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　買い時は上位（割安水準）だが、選定は中位（一部に弱点）。",
  "cov_sel": [
-  15,
+  13,
   17,
-  "高"
+  "中"
  ],
  "cov_tim": [
-  4,
+  3,
   6,
-  "中"
+  "低"
  ],
  "groups": {
   "業績": 86.3,
   "財務": 52.0,
   "キャッシュフロー": 82.3,
-  "配当の持続力": 50.7,
+  "配当の持続力": 71.2,
   "配当利回りセオリー": 104.4,
   "利回り水準とChowder": 100.9,
-  "株価バリュエーション": 110.0,
+  "株価バリュエーション": null,
   "金利スプレッド": null
  },
  "div_yield": 7.318611811241081,
  "total_yield": null,
  "streak_up": 0,
  "streak_flat": 24,
- "payout_ni": 1348.75,
- "roe": -50.246,
+ "payout_ni": null,
+ "roe": null,
  "chowder": 11.175989119666939,
  "dgr5": 3.857377308425858,
  "ocf_positive": 1,
@@ -48,7 +48,7 @@
  "fcf_payout": 109.78635423845624,
  "interest_coverage": -6.987076923076923,
  "per_vs_sector": null,
- "pbr_vs_sector": 0.17336349038461538,
+ "pbr_vs_sector": null,
  "per_band_pos": null,
  "yield_band_pos": 0.7773773892217666,
  "next_earn": "2027-02-25",
@@ -56,10 +56,9 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
   "⚠ 純損失が3期連続",
-  "⚠ FCF配当性向が100%超（110%：フリーCFで配当を賄えていない）",
-  "⚠ 配当性向が100%超（1349%：純利益を上回る配当）",
-  "⚠ バリュートラップ注意：買い時が高い（105）のに質が低め（選定66）。安さの理由を確認"
+  "⚠ FCF配当性向が100%超（110%：フリーCFで配当を賄えていない）"
  ],
  "roa": -16.7,
  "leverage": 2.91,
@@ -71,16 +70,8 @@
   {
    "k": "fcf_payout",
    "t": "FCF配当性向が100%超（110%：フリーCFで配当を賄えていない）"
-  },
-  {
-   "k": "payout",
-   "t": "配当性向が100%超（1349%：純利益を上回る配当）"
-  },
-  {
-   "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（105）のに質が低め（選定66）。安さの理由を確認"
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:48:07"
+ "_generated_at": "2027-01-02T02:48:45"
 }

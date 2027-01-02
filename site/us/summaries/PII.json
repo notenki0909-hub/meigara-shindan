@@ -1,46 +1,46 @@
 {
  "code": "PII",
- "name": "Polaris Inc.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:47:11",
- "gics_sector": "Consumer Discretionary",
- "industry": "Recreational Vehicles",
+ "name": "PII",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:47:50",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
  "price": 56.88999938964844,
  "price_date": "2026-12-31",
- "mcap": 3238518272,
- "sel_score": 63.1,
- "tim_score": 98.5,
- "sel_label": "選定スコア下位（質に不安）",
- "tim_label": "買い時スコア上位（割安水準）",
- "comment": "買い時は上位（割安水準）だが、選定は下位（質に不安）。低評価には理由があることが多い（バリュートラップの可能性）。",
+ "mcap": null,
+ "sel_score": 70.4,
+ "tim_score": 94.8,
+ "sel_label": "選定スコア中位（一部に弱点）",
+ "tim_label": "買い時スコア中位（妥当水準）",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも中位水準。",
  "cov_sel": [
-  16,
+  13,
   17,
-  "高"
+  "中"
  ],
  "cov_tim": [
-  4,
+  3,
   6,
-  "中"
+  "低"
  ],
  "groups": {
   "業績": 34.7,
   "財務": 60.0,
   "キャッシュフロー": 103.3,
-  "配当の持続力": 72.3,
+  "配当の持続力": 96.5,
   "配当利回りセオリー": 106.2,
   "利回り水準とChowder": 76.6,
-  "株価バリュエーション": 110.0,
+  "株価バリュエーション": null,
   "金利スプレッド": null
  },
  "div_yield": 4.7811566693300485,
- "total_yield": 4.855264634715028,
+ "total_yield": null,
  "streak_up": 31,
  "streak_flat": 31,
- "payout_ni": 368.06,
- "roe": -20.501,
+ "payout_ni": null,
+ "roe": null,
  "chowder": 6.320341532405386,
  "dgr5": 1.539184863075338,
  "ocf_positive": 1,
@@ -48,7 +48,7 @@
  "fcf_payout": 26.930657588245833,
  "interest_coverage": -3.054033485540335,
  "per_vs_sector": null,
- "pbr_vs_sector": 0.4166349347826087,
+ "pbr_vs_sector": null,
  "per_band_pos": null,
  "yield_band_pos": 0.8497891788936363,
  "next_earn": "2027-01-25",
@@ -56,21 +56,11 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "⚠ 配当性向が100%超（368%：純利益を上回る配当）",
-  "⚠ バリュートラップ注意：買い時が高い（98）のに質が低め（選定63）。安さの理由を確認"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。"
  ],
  "roa": -9.51,
  "leverage": 5.91,
- "insight_flags": [
-  {
-   "k": "payout",
-   "t": "配当性向が100%超（368%：純利益を上回る配当）"
-  },
-  {
-   "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（98）のに質が低め（選定63）。安さの理由を確認"
-  }
- ],
+ "insight_flags": [],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:47:14"
+ "_generated_at": "2027-01-02T02:47:52"
 }

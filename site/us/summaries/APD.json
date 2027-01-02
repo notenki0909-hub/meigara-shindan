@@ -1,41 +1,41 @@
 {
  "code": "APD",
- "name": "Air Products and Chemicals, Inc.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:24:24",
- "gics_sector": "Materials",
- "industry": "Specialty Chemicals",
+ "name": "APD",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:25:26",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
- "price": 293.5899963378906,
- "price_date": "2026-12-30",
- "mcap": 64376434688,
- "sel_score": 80.4,
- "tim_score": 77.7,
- "sel_label": "選定スコア中位（一部に弱点）",
- "tim_label": "買い時スコア下位（やや割高水準）",
- "comment": "選定は中位、買い時は下位（やや割高水準）。",
+ "price": 289.0799865722656,
+ "price_date": "2026-12-31",
+ "mcap": null,
+ "sel_score": 88.8,
+ "tim_score": 91.5,
+ "sel_label": "選定スコア上位（質・持続力とも高水準）",
+ "tim_label": "買い時スコア中位（妥当水準）",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定は上位水準、買い時は中位（妥当水準）。",
  "cov_sel": [
-  14,
+  12,
   17,
   "中"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": 94.4,
+  "業績": 91.6,
   "財務": 78.4,
   "キャッシュフロー": 73.3,
-  "配当の持続力": 72.7,
-  "配当利回りセオリー": 107.2,
-  "利回り水準とChowder": 66.6,
-  "株価バリュエーション": 34.9,
+  "配当の持続力": 103.4,
+  "配当利回りセオリー": 108.5,
+  "利回り水準とChowder": 64.6,
+  "株価バリュエーション": null,
   "金利スプレッド": null
  },
- "div_yield": 2.4660240779006437,
+ "div_yield": 2.49757864098804,
  "total_yield": null,
  "streak_up": 43,
  "streak_flat": 43,
@@ -43,7 +43,7 @@
   "kind": "貴族",
   "years": 25,
   "asof": "2026-12-05",
-  "age": 27,
+  "age": 28,
   "fresh": true,
   "floored": false,
   "raw_up": 43,
@@ -51,25 +51,25 @@
   "warn": null,
   "hist_years": 44
  },
- "payout_ni": 302.09000000000003,
- "roe": 3.1910000000000003,
- "chowder": 6.7419199855897975,
- "dgr5": 4.275895907689153,
+ "payout_ni": null,
+ "roe": null,
+ "chowder": 6.26886239862333,
+ "dgr5": 3.771283757635291,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 336.2206375838926,
  "interest_coverage": 3.50453720508167,
- "per_vs_sector": 4.78078909090909,
- "pbr_vs_sector": 1.55441,
- "per_band_pos": 0.0,
- "yield_band_pos": 0.8865834778468545,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
+ "yield_band_pos": 0.9407500751357786,
  "next_earn": "2027-01-29",
  "earn_disc_date": "2026-11-05",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "⚠ FCF配当性向が100%超（336%：フリーCFで配当を賄えていない）",
-  "⚠ 配当性向が100%超（302%：純利益を上回る配当）"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ FCF配当性向が100%超（336%：フリーCFで配当を賄えていない）"
  ],
  "roa": 1.29,
  "leverage": 2.89,
@@ -77,12 +77,8 @@
   {
    "k": "fcf_payout",
    "t": "FCF配当性向が100%超（336%：フリーCFで配当を賄えていない）"
-  },
-  {
-   "k": "payout",
-   "t": "配当性向が100%超（302%：純利益を上回る配当）"
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:24:26"
+ "_generated_at": "2027-01-02T02:25:28"
 }

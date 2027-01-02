@@ -1,67 +1,72 @@
 {
  "code": "LKFN",
- "name": "Lakeland Financial Corporation",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:40:28",
- "gics_sector": "Financials",
- "industry": "Banks - Regional",
- "is_simple": true,
+ "name": "LKFN",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:41:09",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
  "is_reit": false,
  "price": 50.59000015258789,
  "price_date": "2026-12-31",
- "mcap": 1249631232,
- "sel_score": 88.3,
- "tim_score": 108.3,
+ "mcap": null,
+ "sel_score": 97.9,
+ "tim_score": 108.0,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア上位（割安水準）",
- "comment": "選定・買い時とも上位水準。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも上位水準。",
  "cov_sel": [
-  6,
-  6,
-  "高"
+  12,
+  17,
+  "中"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 98.9,
+  "業績": 91.8,
+  "財務": 105.6,
+  "キャッシュフロー": 102.3,
+  "配当の持続力": 94.4,
   "配当利回りセオリー": 110.0,
   "利回り水準とChowder": 104.9,
-  "株価バリュエーション": 109.3,
-  "金利スプレッド": null,
-  "金融品質": 83.8
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
  "div_yield": 4.111484470698503,
- "total_yield": 5.743245863806834,
+ "total_yield": null,
  "streak_up": 6,
  "streak_flat": 29,
- "payout_ni": 46.089999999999996,
- "roe": 15.366,
+ "payout_ni": 51.74129353233832,
+ "roe": null,
  "chowder": 12.980647795776115,
  "dgr5": 8.869163325077611,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 49.56199103744037,
  "interest_coverage": null,
- "per_vs_sector": 0.654200809248555,
- "pbr_vs_sector": 0.68612892,
- "per_band_pos": 1.0,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
  "yield_band_pos": 1.0,
  "next_earn": "2027-01-25",
  "earn_disc_date": "2026-10-26",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
  ],
  "roa": 1.48,
  "leverage": 9.17,
- "insight_flags": [],
- "kind": "fin",
- "_generated_at": "2027-01-01T02:40:29"
+ "insight_flags": [
+  {
+   "k": "lev_roe",
+   "t": "ROEは高いがROAが低い（借入に頼って高く見えている可能性）"
+  }
+ ],
+ "kind": "gen",
+ "_generated_at": "2027-01-02T02:41:11"
 }

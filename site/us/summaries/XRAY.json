@@ -1,56 +1,56 @@
 {
  "code": "XRAY",
- "name": "DENTSPLY SIRONA Inc.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:57:29",
- "gics_sector": "Health Care",
- "industry": "Medical Instruments & Supplies",
+ "name": "XRAY",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:57:56",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
  "price": 7.510000228881836,
  "price_date": "2026-12-31",
- "mcap": 1488134144,
- "sel_score": 60.8,
- "tim_score": 59.8,
+ "mcap": null,
+ "sel_score": 65.6,
+ "tim_score": null,
  "sel_label": "選定スコア下位（質に不安）",
- "tim_label": "買い時スコア最下位（割高水準）",
- "comment": "選定は下位、買い時は最下位水準。",
+ "tim_label": "判定不可（PER・PBR・利回り履歴が不足）",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定スコアが基準未達の水準。",
  "cov_sel": [
-  16,
+  13,
   17,
-  "高"
+  "中"
  ],
  "cov_tim": [
-  4,
+  0,
   6,
-  "中"
+  "低"
  ],
  "groups": {
   "業績": 68.7,
   "財務": 41.6,
   "キャッシュフロー": 76.4,
-  "配当の持続力": 62.8,
-  "配当利回りセオリー": 40.0,
-  "利回り水準とChowder": 49.3,
-  "株価バリュエーション": 110.0,
+  "配当の持続力": 79.0,
+  "配当利回りセオリー": null,
+  "利回り水準とChowder": null,
+  "株価バリュエーション": null,
   "金利スプレッド": null
  },
- "div_yield": 0.0,
- "total_yield": 0.0,
+ "div_yield": null,
+ "total_yield": null,
  "streak_up": 0,
  "streak_flat": 31,
- "payout_ni": 29.56,
- "roe": -8.616000399999999,
- "chowder": 9.856054330611762,
+ "payout_ni": null,
+ "roe": null,
+ "chowder": null,
  "dgr5": 9.856054330611762,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 123.07692307692308,
  "interest_coverage": -4.5227272727272725,
  "per_vs_sector": null,
- "pbr_vs_sector": 0.2112375,
+ "pbr_vs_sector": null,
  "per_band_pos": null,
- "yield_band_pos": 0.0,
+ "yield_band_pos": null,
  "next_earn": "2027-02-25",
  "earn_disc_date": "2026-11-05",
  "quarter_decel_factor": 0.9915693133200084,
@@ -60,6 +60,7 @@
   "gap": -5.421534333999578
  },
  "warnings": [
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
   "直近四半期の増収率が年次トレンドから大きく下振れ（年率-2.1%に対し直近四半期は-7.5%）、かつ営業利益/純利益も前年同期比マイナス（-19.6%）だったため、業績スコアを1%減点しています。年次決算にはまだ反映されていない直近の変化のため、最新の決算内容もあわせてご確認ください。",
   "⚠ 純損失が3期連続",
   "⚠ FCF配当性向が100%超（123%：フリーCFで配当を賄えていない）"
@@ -77,5 +78,5 @@
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:57:31"
+ "_generated_at": "2027-01-02T02:57:58"
 }

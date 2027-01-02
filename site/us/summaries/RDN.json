@@ -1,67 +1,72 @@
 {
  "code": "RDN",
- "name": "Radian Group Inc.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:48:46",
- "gics_sector": "Financials",
- "industry": "Insurance - Specialty",
- "is_simple": true,
+ "name": "RDN",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:49:24",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
  "is_reit": false,
  "price": 36.63999938964844,
  "price_date": "2026-12-31",
- "mcap": 4632668160,
- "sel_score": 76.2,
- "tim_score": 81.2,
+ "mcap": null,
+ "sel_score": 84.6,
+ "tim_score": 79.5,
  "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア下位（やや割高水準）",
- "comment": "選定は中位、買い時は下位（やや割高水準）。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定は中位、買い時は下位（やや割高水準）。",
  "cov_sel": [
-  6,
-  6,
+  15,
+  17,
   "高"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 89.3,
+  "業績": 94.5,
+  "財務": 83.5,
+  "キャッシュフロー": 75.2,
+  "配当の持続力": 81.2,
   "配当利回りセオリー": 65.2,
   "利回り水準とChowder": 102.1,
-  "株価バリュエーション": 86.7,
-  "金利スプレッド": null,
-  "金融品質": 70.6
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
  "div_yield": 2.783842841133265,
- "total_yield": 12.106958270147718,
+ "total_yield": null,
  "streak_up": 0,
  "streak_flat": 18,
- "payout_ni": 24.229999,
- "roe": 12.442,
+ "payout_ni": 24.401913875598087,
+ "roe": null,
  "chowder": 16.138856576394932,
  "dgr5": 13.355013735261668,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 125.90354153697172,
  "interest_coverage": 12.673989701521165,
- "per_vs_sector": 0.5030686705202312,
- "pbr_vs_sector": 0.40957996,
- "per_band_pos": 0.0,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
  "yield_band_pos": 0.2515351807916025,
  "next_earn": "2027-02-17",
  "earn_disc_date": "2026-11-04",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ FCF配当性向が100%超（126%：フリーCFで配当を賄えていない）"
  ],
  "roa": 7.17,
  "leverage": 1.7,
- "insight_flags": [],
- "kind": "fin",
- "_generated_at": "2027-01-01T02:48:48"
+ "insight_flags": [
+  {
+   "k": "fcf_payout",
+   "t": "FCF配当性向が100%超（126%：フリーCFで配当を賄えていない）"
+  }
+ ],
+ "kind": "gen",
+ "_generated_at": "2027-01-02T02:49:26"
 }

@@ -1,55 +1,54 @@
 {
  "code": "SUI",
- "name": "Sun Communities, Inc.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:52:18",
- "gics_sector": "Real Estate",
- "industry": "REIT - Residential",
- "is_simple": true,
- "is_reit": true,
+ "name": "SUI",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:52:52",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
+ "is_reit": false,
  "price": 119.38999938964844,
  "price_date": "2026-12-31",
- "mcap": 14816034816,
- "sel_score": 71.4,
- "tim_score": 90.0,
- "sel_label": "選定スコア中位（一部に弱点）",
+ "mcap": null,
+ "sel_score": 88.4,
+ "tim_score": 88.0,
+ "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定・買い時とも中位水準。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定は上位水準、買い時は中位（妥当水準）。",
  "cov_sel": [
-  6,
-  6,
+  15,
+  17,
   "高"
  ],
  "cov_tim": [
+  3,
   6,
-  7,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 86.3,
+  "業績": 90.8,
+  "財務": 81.2,
+  "キャッシュフロー": 77.4,
+  "配当の持続力": 98.3,
   "配当利回りセオリー": 82.1,
-  "利回り水準とChowder": 107.5,
-  "株価バリュエーション": 85.8,
-  "金利スプレッド": 88.1,
-  "REIT品質": 65.0
+  "利回り水準とChowder": 97.4,
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
  "div_yield": 3.7524080935613386,
- "total_yield": 7.472701727082995,
+ "total_yield": null,
  "streak_up": 10,
  "streak_flat": 33,
- "payout_ni": 179.59,
- "roe": 4.889,
+ "payout_ni": 41.32841328413285,
+ "roe": null,
  "chowder": 10.982872349173052,
  "dgr5": 7.230464255611713,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 120.84008331404767,
  "interest_coverage": 0.7800904977375566,
- "per_vs_sector": 1.1412320843091335,
- "pbr_vs_sector": 0.9138994333333333,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
  "per_band_pos": null,
  "yield_band_pos": 0.42058266066566374,
  "next_earn": "2027-02-23",
@@ -57,17 +56,17 @@
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "REITは業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「REIT品質」スコア（FFO成長率・増収率・FFOの安定度・利払い余裕度）を銘柄選定に使用しています。NAV倍率・LTV・分配金の内訳等は本ツールでは評価できないため、あくまで参考程度にご利用ください。",
-  "⚠ 配当性向が100%超（180%：純利益を上回る配当）"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ FCF配当性向が100%超（121%：フリーCFで配当を賄えていない）"
  ],
  "roa": 10.87,
  "leverage": 1.8,
  "insight_flags": [
   {
-   "k": "payout",
-   "t": "配当性向が100%超（180%：純利益を上回る配当）"
+   "k": "fcf_payout",
+   "t": "FCF配当性向が100%超（121%：フリーCFで配当を賄えていない）"
   }
  ],
- "kind": "fin",
- "_generated_at": "2027-01-01T02:52:20"
+ "kind": "gen",
+ "_generated_at": "2027-01-02T02:52:54"
 }

@@ -1,73 +1,72 @@
 {
  "code": "JXN",
- "name": "Jackson Financial Inc.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:38:46",
- "gics_sector": "Financials",
- "industry": "Insurance - Life",
- "is_simple": true,
+ "name": "JXN",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:39:28",
+ "gics_sector": "Industrials",
+ "industry": "",
+ "is_simple": false,
  "is_reit": false,
  "price": 112.4000015258789,
  "price_date": "2026-12-31",
- "mcap": 7425051648,
- "sel_score": 54.6,
- "tim_score": 86.2,
- "sel_label": "選定スコア基準未達",
+ "mcap": null,
+ "sel_score": 68.2,
+ "tim_score": 86.1,
+ "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定スコアが基準を大きく下回る水準。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも中位水準。",
  "cov_sel": [
-  6,
-  6,
-  "高"
+  12,
+  17,
+  "中"
  ],
  "cov_tim": [
+  3,
   6,
-  6,
-  "高"
+  "低"
  ],
  "groups": {
-  "業績": null,
-  "財務": null,
-  "キャッシュフロー": null,
-  "配当の持続力": 86.6,
+  "業績": 24.3,
+  "財務": 84.9,
+  "キャッシュフロー": 103.3,
+  "配当の持続力": 76.7,
   "配当利回りセオリー": 73.7,
   "利回り水準とChowder": 105.7,
-  "株価バリュエーション": 86.7,
-  "金利スプレッド": null,
-  "金融品質": 40.9
+  "株価バリュエーション": null,
+  "金利スプレッド": null
  },
  "div_yield": 3.202846931608928,
- "total_yield": 12.212885268247309,
+ "total_yield": null,
  "streak_up": 5,
  "streak_flat": 5,
- "payout_ni": 28.74,
- "roe": 9.474,
+ "payout_ni": null,
+ "roe": null,
  "chowder": 51.61398632181482,
  "dgr5": 48.41113939020589,
  "ocf_positive": 1,
  "fcf_positive": 1,
  "fcf_payout": 4.637026745397708,
  "interest_coverage": -0.14,
- "per_vs_sector": 0.533424450867052,
- "pbr_vs_sector": 0.37588204,
- "per_band_pos": 0.0,
+ "per_vs_sector": null,
+ "pbr_vs_sector": null,
+ "per_band_pos": null,
  "yield_band_pos": 0.3372578870838256,
  "next_earn": "2027-02-17",
  "earn_disc_date": "2026-11-03",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
-  "銀行・保険・証券は業績・財務・CFの指標が構造的に別基準のため参考表示のみです。代わりに「金融品質」スコア（ROE・増収率・EPS成長率・利益の安定度）を銘柄選定に使用しています。",
-  "⚠ バリュートラップ注意：買い時が高い（86）のに質が低め（選定55）。安さの理由を確認"
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
+  "⚠ 自己資本比率が10%未満（2.8%）"
  ],
  "roa": 0.01,
  "leverage": 35.43,
  "insight_flags": [
   {
-   "k": "trap",
-   "t": "バリュートラップ注意：買い時が高い（86）のに質が低め（選定55）。安さの理由を確認"
+   "k": "low_equity",
+   "t": "自己資本比率が10%未満（2.8%）"
   }
  ],
- "kind": "fin",
- "_generated_at": "2027-01-01T02:38:48"
+ "kind": "gen",
+ "_generated_at": "2027-01-02T02:39:30"
 }

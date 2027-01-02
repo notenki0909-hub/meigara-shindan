@@ -1,45 +1,45 @@
 {
  "code": "YUM",
- "name": "Yum! Brands, Inc.",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:57:37",
- "gics_sector": "Consumer Discretionary",
- "industry": "Restaurants",
+ "name": "YUM",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:58:04",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
  "price": 163.77999877929688,
  "price_date": "2026-12-31",
- "mcap": 43935404032,
- "sel_score": 94.3,
- "tim_score": 92.4,
+ "mcap": null,
+ "sel_score": 94.7,
+ "tim_score": 86.7,
  "sel_label": "選定スコア上位（質・持続力とも高水準）",
  "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定は上位水準、買い時は中位（妥当水準）。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定は上位水準、買い時は中位（妥当水準）。",
  "cov_sel": [
-  16,
+  15,
   17,
   "高"
  ],
  "cov_tim": [
-  5,
+  3,
   6,
-  "中"
+  "低"
  ],
  "groups": {
   "業績": 105.5,
   "財務": 86.2,
   "キャッシュフロー": 102.4,
-  "配当の持続力": 87.1,
+  "配当の持続力": 88.4,
   "配当利回りセオリー": 93.6,
   "利回り水準とChowder": 75.8,
-  "株価バリュエーション": 110.0,
+  "株価バリュエーション": null,
   "金利スプレッド": null
  },
  "div_yield": 1.8317254990596716,
- "total_yield": 3.0881154473527506,
+ "total_yield": null,
  "streak_up": 9,
  "streak_flat": 9,
- "payout_ni": 23.830000000000002,
+ "payout_ni": 53.66726296958855,
  "roe": null,
  "chowder": 10.278902618829527,
  "dgr5": 8.447177119769854,
@@ -47,15 +47,16 @@
  "fcf_positive": 1,
  "fcf_payout": 48.13910921293471,
  "interest_coverage": 5.145708582834331,
- "per_vs_sector": 0.44549983108108104,
+ "per_vs_sector": null,
  "pbr_vs_sector": null,
- "per_band_pos": 1.0,
+ "per_band_pos": null,
  "yield_band_pos": 0.5359850774266516,
  "next_earn": "2027-02-03",
  "earn_disc_date": "2026-11-03",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
   "⚠ 債務超過（自己資本がマイナス）"
  ],
  "roa": 19.02,
@@ -67,5 +68,5 @@
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:57:39"
+ "_generated_at": "2027-01-02T02:58:06"
 }

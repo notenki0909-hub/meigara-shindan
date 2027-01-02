@@ -1,45 +1,45 @@
 {
  "code": "WINA",
- "name": "Winmark Corporation",
- "asof": "2027-01-01",
- "data_fetched_at": "2027-01-01T02:56:26",
- "gics_sector": "Consumer Discretionary",
- "industry": "Specialty Retail",
+ "name": "WINA",
+ "asof": "2027-01-02",
+ "data_fetched_at": "2027-01-02T02:56:55",
+ "gics_sector": "Industrials",
+ "industry": "",
  "is_simple": false,
  "is_reit": false,
  "price": 231.22999572753906,
  "price_date": "2026-12-31",
- "mcap": 822992640,
- "sel_score": 86.1,
- "tim_score": 89.3,
- "sel_label": "選定スコア上位（質・持続力とも高水準）",
+ "mcap": null,
+ "sel_score": 81.5,
+ "tim_score": 82.9,
+ "sel_label": "選定スコア中位（一部に弱点）",
  "tim_label": "買い時スコア中位（妥当水準）",
- "comment": "選定は上位水準、買い時は中位（妥当水準）。",
+ "comment": "※データ不足（買い時のカバレッジ低）。点数は目安、参考程度に。　選定・買い時とも中位水準。",
  "cov_sel": [
-  16,
+  15,
   17,
   "高"
  ],
  "cov_tim": [
-  5,
+  3,
   6,
-  "中"
+  "低"
  ],
  "groups": {
   "業績": 99.6,
   "財務": 108.8,
   "キャッシュフロー": 82.3,
-  "配当の持続力": 55.1,
+  "配当の持続力": 39.7,
   "配当利回りセオリー": 96.4,
   "利回り水準とChowder": 61.6,
-  "株価バリュエーション": 108.9,
+  "株価バリュエーション": null,
   "金利スプレッド": null
  },
  "div_yield": 3.4684081426226627,
- "total_yield": 3.7622989847084436,
+ "total_yield": null,
  "streak_up": 0,
  "streak_flat": 0,
- "payout_ni": 35.36,
+ "payout_ni": 68.37169650468883,
  "roe": null,
  "chowder": 0.9733427088927922,
  "dgr5": -2.4950654337298706,
@@ -47,15 +47,16 @@
  "fcf_positive": 1,
  "fcf_payout": 109.86075227326108,
  "interest_coverage": 22.716364230832106,
- "per_vs_sector": 0.6974843243243243,
+ "per_vs_sector": null,
  "pbr_vs_sector": null,
- "per_band_pos": 0.9137322475683999,
+ "per_band_pos": null,
  "yield_band_pos": 0.5641067569355238,
  "next_earn": "2027-02-17",
  "earn_disc_date": "2026-10-14",
  "quarter_decel_factor": null,
  "quarter_decel_detail": null,
  "warnings": [
+  "買い時スコアは採点できた指標が少ない（カバレッジ低）。点数は目安程度に。",
   "⚠ 債務超過（自己資本がマイナス）",
   "⚠ FCF配当性向が100%超（110%：フリーCFで配当を賄えていない）"
  ],
@@ -72,5 +73,5 @@
   }
  ],
  "kind": "gen",
- "_generated_at": "2027-01-01T02:56:28"
+ "_generated_at": "2027-01-02T02:56:57"
 }
